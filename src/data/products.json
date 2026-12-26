@@ -1,0 +1,3380 @@
+[
+  {
+    "id": "whey-protein-blend",
+    "name": "Whey Protein Blend",
+    "slug": "whey-protein-blend",
+    "url": "/whey-protein-blend",
+    "img": "/assets/img/p/whey-protein-blend.webp",
+    "sizes": [
+      {
+        "label": "1 kg",
+        "price": 4300
+      },
+      {
+        "label": "2 kg",
+        "price": 7600
+      }
+    ],
+    "flavours": [
+      "Chocolate",
+      "Mango",
+      "Mawa Kulfi",
+      "Coffee",
+      "Vanilla Caramel",
+      "Belgian Chocolate"
+    ],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Protein",
+    "sub": "Whey Protein",
+    "form": "Powder",
+    "short": "A balanced whey blend for daily nutrition, muscle growth and recovery.",
+    "facts": [
+      "22g protein",
+      "0g added sugar",
+      "466mg L-carnitine"
+    ],
+    "keywords": "whey protein blend whey protein protein a balanced whey blend for daily nutrition, muscle growth and recovery. chocolate mango mawa kulfi coffee vanilla caramel belgian chocolate",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Whey Protein Blend combines whey concentrate and whey isolate to give you a fast-digesting, great-tasting protein at an everyday price. Each scoop delivers 22 g of protein with zero added sugar and L-carnitine, so it fits easily into a muscle-building or lean-gaining plan. Mix it with water after training or with milk for a creamier shake between meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>22 g protein per serving to support muscle growth and repair</li><li>Blend of concentrate and isolate for taste and fast absorption</li><li>0 g added sugar</li><li>Desi and classic flavours — Mango, Mawa Kulfi, Chocolate and more</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop (approx. 33 g) with 200–250 ml of cold water or milk. Take 1–2 servings a day, ideally after training and between meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Serving size</td><td>1 scoop (approx. 33 g)</td></tr><tr><td>Energy</td><td>~130 kcal</td></tr><tr><td>Protein</td><td>22 g</td></tr><tr><td>Carbohydrate</td><td>~4 g</td></tr><tr><td>Added sugar</td><td>0 g</td></tr><tr><td>L-carnitine</td><td>466 mg</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Whey Protein Blend: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "When should I take whey protein?",
+        "html": "<p>The most popular time is within an hour after training, but total daily protein matters more than timing. You can also take it with breakfast or as a snack.</p>"
+      },
+      {
+        "open": false,
+        "title": "Can women take whey protein?",
+        "html": "<p>Yes. Whey protein is simply a food — it helps women and men alike meet their daily protein needs. It will not make you bulky on its own.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is whey protein vegetarian?",
+        "html": "<p>Yes, RAG whey is made from milk and is vegetarian.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Whey Protein Blend"
+      }
+    ],
+    "related": [
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "eaa",
+      "high-protein-peanut-butter"
+    ],
+    "metaDescription": "A balanced whey blend for daily nutrition, muscle growth and recovery. 22g protein, 0g added sugar, 466mg L-carnitine. From ₹4,300. Free delivery above…"
+  },
+  {
+    "id": "whey-protein-concentrate",
+    "name": "Whey Protein Concentrate",
+    "slug": "whey-protein-concentrate",
+    "url": "/whey-protein-concentrate",
+    "img": "/assets/img/p/whey-protein-concentrate.webp",
+    "sizes": [
+      {
+        "label": "1 kg",
+        "price": 5300
+      },
+      {
+        "label": "2 kg",
+        "price": 8600
+      }
+    ],
+    "flavours": [
+      "Mawa Kulfi",
+      "Chocolate",
+      "Mango",
+      "Coffee",
+      "Vanilla Caramel",
+      "Belgian Chocolate"
+    ],
+    "fimg": {},
+    "tags": [],
+    "cat": "Protein",
+    "sub": "Whey Protein",
+    "form": "Powder",
+    "short": "High-quality whey concentrate to support muscle growth and recovery.",
+    "facts": [
+      "22g protein",
+      "0g added sugar",
+      "466mg L-carnitine"
+    ],
+    "keywords": "whey protein concentrate whey protein protein high-quality whey concentrate to support muscle growth and recovery. mawa kulfi chocolate mango coffee vanilla caramel belgian chocolate",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Whey Protein Concentrate is a 100% whey concentrate formula for people who want a clean, simple protein with a naturally creamy taste. It is ideal for gym-goers who want to build muscle, recover faster and hit their daily protein target without fuss.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>22 g protein per serving</li><li>Rich in naturally occurring BCAAs</li><li>Creamy taste that mixes easily</li><li>0 g added sugar</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 200–250 ml of water or milk. Take after workouts or as a high-protein snack.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Serving size</td><td>1 scoop (approx. 33 g)</td></tr><tr><td>Protein</td><td>22 g</td></tr><tr><td>Added sugar</td><td>0 g</td></tr><tr><td>L-carnitine</td><td>466 mg</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Whey Protein Concentrate: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "When should I take whey protein?",
+        "html": "<p>The most popular time is within an hour after training, but total daily protein matters more than timing. You can also take it with breakfast or as a snack.</p>"
+      },
+      {
+        "open": false,
+        "title": "Can women take whey protein?",
+        "html": "<p>Yes. Whey protein is simply a food — it helps women and men alike meet their daily protein needs. It will not make you bulky on its own.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is whey protein vegetarian?",
+        "html": "<p>Yes, RAG whey is made from milk and is vegetarian.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Whey Protein Concentrate"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "eaa",
+      "high-protein-peanut-butter"
+    ],
+    "metaDescription": "High-quality whey concentrate to support muscle growth and recovery. 22g protein, 0g added sugar, 466mg L-carnitine. From ₹5,300. Free delivery above ₹999…"
+  },
+  {
+    "id": "whey-isolate-refuel",
+    "name": "Whey Isolate Refuel 2.0",
+    "slug": "whey-isolate-refuel",
+    "url": "/whey-isolate-refuel",
+    "img": "/assets/img/p/whey-isolate-refuel.webp",
+    "sizes": [
+      {
+        "label": "1 kg",
+        "price": 7000
+      },
+      {
+        "label": "2 kg",
+        "price": 13500
+      }
+    ],
+    "flavours": [
+      "Chocolate",
+      "Belgian Chocolate",
+      "Coffee",
+      "Mango",
+      "Mawa Kulfi",
+      "Vanilla Caramel"
+    ],
+    "fimg": {},
+    "tags": [
+      "best",
+      "trend"
+    ],
+    "cat": "Protein",
+    "sub": "Whey Protein",
+    "form": "Powder",
+    "short": "The purest form of whey, for lean muscle and fast absorption.",
+    "facts": [
+      "27g protein",
+      "28 servings per kg"
+    ],
+    "keywords": "whey isolate refuel 2.0 whey protein protein the purest form of whey, for lean muscle and fast absorption. chocolate belgian chocolate coffee mango mawa kulfi vanilla caramel",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Whey Isolate Refuel 2.0 is filtered to remove most of the fat, carbs and lactose, leaving a high-purity protein with 27 g per serving. It is the best choice when you are cutting, watching your macros or find regular whey heavy on the stomach.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>27 g protein per serving</li><li>Very low fat, carbs and lactose</li><li>Fast digestion for post-workout recovery</li><li>Light texture that mixes clear and smooth</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 200 ml of cold water. Take within 30–60 minutes after training or whenever you need a quick protein boost.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Serving size</td><td>1 scoop (approx. 35 g)</td></tr><tr><td>Protein</td><td>27 g</td></tr><tr><td>Servings per kg</td><td>28</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Whey Isolate Refuel 2.0: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "When should I take whey protein?",
+        "html": "<p>The most popular time is within an hour after training, but total daily protein matters more than timing. You can also take it with breakfast or as a snack.</p>"
+      },
+      {
+        "open": false,
+        "title": "Can women take whey protein?",
+        "html": "<p>Yes. Whey protein is simply a food — it helps women and men alike meet their daily protein needs. It will not make you bulky on its own.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is whey protein vegetarian?",
+        "html": "<p>Yes, RAG whey is made from milk and is vegetarian.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Whey Isolate Refuel 2.0"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "bcaa",
+      "eaa",
+      "ignite-fat-burner"
+    ],
+    "metaDescription": "The purest form of whey, for lean muscle and fast absorption. 27g protein, 28 servings per kg. From ₹7,000. Free delivery above ₹999. Shop RAG Whey Isolate…"
+  },
+  {
+    "id": "plant-protein",
+    "name": "Plant Protein",
+    "slug": "plant-protein",
+    "url": "/plant-protein",
+    "img": "/assets/img/p/plant-protein.webp",
+    "sizes": [
+      {
+        "label": "1 kg",
+        "price": 4300
+      },
+      {
+        "label": "2 kg",
+        "price": 7999
+      }
+    ],
+    "flavours": [
+      "Chocolate"
+    ],
+    "fimg": {},
+    "tags": [
+      "trend"
+    ],
+    "cat": "Protein",
+    "sub": "Plant Protein",
+    "form": "Powder",
+    "short": "A clean, plant-based protein for strength, recovery and an active lifestyle.",
+    "facts": [
+      "24g protein",
+      "0g added sugar",
+      "4g BCAAs"
+    ],
+    "keywords": "plant protein plant protein protein a clean, plant-based protein for strength, recovery and an active lifestyle. chocolate",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Plant Protein blends plant protein sources for a complete amino acid profile — no dairy, no added sugar. It is made for vegans, people who avoid lactose and anyone who prefers a plant-based diet but still wants serious results.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>24 g plant protein per serving</li><li>Dairy-free and lactose-free</li><li>4 g BCAAs per serving</li><li>0 g added sugar</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 250 ml of water or plant milk. Take 1–2 servings a day.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Protein</td><td>24 g</td></tr><tr><td>BCAAs</td><td>4 g</td></tr><tr><td>Added sugar</td><td>0 g</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Plant Protein: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Plant Protein"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "bcaa",
+      "eaa",
+      "ignite-fat-burner"
+    ],
+    "metaDescription": "A clean, plant-based protein for strength, recovery and an active lifestyle. 24g protein, 0g added sugar, 4g BCAAs. From ₹4,300. Free delivery above ₹999…"
+  },
+  {
+    "id": "mass-gainer",
+    "name": "Mass Gainer",
+    "slug": "mass-gainer",
+    "url": "/mass-gainer",
+    "img": "/assets/img/p/mass-gainer.webp",
+    "sizes": [
+      {
+        "label": "1 kg",
+        "price": 1499
+      },
+      {
+        "label": "3 kg",
+        "price": 4100
+      }
+    ],
+    "flavours": [
+      "Coffee",
+      "Chocolate",
+      "Mawa Kulfi",
+      "Belgian Chocolate"
+    ],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Protein",
+    "sub": "Mass Gainers",
+    "form": "Powder",
+    "short": "Complex carbs enriched with DigeZyme® and 26 vitamins and minerals.",
+    "facts": [
+      "17.5g protein",
+      "2g creatine",
+      "262.5 kcal"
+    ],
+    "keywords": "mass gainer mass gainers protein complex carbs enriched with digezyme® and 26 vitamins and minerals. coffee chocolate mawa kulfi belgian chocolate",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Mass Gainer is built for hard gainers. Each serving combines complex carbohydrates, quality protein and 2 g of creatine, with DigeZyme® digestive enzymes and 26 vitamins and minerals — so you can add healthy calories without feeling bloated.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>262.5 kcal and 17.5 g protein per serving</li><li>2 g creatine added for strength</li><li>DigeZyme® for easier digestion</li><li>26 vitamins and minerals</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 serving with 300 ml of milk or water. Take 1–2 servings a day between meals or after training.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Energy</td><td>262.5 kcal</td></tr><tr><td>Protein</td><td>17.5 g</td></tr><tr><td>Creatine</td><td>2 g</td></tr><tr><td>Vitamins &amp; minerals</td><td>26</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Mass Gainer: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Will a mass gainer make me fat?",
+        "html": "<p>A gainer adds calories. Combined with training, those calories support muscle gain. Adjust servings to gain about 0.25–0.5 kg per week.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Mass Gainer"
+      }
+    ],
+    "related": [
+      "high-protein-peanut-butter",
+      "digestive-enzymes"
+    ],
+    "metaDescription": "Complex carbs enriched with DigeZyme® and 26 vitamins and minerals. 17.5g protein, 2g creatine, 262.5 kcal. From ₹1,499. Free delivery above ₹999. Shop RAG…"
+  },
+  {
+    "id": "coffee-protein",
+    "name": "Coffee Protein",
+    "slug": "coffee-protein",
+    "url": "/coffee-protein",
+    "img": "/assets/img/p/coffee-protein.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 999
+      }
+    ],
+    "flavours": [
+      "Coffee"
+    ],
+    "fimg": {},
+    "tags": [
+      "trend",
+      "new"
+    ],
+    "cat": "Protein",
+    "sub": "Protein Drinks",
+    "form": "Powder",
+    "short": "Your morning coffee with a protein boost.",
+    "facts": [
+      "Protein + coffee"
+    ],
+    "keywords": "coffee protein protein drinks protein your morning coffee with a protein boost. coffee",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Coffee Protein turns your daily coffee into a high-protein drink. Get your caffeine and your protein in one cup — perfect for busy mornings and pre-workout energy.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Protein and coffee in one drink</li><li>Great hot or iced</li><li>Easy morning protein</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 200 ml of hot or cold milk or water.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Coffee Protein: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      },
+      {
+        "label": "Coffee Protein"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "tea-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa"
+    ],
+    "metaDescription": "Your morning coffee with a protein boost. Protein + coffee. From ₹999. Free delivery above ₹999. Shop RAG Coffee Protein online."
+  },
+  {
+    "id": "tea-protein",
+    "name": "Tea Protein",
+    "slug": "tea-protein",
+    "url": "/tea-protein",
+    "img": "/assets/img/p/tea-protein.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 999
+      }
+    ],
+    "flavours": [
+      "Masala Chai"
+    ],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Protein",
+    "sub": "Protein Drinks",
+    "form": "Powder",
+    "short": "Desi chai with added protein for a smarter tea break.",
+    "facts": [
+      "Protein-rich chai"
+    ],
+    "keywords": "tea protein protein drinks protein desi chai with added protein for a smarter tea break. masala chai",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Tea Protein brings protein to India&#x27;s favourite drink. Enjoy the taste of masala chai with added protein — a smarter tea break at home or at work.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Real masala chai taste</li><li>Added protein</li><li>Simple to make</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 200 ml of hot milk.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Tea Protein: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      },
+      {
+        "label": "Tea Protein"
+      }
+    ],
+    "related": [
+      "coffee-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "metaDescription": "Desi chai with added protein for a smarter tea break. Protein-rich chai. From ₹999. Free delivery above ₹999. Shop RAG Tea Protein online."
+  },
+  {
+    "id": "creatine-monohydrate",
+    "name": "ATP Creatine Monohydrate",
+    "slug": "creatine-monohydrate",
+    "url": "/creatine-monohydrate",
+    "img": "/assets/img/p/creatine-monohydrate.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 1499
+      }
+    ],
+    "flavours": [
+      "Unflavoured",
+      "Lemon",
+      "Kiwi",
+      "Watermelon"
+    ],
+    "fimg": {},
+    "tags": [
+      "best",
+      "trend"
+    ],
+    "cat": "Sports Nutrition",
+    "sub": "Creatine",
+    "form": "Powder",
+    "short": "Micronised creatine monohydrate with raw material imported from Europe.",
+    "facts": [
+      "3g per serving",
+      "83 servings"
+    ],
+    "keywords": "atp creatine monohydrate creatine sports nutrition micronised creatine monohydrate with raw material imported from europe. unflavoured lemon kiwi watermelon",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>ATP Creatine Monohydrate uses micronised creatine with raw material imported from Europe for easy mixing and absorption. Creatine is one of the most studied supplements in sports nutrition and helps increase physical performance in successive bursts of short-term, high-intensity exercise.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>3 g creatine monohydrate per serving</li><li>Micronised for better mixing</li><li>83 servings per 250 g</li><li>Unflavoured or fruit flavours</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop (3 g) with 200 ml of water or juice once a day, every day — including rest days. Drink plenty of water.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Serving size</td><td>3 g</td></tr><tr><td>Creatine monohydrate</td><td>3 g</td></tr><tr><td>Servings</td><td>83</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for ATP Creatine Monohydrate: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do I need to load creatine?",
+        "html": "<p>No. Taking 3–5 g every day will saturate your muscles in about 3–4 weeks. Loading only speeds this up.</p>"
+      },
+      {
+        "open": false,
+        "title": "Does creatine cause hair loss or kidney damage?",
+        "html": "<p>Research in healthy adults has not shown kidney harm at recommended doses. If you have a kidney condition, ask your doctor first.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "ATP Creatine Monohydrate"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "pre-workout",
+      "bcaa",
+      "eaa"
+    ],
+    "metaDescription": "Micronised creatine monohydrate with raw material imported from Europe. 3g per serving, 83 servings. From ₹1,499. Free delivery above ₹999. Shop RAG ATP…"
+  },
+  {
+    "id": "pre-workout",
+    "name": "Pre-Workout",
+    "slug": "pre-workout",
+    "url": "/pre-workout",
+    "img": "/assets/img/p/pre-workout.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 2700
+      }
+    ],
+    "flavours": [
+      "Tangy Orange",
+      "Fruit Punch",
+      "Green Apple",
+      "Blueberry"
+    ],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Sports Nutrition",
+    "sub": "Pre-Workout",
+    "form": "Powder",
+    "short": "Energy, focus and strength for your toughest sessions.",
+    "facts": [
+      "3000mg citrulline malate",
+      "2250mg beta-alanine",
+      "200mg caffeine"
+    ],
+    "keywords": "pre-workout pre-workout sports nutrition energy, focus and strength for your toughest sessions. tangy orange fruit punch green apple blueberry",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Pre-Workout combines citrulline malate, beta-alanine and caffeine to help you train with more energy, focus and endurance. Take it 20–30 minutes before training when you need to bring your best.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>200 mg caffeine for energy and focus</li><li>3000 mg citrulline malate for pump</li><li>2250 mg beta-alanine for endurance</li><li>Refreshing fruit flavours</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 250 ml of water 20–30 minutes before training. Do not exceed 1 serving a day. Avoid taking within 6 hours of sleep. Not for children, pregnant or breastfeeding women, or people sensitive to caffeine.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Citrulline malate</td><td>3000 mg</td></tr><tr><td>Beta-alanine</td><td>2250 mg</td></tr><tr><td>Caffeine</td><td>200 mg</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Pre-Workout: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "How much caffeine is in RAG Pre-Workout?",
+        "html": "<p>200 mg per serving — about two cups of coffee. Do not combine it with other caffeine sources.</p>"
+      },
+      {
+        "open": false,
+        "title": "Why do I feel tingling?",
+        "html": "<p>That is beta-alanine. The harmless tingling fades as your body adapts.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Pre-Workout"
+      }
+    ],
+    "related": [
+      "coffee-protein",
+      "creatine-monohydrate",
+      "bcaa",
+      "vitamin-b12",
+      "ashwagandha",
+      "l-carnitine-capsules"
+    ],
+    "metaDescription": "Energy, focus and strength for your toughest sessions. 3000mg citrulline malate, 2250mg beta-alanine, 200mg caffeine. From ₹2,700. Free delivery above ₹999…"
+  },
+  {
+    "id": "bcaa",
+    "name": "BCAA 2:1:1",
+    "slug": "bcaa",
+    "url": "/bcaa",
+    "img": "/assets/img/p/bcaa.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 1600
+      }
+    ],
+    "flavours": [
+      "Tangy Orange",
+      "Fruit Punch"
+    ],
+    "fimg": {},
+    "tags": [],
+    "cat": "Sports Nutrition",
+    "sub": "Amino Acids",
+    "form": "Powder",
+    "short": "Branched-chain amino acids for muscle recovery and endurance.",
+    "facts": [
+      "2.05g leucine",
+      "1.02g isoleucine",
+      "1.02g valine"
+    ],
+    "keywords": "bcaa 2:1:1 amino acids sports nutrition branched-chain amino acids for muscle recovery and endurance. tangy orange fruit punch",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG BCAA 2:1:1 provides leucine, isoleucine and valine in the classic 2:1:1 ratio. Sip it during training to support endurance and recovery, especially when you train fasted.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>2:1:1 leucine, isoleucine, valine</li><li>Great for intra-workout hydration</li><li>Sugar-free fruit flavours</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 300–500 ml of water and sip during your workout.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Leucine</td><td>2.05 g</td></tr><tr><td>Isoleucine</td><td>1.02 g</td></tr><tr><td>Valine</td><td>1.02 g</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for BCAA 2:1:1: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "BCAA 2:1:1"
+      }
+    ],
+    "related": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "eaa",
+      "ignite-fat-burner",
+      "vitamin-b12"
+    ],
+    "metaDescription": "Branched-chain amino acids for muscle recovery and endurance. 2.05g leucine, 1.02g isoleucine, 1.02g valine. From ₹1,600. Free delivery above ₹999. Shop RAG…"
+  },
+  {
+    "id": "eaa",
+    "name": "EAA",
+    "slug": "eaa",
+    "url": "/eaa",
+    "img": "/assets/img/p/eaa.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 2100
+      }
+    ],
+    "flavours": [
+      "Green Apple",
+      "Lemon",
+      "Fruit Punch",
+      "Watermelon",
+      "Tangy Orange"
+    ],
+    "fimg": {},
+    "tags": [
+      "trend"
+    ],
+    "cat": "Sports Nutrition",
+    "sub": "Amino Acids",
+    "form": "Powder",
+    "short": "All essential amino acids to gain, recover and refuel.",
+    "facts": [
+      "5g per serving",
+      "50 servings"
+    ],
+    "keywords": "eaa amino acids sports nutrition all essential amino acids to gain, recover and refuel. green apple lemon fruit punch watermelon tangy orange",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG EAA gives you all nine essential amino acids — the ones your body cannot make on its own. Use it during or after training to support muscle protein synthesis and recovery.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>All 9 essential amino acids</li><li>5 g per serving</li><li>50 servings per tub</li><li>5 refreshing flavours</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 300 ml of water. Take during or after training.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>EAAs</td><td>5 g</td></tr><tr><td>Servings</td><td>50</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for EAA: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "EAA"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "bcaa",
+      "high-protein-peanut-butter"
+    ],
+    "metaDescription": "All essential amino acids to gain, recover and refuel. 5g per serving, 50 servings. From ₹2,100. Free delivery above ₹999. Shop RAG EAA online."
+  },
+  {
+    "id": "ignite-fat-burner",
+    "name": "Ignite Fat Burner",
+    "slug": "ignite-fat-burner",
+    "url": "/ignite-fat-burner",
+    "img": "/assets/img/p/ignite-fat-burner.webp",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 4200
+      }
+    ],
+    "flavours": [
+      "Tangy Orange"
+    ],
+    "fimg": {},
+    "tags": [],
+    "cat": "Sports Nutrition",
+    "sub": "Fat Burners",
+    "form": "Powder",
+    "short": "Supports fat metabolism, energy, appetite control and gut health.",
+    "facts": [
+      "1.9g L-carnitine",
+      "1.5g fibre",
+      "160mg green tea extract"
+    ],
+    "keywords": "ignite fat burner fat burners sports nutrition supports fat metabolism, energy, appetite control and gut health. tangy orange",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Ignite is a powdered fat burner with L-carnitine, fibre and green tea extract. It is designed to support your fat-loss plan alongside a calorie-controlled diet and regular exercise.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>1.9 g L-carnitine</li><li>1.5 g fibre for fullness</li><li>160 mg green tea extract</li><li>Tangy orange drink</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Mix 1 scoop with 250 ml of water in the morning or 30 minutes before exercise. Use with a calorie-controlled diet and regular exercise.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>L-carnitine</td><td>1.9 g</td></tr><tr><td>Fibre</td><td>1.5 g</td></tr><tr><td>Green tea extract</td><td>160 mg</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Ignite Fat Burner: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      },
+      {
+        "label": "Ignite Fat Burner"
+      }
+    ],
+    "related": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "bcaa",
+      "garcinia-green-tea",
+      "l-carnitine-capsules",
+      "metabolic-support"
+    ],
+    "metaDescription": "Supports fat metabolism, energy, appetite control and gut health. 1.9g L-carnitine, 1.5g fibre, 160mg green tea extract. From ₹4,200. Free delivery above…"
+  },
+  {
+    "id": "apex-multivitamin",
+    "name": "Apex Multivitamin",
+    "slug": "apex-multivitamin",
+    "url": "/apex-multivitamin",
+    "img": "/assets/img/p/apex-multivitamin.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 799
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Multivitamins",
+    "form": "Tablets",
+    "short": "Daily nutritional support for immunity, energy and recovery.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "apex multivitamin multivitamins vitamins & minerals daily nutritional support for immunity, energy and recovery.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Apex Multivitamin is a once-daily tablet with essential vitamins and minerals for active adults. It helps fill the gaps a busy diet leaves behind.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Essential vitamins and minerals</li><li>Supports immunity and energy</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal with water.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Apex Multivitamin: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Apex Multivitamin"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc"
+    ],
+    "metaDescription": "Daily nutritional support for immunity, energy and recovery. 60 tablets. From ₹799. Free delivery above ₹999. Shop RAG Apex Multivitamin online."
+  },
+  {
+    "id": "omega-3-fish-oil",
+    "name": "Omega 3 Fish Oil",
+    "slug": "omega-3-fish-oil",
+    "url": "/omega-3-fish-oil",
+    "img": "/assets/img/p/omega-3-fish-oil.webp",
+    "sizes": [
+      {
+        "label": "60 softgels",
+        "price": 899
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "trend",
+      "new"
+    ],
+    "cat": "Health & Wellness",
+    "sub": "Omega 3 & Fish Oil",
+    "form": "Softgels",
+    "short": "EPA and DHA for heart, brain and joint health.",
+    "facts": [
+      "60 softgels",
+      "EPA + DHA"
+    ],
+    "keywords": "omega 3 fish oil omega 3 & fish oil health & wellness epa and dha for heart, brain and joint health.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG Omega 3 Fish Oil provides EPA and DHA, the omega-3 fatty acids most diets lack. Easy-to-swallow softgels for daily heart, brain and joint support.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>EPA and DHA omega-3</li><li>Easy-to-swallow softgels</li><li>Daily heart and brain support</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1–2 softgels a day after meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Omega 3 Fish Oil: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Omega 3 Fish Oil"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc"
+    ],
+    "metaDescription": "EPA and DHA for heart, brain and joint health. 60 softgels, EPA + DHA. From ₹899. Free delivery above ₹999. Shop RAG Omega 3 Fish Oil online."
+  },
+  {
+    "id": "vitamin-d3-k2",
+    "name": "Vitamin D3 + K2",
+    "slug": "vitamin-d3-k2",
+    "url": "/vitamin-d3-k2",
+    "img": "/assets/img/p/vitamin-d3-k2.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 699
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Vitamin D",
+    "form": "Tablets",
+    "short": "Supports bone strength, calcium absorption and immunity.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "vitamin d3 + k2 vitamin d vitamins & minerals supports bone strength, calcium absorption and immunity.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Vitamin D3 helps your body absorb calcium and K2 helps direct it to your bones. Together they support bone strength and normal immune function.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Vitamin D3 with K2</li><li>Supports bones and immunity</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Vitamin D3 + K2: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin D3 + K2"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc"
+    ],
+    "metaDescription": "Supports bone strength, calcium absorption and immunity. 60 tablets. From ₹699. Free delivery above ₹999. Shop RAG Vitamin D3 + K2 online."
+  },
+  {
+    "id": "vitamin-b12",
+    "name": "Vitamin B12",
+    "slug": "vitamin-b12",
+    "url": "/vitamin-b12",
+    "img": "/assets/img/p/vitamin-b12.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 499
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Vitamin B",
+    "form": "Tablets",
+    "short": "Supports energy levels and nervous system health.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "vitamin b12 vitamin b vitamins & minerals supports energy levels and nervous system health.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Vitamin B12 supports normal energy-yielding metabolism and nervous system function. It is especially useful for vegetarians, who get little B12 from food.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Supports energy metabolism</li><li>Great for vegetarians</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Vitamin B12: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Vitamin B12"
+      }
+    ],
+    "related": [
+      "coffee-protein",
+      "tea-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2"
+    ],
+    "metaDescription": "Supports energy levels and nervous system health. 60 tablets. From ₹499. Free delivery above ₹999. Shop RAG Vitamin B12 online."
+  },
+  {
+    "id": "magnesium",
+    "name": "Magnesium",
+    "slug": "magnesium",
+    "url": "/magnesium",
+    "img": "/assets/img/p/magnesium.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 699
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "trend",
+      "new"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Calcium & Magnesium",
+    "form": "Tablets",
+    "short": "Supports muscle function, sleep quality and recovery.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "magnesium calcium & magnesium vitamins & minerals supports muscle function, sleep quality and recovery.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Magnesium supports normal muscle function and helps reduce tiredness. Many people who train hard or sweat a lot benefit from extra magnesium.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Supports muscle function</li><li>Helps reduce tiredness</li><li>Take in the evening</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day, preferably in the evening.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Magnesium: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      },
+      {
+        "label": "Magnesium"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc"
+    ],
+    "metaDescription": "Supports muscle function, sleep quality and recovery. 60 tablets. From ₹699. Free delivery above ₹999. Shop RAG Magnesium online."
+  },
+  {
+    "id": "pcos-support",
+    "name": "PCOS Support",
+    "slug": "pcos-support",
+    "url": "/pcos-support",
+    "img": "/assets/img/p/pcos-support.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 1199
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Women's Health",
+    "sub": "PCOS Support",
+    "form": "Tablets",
+    "short": "A nutritional formula to support hormonal balance in women.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "pcos support pcos support women's health a nutritional formula to support hormonal balance in women.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG PCOS Support is a nutritional formula designed to support hormonal balance in women. It is a food supplement and not a medicine — use it alongside the advice of your doctor.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Designed for women</li><li>Supports hormonal balance</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal, or as advised by your healthcare professional.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for PCOS Support: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "PCOS Support",
+        "to": "/pcos-supplement"
+      },
+      {
+        "label": "PCOS Support"
+      }
+    ],
+    "related": [
+      "biotin",
+      "vitamin-e",
+      "calcium-magnesium-zinc-d3",
+      "probiotic",
+      "iron-folic-acid"
+    ],
+    "metaDescription": "A nutritional formula to support hormonal balance in women. 60 tablets. From ₹1,199. Free delivery above ₹999. Shop RAG PCOS Support online."
+  },
+  {
+    "id": "biotin",
+    "name": "Biotin",
+    "slug": "biotin",
+    "url": "/biotin",
+    "img": "/assets/img/p/biotin.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 599
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Women's Health",
+    "sub": "Hair, Skin & Nails",
+    "form": "Tablets",
+    "short": "Supports healthy hair, skin and nails.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "biotin hair, skin & nails women's health supports healthy hair, skin and nails.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Biotin contributes to the maintenance of normal hair and skin. A simple daily tablet for your beauty-from-within routine.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Supports hair, skin and nails</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Biotin: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "Hair, Skin & Nails",
+        "to": "/hair-skin-nails"
+      },
+      {
+        "label": "Biotin"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "pcos-support",
+      "vitamin-e"
+    ],
+    "metaDescription": "Supports healthy hair, skin and nails. 60 tablets. From ₹599. Free delivery above ₹999. Shop RAG Biotin online."
+  },
+  {
+    "id": "vitamin-e",
+    "name": "Vitamin E",
+    "slug": "vitamin-e",
+    "url": "/vitamin-e",
+    "img": "/assets/img/p/vitamin-e.webp",
+    "sizes": [
+      {
+        "label": "60 softgels",
+        "price": 549
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Women's Health",
+    "sub": "Vitamin E",
+    "form": "Softgels",
+    "short": "Antioxidant support for skin and women's health.",
+    "facts": [
+      "60 softgels"
+    ],
+    "keywords": "vitamin e vitamin e women's health antioxidant support for skin and women's health.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Vitamin E is an antioxidant that helps protect cells from oxidative stress. Soft capsules for daily skin support.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Antioxidant support</li><li>Supports healthy skin</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule a day after a meal.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Vitamin E: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "Vitamin E",
+        "to": "/vitamin-e-supplements"
+      },
+      {
+        "label": "Vitamin E"
+      }
+    ],
+    "related": [
+      "pcos-support",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "probiotic",
+      "iron-folic-acid"
+    ],
+    "metaDescription": "Antioxidant support for skin and women's health. 60 softgels. From ₹549. Free delivery above ₹999. Shop RAG Vitamin E online."
+  },
+  {
+    "id": "high-protein-peanut-butter",
+    "name": "High Protein Peanut Butter",
+    "slug": "high-protein-peanut-butter",
+    "url": "/high-protein-peanut-butter",
+    "img": "/assets/img/p/high-protein-peanut-butter.webp",
+    "sizes": [
+      {
+        "label": "500 g",
+        "price": 350
+      },
+      {
+        "label": "1 kg",
+        "price": 650
+      }
+    ],
+    "flavours": [
+      "Elaichi",
+      "Chocolate",
+      "Mango Chia Seeds"
+    ],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Foods",
+    "sub": "Peanut Butter",
+    "form": "Spread",
+    "short": "High-protein peanut butter in desi and classic flavours.",
+    "facts": [
+      "27% protein",
+      "270g protein per kg"
+    ],
+    "keywords": "high protein peanut butter peanut butter foods high-protein peanut butter in desi and classic flavours. elaichi chocolate mango chia seeds",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>RAG High Protein Peanut Butter packs 27% protein with roasted peanuts and fun desi flavours like Elaichi and Mango Chia Seeds. Spread it, blend it into shakes or stir it into oats.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>27% protein</li><li>Made with roasted peanuts</li><li>Desi and classic flavours</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Enjoy 2 tablespoons (32 g) on toast, rotis, oats or in shakes.</p>"
+      },
+      {
+        "open": false,
+        "title": "Nutrition information",
+        "html": "<table><tr><td>Protein</td><td>27 g per 100 g</td></tr></table><p class=\"note\" style=\"margin-top:8px\">Values are approximate per serving. Please refer to the label on your pack for full nutrition and ingredient information.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for High Protein Peanut Butter: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Foods",
+        "to": "/high-protein-foods"
+      },
+      {
+        "label": "Peanut Butter",
+        "to": "/peanut-butter"
+      },
+      {
+        "label": "High Protein Peanut Butter"
+      }
+    ],
+    "related": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "mass-gainer",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "eaa"
+    ],
+    "metaDescription": "High-protein peanut butter in desi and classic flavours. 27% protein, 270g protein per kg. From ₹350. Free delivery above ₹999. Shop RAG High Protein Peanut…"
+  },
+  {
+    "id": "calcium-magnesium-zinc-d3",
+    "name": "Calcium Magnesium Zinc + D3",
+    "slug": "calcium-magnesium-zinc-d3",
+    "url": "/calcium-magnesium-zinc-d3",
+    "img": "/assets/img/p/calcium-magnesium-zinc-d3.webp",
+    "sizes": [
+      {
+        "label": "90 tablets",
+        "price": 649
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "trend"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Calcium & Magnesium",
+    "form": "Tablets",
+    "short": "Bone and muscle support with calcium, magnesium, zinc and vitamin D3.",
+    "facts": [
+      "90 tablets",
+      "4-in-1 formula"
+    ],
+    "keywords": "calcium magnesium zinc + d3 calcium & magnesium vitamins & minerals bone and muscle support with calcium, magnesium, zinc and vitamin d3.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>A complete bone-health tablet that combines calcium with magnesium, zinc and vitamin D3, the nutrients your body needs to absorb and use calcium well. Ideal for active adults, women and anyone who eats little dairy.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Calcium for bone strength</li><li>Vitamin D3 for calcium absorption</li><li>Magnesium and zinc for muscle function and immunity</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet twice a day after meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Calcium Magnesium Zinc + D3: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      },
+      {
+        "label": "Calcium Magnesium Zinc + D3"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "pcos-support",
+      "biotin"
+    ],
+    "metaDescription": "Bone and muscle support with calcium, magnesium, zinc and vitamin D3. 90 tablets, 4-in-1 formula. From ₹649. Free delivery above ₹999. Shop RAG Calcium…"
+  },
+  {
+    "id": "vitamin-c-zinc",
+    "name": "Vitamin C + Zinc",
+    "slug": "vitamin-c-zinc",
+    "url": "/vitamin-c-zinc",
+    "img": "/assets/img/p/vitamin-c-zinc.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 449
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Vitamin C & Immunity",
+    "form": "Tablets",
+    "short": "Daily immune support with vitamin C and zinc.",
+    "facts": [
+      "60 tablets",
+      "1000 mg vitamin C"
+    ],
+    "keywords": "vitamin c + zinc vitamin c & immunity vitamins & minerals daily immune support with vitamin c and zinc.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Vitamin C and zinc both contribute to the normal function of the immune system. One tablet a day keeps your intake steady through busy seasons and heavy training blocks.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Supports normal immune function</li><li>Antioxidant protection</li><li>One tablet a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal with water.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Vitamin C + Zinc: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin C + Zinc"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "metaDescription": "Daily immune support with vitamin C and zinc. 60 tablets, 1000 mg vitamin C. From ₹449. Free delivery above ₹999. Shop RAG Vitamin C + Zinc online."
+  },
+  {
+    "id": "joint-support",
+    "name": "Joint Support Glucosamine + Chondroitin + MSM",
+    "slug": "joint-support",
+    "url": "/joint-support",
+    "img": "/assets/img/p/joint-support.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 999
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Health & Wellness",
+    "sub": "Joint Support",
+    "form": "Tablets",
+    "short": "Supports joint comfort, flexibility and mobility.",
+    "facts": [
+      "60 tablets",
+      "Glucosamine · Chondroitin · MSM"
+    ],
+    "keywords": "joint support glucosamine + chondroitin + msm joint support health & wellness supports joint comfort, flexibility and mobility.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>A classic joint formula with glucosamine, chondroitin and MSM for people who lift, run or simply want to stay mobile as they age. Best taken daily for at least 8 weeks.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Glucosamine, chondroitin and MSM in one tablet</li><li>For lifters, runners and active seniors</li><li>Supports joint comfort and flexibility</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet twice a day after meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Joint Support Glucosamine + Chondroitin + MSM: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Joint Support Glucosamine + Chondroitin + MSM"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "metaDescription": "Supports joint comfort, flexibility and mobility. 60 tablets, Glucosamine · Chondroitin · MSM. From ₹999. Free delivery above ₹999. Shop RAG Joint Support…"
+  },
+  {
+    "id": "digestive-enzymes",
+    "name": "Digestive Enzymes",
+    "slug": "digestive-enzymes",
+    "url": "/digestive-enzymes",
+    "img": "/assets/img/p/digestive-enzymes.webp",
+    "sizes": [
+      {
+        "label": "60 capsules",
+        "price": 599
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Health & Wellness",
+    "sub": "Digestive Health",
+    "form": "Capsules",
+    "short": "Multi-enzyme capsules to help digest protein, carbs and fats.",
+    "facts": [
+      "60 veg capsules",
+      "Multi-enzyme blend"
+    ],
+    "keywords": "digestive enzymes digestive health health & wellness multi-enzyme capsules to help digest protein, carbs and fats.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>A broad-spectrum blend of digestive enzymes that helps your body break down protein, carbohydrates and fats. Especially useful on high-protein diets.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Helps digest protein, carbs and fat</li><li>Great with high-protein diets</li><li>Vegetarian capsules</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule with your largest meals, up to twice a day.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Digestive Enzymes: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Digestive Enzymes"
+      }
+    ],
+    "related": [
+      "mass-gainer",
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin"
+    ],
+    "metaDescription": "Multi-enzyme capsules to help digest protein, carbs and fats. 60 veg capsules, Multi-enzyme blend. From ₹599. Free delivery above ₹999. Shop RAG Digestive…"
+  },
+  {
+    "id": "probiotic",
+    "name": "Probiotic 20 Billion CFU",
+    "slug": "probiotic",
+    "url": "/probiotic",
+    "img": "/assets/img/p/probiotic.webp",
+    "sizes": [
+      {
+        "label": "30 capsules",
+        "price": 699
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "trend"
+    ],
+    "cat": "Health & Wellness",
+    "sub": "Digestive Health",
+    "form": "Capsules",
+    "short": "Multi-strain probiotic capsules for gut health.",
+    "facts": [
+      "30 veg capsules",
+      "20 billion CFU"
+    ],
+    "keywords": "probiotic 20 billion cfu digestive health health & wellness multi-strain probiotic capsules for gut health.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>A multi-strain probiotic with 20 billion CFU per capsule to support a healthy gut microbiome and comfortable digestion.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>20 billion CFU per capsule</li><li>Multi-strain formula</li><li>Vegetarian capsules</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule a day, preferably before breakfast.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Probiotic 20 Billion CFU: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Probiotic 20 Billion CFU"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "pcos-support",
+      "biotin"
+    ],
+    "metaDescription": "Multi-strain probiotic capsules for gut health. 30 veg capsules, 20 billion CFU. From ₹699. Free delivery above ₹999. Shop RAG Probiotic 20 Billion CFU online."
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Ashwagandha KSM-66",
+    "slug": "ashwagandha",
+    "url": "/ashwagandha",
+    "img": "/assets/img/p/ashwagandha.webp",
+    "sizes": [
+      {
+        "label": "60 capsules",
+        "price": 599
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "best"
+    ],
+    "cat": "Health & Wellness",
+    "sub": "Ashwagandha & Herbals",
+    "form": "Capsules",
+    "short": "Standardised ashwagandha root extract for stress, energy and recovery.",
+    "facts": [
+      "60 veg capsules",
+      "500 mg root extract"
+    ],
+    "keywords": "ashwagandha ksm-66 ashwagandha & herbals health & wellness standardised ashwagandha root extract for stress, energy and recovery.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Ashwagandha is one of Ayurveda&#x27;s most trusted herbs. RAG uses a standardised root extract to support stress resilience, sleep quality and recovery from training.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Standardised root extract</li><li>Supports stress resilience and sleep</li><li>Popular with athletes for recovery</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule twice a day after meals. Not recommended during pregnancy.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Ashwagandha KSM-66: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      },
+      {
+        "label": "Ashwagandha KSM-66"
+      }
+    ],
+    "related": [
+      "coffee-protein",
+      "tea-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2"
+    ],
+    "metaDescription": "Standardised ashwagandha root extract for stress, energy and recovery. 60 veg capsules, 500 mg root extract. From ₹599. Free delivery above ₹999. Shop RAG…"
+  },
+  {
+    "id": "garcinia-green-tea",
+    "name": "Garcinia + Green Tea",
+    "slug": "garcinia-green-tea",
+    "url": "/garcinia-green-tea",
+    "img": "/assets/img/p/garcinia-green-tea.webp",
+    "sizes": [
+      {
+        "label": "60 capsules",
+        "price": 699
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "trend"
+    ],
+    "cat": "Nutraceuticals",
+    "sub": "Weight Management",
+    "form": "Capsules",
+    "short": "Weight-management capsules to support a calorie-controlled diet.",
+    "facts": [
+      "60 veg capsules",
+      "Garcinia cambogia · Green tea"
+    ],
+    "keywords": "garcinia + green tea weight management nutraceuticals weight-management capsules to support a calorie-controlled diet.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>A plant-based capsule with Garcinia cambogia and green tea extract, designed to support your weight-management plan alongside a calorie-controlled diet and regular exercise.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Garcinia cambogia and green tea extract</li><li>Caffeine-light formula</li><li>Use with diet and exercise</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule twice a day, 30 minutes before meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Garcinia + Green Tea: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "Garcinia + Green Tea"
+      }
+    ],
+    "related": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "bcaa",
+      "ignite-fat-burner",
+      "l-carnitine-capsules",
+      "metabolic-support"
+    ],
+    "metaDescription": "Weight-management capsules to support a calorie-controlled diet. 60 veg capsules, Garcinia cambogia · Green tea. From ₹699. Free delivery above ₹999. Shop…"
+  },
+  {
+    "id": "l-carnitine-capsules",
+    "name": "L-Carnitine Capsules",
+    "slug": "l-carnitine-capsules",
+    "url": "/l-carnitine-capsules",
+    "img": "/assets/img/p/l-carnitine-capsules.webp",
+    "sizes": [
+      {
+        "label": "60 capsules",
+        "price": 799
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [],
+    "cat": "Nutraceuticals",
+    "sub": "Weight Management",
+    "form": "Capsules",
+    "short": "L-carnitine tartrate capsules to support energy and fat metabolism.",
+    "facts": [
+      "60 capsules",
+      "500 mg L-carnitine"
+    ],
+    "keywords": "l-carnitine capsules weight management nutraceuticals l-carnitine tartrate capsules to support energy and fat metabolism.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>L-carnitine helps transport fatty acids into your cells to be used for energy. A convenient capsule for people following a fat-loss plan.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>500 mg L-carnitine per capsule</li><li>Supports energy metabolism</li><li>Stimulant-free</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule twice a day, before exercise or with meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for L-Carnitine Capsules: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "L-Carnitine Capsules"
+      }
+    ],
+    "related": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "ignite-fat-burner",
+      "vitamin-b12"
+    ],
+    "metaDescription": "L-carnitine tartrate capsules to support energy and fat metabolism. 60 capsules, 500 mg L-carnitine. From ₹799. Free delivery above ₹999. Shop RAG…"
+  },
+  {
+    "id": "metabolic-support",
+    "name": "Metabolic Support",
+    "slug": "metabolic-support",
+    "url": "/metabolic-support",
+    "img": "/assets/img/p/metabolic-support.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 899
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Nutraceuticals",
+    "sub": "Metabolic Health",
+    "form": "Tablets",
+    "short": "A nutraceutical formula to support healthy metabolism.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "metabolic support metabolic health nutraceuticals a nutraceutical formula to support healthy metabolism.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Metabolic Support combines botanicals and micronutrients chosen to support healthy metabolism as part of a balanced diet and active lifestyle.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Supports healthy metabolism</li><li>Botanicals plus micronutrients</li><li>One tablet twice a day</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet twice a day after meals, or as advised by your healthcare professional.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Metabolic Support: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Metabolic Support"
+      }
+    ],
+    "related": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "tea-protein",
+      "bcaa",
+      "ignite-fat-burner",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2"
+    ],
+    "metaDescription": "A nutraceutical formula to support healthy metabolism. 60 tablets. From ₹899. Free delivery above ₹999. Shop RAG Metabolic Support online."
+  },
+  {
+    "id": "glucose-support",
+    "name": "Glucose Support",
+    "slug": "glucose-support",
+    "url": "/glucose-support",
+    "img": "/assets/img/p/glucose-support.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 899
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Nutraceuticals",
+    "sub": "Blood Sugar Support",
+    "form": "Tablets",
+    "short": "Supports healthy blood sugar levels, with chromium, gymnema and cinnamon.",
+    "facts": [
+      "60 tablets",
+      "Chromium · Gymnema · Cinnamon"
+    ],
+    "keywords": "glucose support blood sugar support nutraceuticals supports healthy blood sugar levels, with chromium, gymnema and cinnamon.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Glucose Support is a nutraceutical with chromium, gymnema and cinnamon extract to help maintain healthy blood sugar levels as part of a balanced diet. It is not a medicine and does not replace any treatment prescribed by your doctor.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Chromium contributes to normal blood glucose levels</li><li>Gymnema and cinnamon extracts</li><li>Use alongside a balanced diet</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet twice a day after meals. If you take medicine for blood sugar, consult your doctor before use.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Glucose Support: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Blood Sugar Support",
+        "to": "/blood-sugar-support"
+      },
+      {
+        "label": "Glucose Support"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "metaDescription": "Supports healthy blood sugar levels, with chromium, gymnema and cinnamon. 60 tablets, Chromium · Gymnema · Cinnamon. From ₹899. Free delivery above ₹999…"
+  },
+  {
+    "id": "liver-support",
+    "name": "Liver Support Milk Thistle",
+    "slug": "liver-support",
+    "url": "/liver-support",
+    "img": "/assets/img/p/liver-support.webp",
+    "sizes": [
+      {
+        "label": "60 capsules",
+        "price": 649
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [],
+    "cat": "Nutraceuticals",
+    "sub": "Metabolic Health",
+    "form": "Capsules",
+    "short": "Milk thistle capsules to support liver health.",
+    "facts": [
+      "60 veg capsules",
+      "Silymarin standardised"
+    ],
+    "keywords": "liver support milk thistle metabolic health nutraceuticals milk thistle capsules to support liver health.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Milk thistle has been used for centuries to support the liver. RAG Liver Support uses a standardised extract in easy vegetarian capsules.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Standardised milk thistle extract</li><li>Vegetarian capsules</li><li>Supports liver health</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 capsule twice a day after meals.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Liver Support Milk Thistle: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Liver Support Milk Thistle"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "metaDescription": "Milk thistle capsules to support liver health. 60 veg capsules, Silymarin standardised. From ₹649. Free delivery above ₹999. Shop RAG Liver Support Milk…"
+  },
+  {
+    "id": "iron-folic-acid",
+    "name": "Iron + Folic Acid",
+    "slug": "iron-folic-acid",
+    "url": "/iron-folic-acid",
+    "img": "/assets/img/p/iron-folic-acid.webp",
+    "sizes": [
+      {
+        "label": "60 tablets",
+        "price": 399
+      }
+    ],
+    "flavours": [],
+    "fimg": {},
+    "tags": [
+      "new"
+    ],
+    "cat": "Vitamins & Minerals",
+    "sub": "Multivitamins",
+    "form": "Tablets",
+    "short": "Iron with folic acid, vitamin C and B12 for energy.",
+    "facts": [
+      "60 tablets"
+    ],
+    "keywords": "iron + folic acid multivitamins vitamins & minerals iron with folic acid, vitamin c and b12 for energy.",
+    "accordions": [
+      {
+        "open": true,
+        "title": "Description",
+        "html": "<p>Iron contributes to the normal formation of red blood cells and the reduction of tiredness. Paired with folic acid, vitamin C and B12 for better absorption.</p>"
+      },
+      {
+        "open": false,
+        "title": "Key benefits",
+        "html": "<ul><li>Iron with folic acid, vitamin C and B12</li><li>Supports energy and reduces tiredness</li><li>Gentle on the stomach</li></ul>"
+      },
+      {
+        "open": false,
+        "title": "How to use",
+        "html": "<p>Take 1 tablet a day after a meal, or as advised by your doctor.</p>"
+      },
+      {
+        "open": false,
+        "title": "Safety information",
+        "html": "<p>Food supplement. Not for medicinal use. Do not exceed the recommended daily intake. Keep out of reach of children. Not recommended for pregnant or lactating women, children, or people with a medical condition unless advised by a doctor. Store in a cool, dry place.</p>"
+      },
+      {
+        "open": false,
+        "title": "Reviews",
+        "html": "<p>No reviews yet. Bought this product? <a class=\"link\" href=\"https://wa.me/919875270200?text=Review for Iron + Folic Acid: \" rel=\"noopener\">Share your review</a>.</p>"
+      },
+      {
+        "open": false,
+        "title": "Is this product FSSAI approved?",
+        "html": "<p>Yes. Yes. RAG is FSSAI registered (Reg. No. 20726031000381) and every product comes from FSSAI-licensed manufacturers. The details are printed on every pack.</p>"
+      },
+      {
+        "open": false,
+        "title": "How do I check the product is genuine?",
+        "html": "<p>Buy from ragnutrition.com or an authorised seller and check the batch number on the pack. Contact us on WhatsApp if you are unsure.</p>"
+      },
+      {
+        "open": false,
+        "title": "Do you ship outside India?",
+        "html": "<p>Yes, we ship to selected countries. Prices are shown in USD when you switch to International at the top of the page.</p>"
+      }
+    ],
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Iron + Folic Acid"
+      }
+    ],
+    "related": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "pcos-support",
+      "biotin"
+    ],
+    "metaDescription": "Iron with folic acid, vitamin C and B12 for energy. 60 tablets. From ₹399. Free delivery above ₹999. Shop RAG Iron + Folic Acid online."
+  }
+]

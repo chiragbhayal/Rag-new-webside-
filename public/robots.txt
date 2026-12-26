@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /order-confirmed.html
+Disallow: /search.html
+Disallow: /api/
+
+Sitemap: https://ragnutrition.com/sitemap.xml

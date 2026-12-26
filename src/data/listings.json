@@ -1,0 +1,1724 @@
+{
+  "bcaa-eaa": {
+    "slug": "bcaa-eaa",
+    "title": "Buy Amino Acids Online in India | RAG Strength & Nutrition",
+    "heading": "Amino Acids",
+    "intro": "BCAA and EAA powders to support recovery, endurance and hydration. Shop RAG amino acids online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Amino Acids"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      }
+    ],
+    "productIds": [
+      "bcaa",
+      "eaa"
+    ],
+    "seoHtml": ""
+  },
+  "blood-sugar-support": {
+    "slug": "blood-sugar-support",
+    "title": "Buy Blood Sugar Support Online in India | RAG Strength & Nutrition",
+    "heading": "Blood Sugar Support",
+    "intro": "Nutritional support for maintaining healthy blood sugar levels, as part of a balanced diet. Shop RAG blood sugar support online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Blood Sugar Support"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Blood Sugar Support",
+        "to": "/blood-sugar-support"
+      }
+    ],
+    "productIds": [
+      "glucose-support"
+    ],
+    "seoHtml": ""
+  },
+  "capsules": {
+    "slug": "capsules",
+    "title": "Supplement Capsules & Softgels Online: Vitamins, Herbals & More | RAG Strength & Nutrition",
+    "heading": "Capsules & Softgels",
+    "intro": "Vegetarian capsules and softgels for herbals, probiotics, omega 3 and targeted nutrition. Shop RAG capsules & softgels online with delivery across India and…",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by format",
+        "to": "/shop"
+      },
+      {
+        "label": "Capsules & Softgels"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Powders",
+        "to": "/powders"
+      },
+      {
+        "label": "Tablets",
+        "to": "/tablets"
+      },
+      {
+        "label": "Capsules & Softgels",
+        "to": "/capsules"
+      }
+    ],
+    "productIds": [
+      "omega-3-fish-oil",
+      "vitamin-e",
+      "digestive-enzymes",
+      "probiotic",
+      "ashwagandha",
+      "garcinia-green-tea",
+      "l-carnitine-capsules",
+      "liver-support"
+    ],
+    "seoHtml": ""
+  },
+  "creatine": {
+    "slug": "creatine",
+    "title": "Buy Creatine Online in India | RAG Strength & Nutrition",
+    "heading": "Creatine",
+    "intro": "Micronised creatine monohydrate for strength, power and performance. Shop RAG creatine online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Creatine"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      }
+    ],
+    "productIds": [
+      "creatine-monohydrate"
+    ],
+    "seoHtml": ""
+  },
+  "digestive-health": {
+    "slug": "digestive-health",
+    "title": "Buy Digestive Health Online in India | RAG Strength & Nutrition",
+    "heading": "Digestive Health",
+    "intro": "Digestive enzyme and probiotic capsules for comfortable digestion and gut health. Shop RAG digestive health online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Digestive Health"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      }
+    ],
+    "productIds": [
+      "digestive-enzymes",
+      "probiotic"
+    ],
+    "seoHtml": ""
+  },
+  "fat-burner": {
+    "slug": "fat-burner",
+    "title": "Buy Fat Burners Online in India | RAG Strength & Nutrition",
+    "heading": "Fat Burners",
+    "intro": "Thermogenic support for a calorie-controlled diet and active lifestyle. Shop RAG fat burners online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Fat Burners"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      }
+    ],
+    "productIds": [
+      "ignite-fat-burner"
+    ],
+    "seoHtml": ""
+  },
+  "goal-build-muscle": {
+    "slug": "goal-build-muscle",
+    "title": "Supplements to Build Muscle | RAG Strength & Nutrition",
+    "heading": "Build Muscle",
+    "intro": "Protein, creatine and amino acids to help you build lean muscle and recover between sessions.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Build Muscle"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "coffee-protein",
+      "creatine-monohydrate",
+      "eaa",
+      "high-protein-peanut-butter"
+    ],
+    "seoHtml": ""
+  },
+  "goal-daily-health": {
+    "slug": "goal-daily-health",
+    "title": "Optimise Your Health Supplements | RAG Strength & Nutrition",
+    "heading": "Optimise Your Health",
+    "intro": "Daily vitamins, minerals and omega 3 to fill the gaps in a busy life.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Optimise Your Health"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "tea-protein",
+      "apex-multivitamin",
+      "omega-3-fish-oil",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc",
+      "joint-support",
+      "digestive-enzymes",
+      "probiotic",
+      "ashwagandha",
+      "metabolic-support",
+      "glucose-support",
+      "liver-support",
+      "iron-folic-acid"
+    ],
+    "seoHtml": ""
+  },
+  "goal-gain-weight": {
+    "slug": "goal-gain-weight",
+    "title": "Supplements to Gain Weight | RAG Strength & Nutrition",
+    "heading": "Gain Weight",
+    "intro": "Calorie-dense mass gainers and foods for hard gainers who struggle to eat enough.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Gain Weight"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "mass-gainer",
+      "high-protein-peanut-butter",
+      "digestive-enzymes"
+    ],
+    "seoHtml": ""
+  },
+  "goal-lose-weight": {
+    "slug": "goal-lose-weight",
+    "title": "Supplements to Lose Weight | RAG Strength & Nutrition",
+    "heading": "Lose Weight",
+    "intro": "High-protein, low-sugar products to support fat loss alongside a calorie-controlled diet and regular exercise.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Lose Weight"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "whey-isolate-refuel",
+      "plant-protein",
+      "bcaa",
+      "ignite-fat-burner",
+      "garcinia-green-tea",
+      "l-carnitine-capsules",
+      "metabolic-support"
+    ],
+    "seoHtml": ""
+  },
+  "goal-train-harder": {
+    "slug": "goal-train-harder",
+    "title": "Supplements to Train Harder | RAG Strength & Nutrition",
+    "heading": "Train Harder",
+    "intro": "Pre-workout, creatine and amino acids for more energy, focus and output in every session.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Train Harder"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "coffee-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "vitamin-b12",
+      "ashwagandha",
+      "l-carnitine-capsules"
+    ],
+    "seoHtml": ""
+  },
+  "goal-womens-supplements": {
+    "slug": "goal-womens-supplements",
+    "title": "Women's Health Supplements | RAG Strength & Nutrition",
+    "heading": "Women's Health",
+    "intro": "Nutrition designed around women's needs — hormonal balance, hair, skin and nails.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by goal",
+        "to": "/shop"
+      },
+      {
+        "label": "Women's Health"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Build Muscle",
+        "to": "/goal-build-muscle"
+      },
+      {
+        "label": "Lose Weight",
+        "to": "/goal-lose-weight"
+      },
+      {
+        "label": "Gain Weight",
+        "to": "/goal-gain-weight"
+      },
+      {
+        "label": "Train Harder",
+        "to": "/goal-train-harder"
+      },
+      {
+        "label": "Optimise Your Health",
+        "to": "/goal-daily-health"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/goal-womens-supplements"
+      }
+    ],
+    "productIds": [
+      "pcos-support",
+      "biotin",
+      "vitamin-e",
+      "calcium-magnesium-zinc-d3",
+      "probiotic",
+      "iron-folic-acid"
+    ],
+    "seoHtml": ""
+  },
+  "hair-skin-nails": {
+    "slug": "hair-skin-nails",
+    "title": "Buy Hair, Skin & Nails Online in India | RAG Strength & Nutrition",
+    "heading": "Hair, Skin & Nails",
+    "intro": "Biotin for healthy hair, skin and nails. Shop RAG hair, skin & nails online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "Hair, Skin & Nails"
+      }
+    ],
+    "pills": [
+      {
+        "label": "PCOS Support",
+        "to": "/pcos-supplement"
+      },
+      {
+        "label": "Hair, Skin & Nails",
+        "to": "/hair-skin-nails"
+      },
+      {
+        "label": "Vitamin E",
+        "to": "/vitamin-e-supplements"
+      }
+    ],
+    "productIds": [
+      "biotin"
+    ],
+    "seoHtml": ""
+  },
+  "health-wellness": {
+    "slug": "health-wellness",
+    "title": "Health & Wellness Supplements: Omega 3, Joint, Gut | RAG Strength & Nutrition",
+    "heading": "Health & Wellness",
+    "intro": "Omega 3 softgels, joint support tablets, digestive enzymes, probiotics and ashwagandha capsules for everyday wellbeing.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      }
+    ],
+    "productIds": [
+      "omega-3-fish-oil",
+      "joint-support",
+      "digestive-enzymes",
+      "probiotic",
+      "ashwagandha"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About health &amp; wellness</h2><div><h3>What are wellness supplements?</h3><p>Wellness supplements support the basics that keep you active for life: healthy joints, good digestion, heart and brain health, and stress resilience. They work best alongside a balanced diet, regular movement and good sleep.</p></div><div><h3>Tablets, capsules or softgels?</h3><p>Tablets are compact and cost-effective, capsules are easy to swallow and often taste-free, and softgels are ideal for oils like omega 3. Choose the format you will take consistently.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "herbal-supplements": {
+    "slug": "herbal-supplements",
+    "title": "Buy Ashwagandha & Herbals Online in India | RAG Strength & Nutrition",
+    "heading": "Ashwagandha & Herbals",
+    "intro": "Standardised herbal capsules for stress, energy and recovery. Shop RAG ashwagandha & herbals online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Ashwagandha & Herbals"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      }
+    ],
+    "productIds": [
+      "ashwagandha"
+    ],
+    "seoHtml": ""
+  },
+  "high-protein-foods": {
+    "slug": "high-protein-foods",
+    "title": "High-Protein Foods: Peanut Butter & Snacks | RAG Strength & Nutrition",
+    "heading": "Foods",
+    "intro": "High-protein foods for everyday eating — the easiest way to add protein to breakfast and snacks.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Foods"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Peanut Butter",
+        "to": "/peanut-butter"
+      }
+    ],
+    "productIds": [
+      "high-protein-peanut-butter"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About foods</h2><div><h3>Why high-protein foods?</h3><p>Not every protein needs to come from a shake. High-protein peanut butter adds protein, healthy fats and flavour to toast, oats, smoothies and rotis.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "joint-health": {
+    "slug": "joint-health",
+    "title": "Buy Joint Support Online in India | RAG Strength & Nutrition",
+    "heading": "Joint Support",
+    "intro": "Glucosamine, chondroitin and MSM tablets to support joint comfort and mobility. Shop RAG joint support online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Joint Support"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      }
+    ],
+    "productIds": [
+      "joint-support"
+    ],
+    "seoHtml": ""
+  },
+  "mass-gainers": {
+    "slug": "mass-gainers",
+    "title": "Buy Mass Gainers Online in India | RAG Strength & Nutrition",
+    "heading": "Mass Gainers",
+    "intro": "High-calorie mass gainers with complex carbs and protein for healthy weight gain. Shop RAG mass gainers online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Mass Gainers"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      }
+    ],
+    "productIds": [
+      "mass-gainer"
+    ],
+    "seoHtml": ""
+  },
+  "metabolic-health": {
+    "slug": "metabolic-health",
+    "title": "Buy Metabolic Health Online in India | RAG Strength & Nutrition",
+    "heading": "Metabolic Health",
+    "intro": "Formulas that support healthy metabolism and liver function. Shop RAG metabolic health online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Metabolic Health"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Blood Sugar Support",
+        "to": "/blood-sugar-support"
+      }
+    ],
+    "productIds": [
+      "metabolic-support",
+      "liver-support"
+    ],
+    "seoHtml": ""
+  },
+  "minerals": {
+    "slug": "minerals",
+    "title": "Buy Calcium & Magnesium Online in India | RAG Strength & Nutrition",
+    "heading": "Calcium & Magnesium",
+    "intro": "Calcium, magnesium and zinc tablets for bones, muscles and recovery. Shop RAG calcium & magnesium online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Calcium & Magnesium"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "magnesium",
+      "calcium-magnesium-zinc-d3"
+    ],
+    "seoHtml": ""
+  },
+  "multivitamin": {
+    "slug": "multivitamin",
+    "title": "Buy Multivitamins Online in India | RAG Strength & Nutrition",
+    "heading": "Multivitamins",
+    "intro": "Complete daily multivitamin and mineral support in easy-to-swallow tablets. Shop RAG multivitamins online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Multivitamins"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "apex-multivitamin",
+      "iron-folic-acid"
+    ],
+    "seoHtml": ""
+  },
+  "nutraceuticals": {
+    "slug": "nutraceuticals",
+    "title": "Nutraceuticals: Weight, Metabolic & Glucose Support | RAG Strength & Nutrition",
+    "heading": "Nutraceuticals",
+    "intro": "Targeted nutraceutical formulas for weight management, metabolic health, healthy blood sugar levels and liver support.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Blood Sugar Support",
+        "to": "/blood-sugar-support"
+      }
+    ],
+    "productIds": [
+      "garcinia-green-tea",
+      "l-carnitine-capsules",
+      "metabolic-support",
+      "glucose-support",
+      "liver-support"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About nutraceuticals</h2><div><h3>What are nutraceuticals?</h3><p>Nutraceuticals are food-based products with targeted nutritional benefits. RAG nutraceuticals are made under FSSAI nutraceutical regulations and are meant to support, not replace, a healthy diet, exercise and any treatment your doctor prescribes.</p></div><div><h3>Can I take these with medicine?</h3><p>If you take medication, especially for blood sugar, blood pressure or blood thinning, speak to your doctor before starting any nutraceutical.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "omega-3": {
+    "slug": "omega-3",
+    "title": "Buy Omega 3 & Fish Oil Online in India | RAG Strength & Nutrition",
+    "heading": "Omega 3 & Fish Oil",
+    "intro": "EPA and DHA fish oil softgels for heart, brain and joints. Shop RAG omega 3 & fish oil online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Health & Wellness",
+        "to": "/health-wellness"
+      },
+      {
+        "label": "Omega 3 & Fish Oil"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Omega 3 & Fish Oil",
+        "to": "/omega-3"
+      },
+      {
+        "label": "Joint Support",
+        "to": "/joint-health"
+      },
+      {
+        "label": "Digestive Health",
+        "to": "/digestive-health"
+      },
+      {
+        "label": "Ashwagandha & Herbals",
+        "to": "/herbal-supplements"
+      }
+    ],
+    "productIds": [
+      "omega-3-fish-oil"
+    ],
+    "seoHtml": ""
+  },
+  "pcos-supplement": {
+    "slug": "pcos-supplement",
+    "title": "Buy PCOS Support Online in India | RAG Strength & Nutrition",
+    "heading": "PCOS Support",
+    "intro": "Nutritional support for hormonal balance in women. Shop RAG pcos support online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "PCOS Support"
+      }
+    ],
+    "pills": [
+      {
+        "label": "PCOS Support",
+        "to": "/pcos-supplement"
+      },
+      {
+        "label": "Hair, Skin & Nails",
+        "to": "/hair-skin-nails"
+      },
+      {
+        "label": "Vitamin E",
+        "to": "/vitamin-e-supplements"
+      }
+    ],
+    "productIds": [
+      "pcos-support"
+    ],
+    "seoHtml": ""
+  },
+  "peanut-butter": {
+    "slug": "peanut-butter",
+    "title": "Buy Peanut Butter Online in India | RAG Strength & Nutrition",
+    "heading": "Peanut Butter",
+    "intro": "High-protein peanut butter in desi and classic flavours. Shop RAG peanut butter online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Foods",
+        "to": "/high-protein-foods"
+      },
+      {
+        "label": "Peanut Butter"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Peanut Butter",
+        "to": "/peanut-butter"
+      }
+    ],
+    "productIds": [
+      "high-protein-peanut-butter"
+    ],
+    "seoHtml": ""
+  },
+  "plant-protein-powder": {
+    "slug": "plant-protein-powder",
+    "title": "Buy Plant Protein Online in India | RAG Strength & Nutrition",
+    "heading": "Plant Protein",
+    "intro": "Dairy-free, plant-based protein with a complete amino acid profile. Shop RAG plant protein online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Plant Protein"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      }
+    ],
+    "productIds": [
+      "plant-protein"
+    ],
+    "seoHtml": ""
+  },
+  "powders": {
+    "slug": "powders",
+    "title": "Supplement Powders: Protein, Creatine, Pre-Workout | RAG Strength & Nutrition",
+    "heading": "Powders",
+    "intro": "Protein, creatine, pre-workout and amino acid powders that mix in seconds. Shop RAG powders online with delivery across India and worldwide.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by format",
+        "to": "/shop"
+      },
+      {
+        "label": "Powders"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Powders",
+        "to": "/powders"
+      },
+      {
+        "label": "Tablets",
+        "to": "/tablets"
+      },
+      {
+        "label": "Capsules & Softgels",
+        "to": "/capsules"
+      }
+    ],
+    "productIds": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "mass-gainer",
+      "coffee-protein",
+      "tea-protein",
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "eaa",
+      "ignite-fat-burner"
+    ],
+    "seoHtml": ""
+  },
+  "pre-workout-supplements": {
+    "slug": "pre-workout-supplements",
+    "title": "Buy Pre-Workout Online in India | RAG Strength & Nutrition",
+    "heading": "Pre-Workout",
+    "intro": "Energy, focus and pump for your toughest sessions. Shop RAG pre-workout online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition",
+        "to": "/sports-nutrition"
+      },
+      {
+        "label": "Pre-Workout"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      }
+    ],
+    "productIds": [
+      "pre-workout"
+    ],
+    "seoHtml": ""
+  },
+  "protein-drinks": {
+    "slug": "protein-drinks",
+    "title": "Buy Protein Drinks Online in India | RAG Strength & Nutrition",
+    "heading": "Protein Drinks",
+    "intro": "Your daily coffee and chai, upgraded with protein. Shop RAG protein drinks online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Protein Drinks"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      }
+    ],
+    "productIds": [
+      "coffee-protein",
+      "tea-protein"
+    ],
+    "seoHtml": ""
+  },
+  "protein": {
+    "slug": "protein",
+    "title": "Protein Powder Online: Whey, Isolate & Plant | RAG Strength & Nutrition",
+    "heading": "Protein",
+    "intro": "Whey blend, whey concentrate, whey isolate, plant protein, mass gainers and protein drinks — tested, FSSAI-compliant protein for every goal and budget.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      }
+    ],
+    "productIds": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel",
+      "plant-protein",
+      "mass-gainer",
+      "coffee-protein",
+      "tea-protein"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About protein</h2><div><h3>Which protein powder should I choose?</h3><p>If you are new to supplements, a whey blend or whey concentrate gives the best value per gram of protein. If you are cutting, lactose-sensitive or want the cleanest macros, choose whey isolate. Vegetarians who avoid dairy can pick plant protein, and hard gainers who struggle to eat enough calories should look at a mass gainer.</p></div><div><h3>How much protein do I need per day?</h3><p>Most active adults do well with roughly 1.2–2.0 g of protein per kg of body weight per day, spread across meals. A scoop of RAG protein (22–27 g) is an easy way to close the gap between what you eat and what you need.</p></div><div><h3>Is RAG protein safe?</h3><p>RAG is an FSSAI-registered brand. Every pack is sealed, batch-coded and sourced from FSSAI-licensed manufacturers. Read the label, stay within the suggested serving and speak to your doctor if you have a medical condition.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "sports-nutrition": {
+    "slug": "sports-nutrition",
+    "title": "Sports Nutrition: Creatine, Pre-Workout, BCAA | RAG Strength & Nutrition",
+    "heading": "Sports Nutrition",
+    "intro": "Creatine, pre-workout, amino acids and fat burners to help you train harder, recover faster and stay consistent.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Sports Nutrition"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Creatine",
+        "to": "/creatine"
+      },
+      {
+        "label": "Pre-Workout",
+        "to": "/pre-workout-supplements"
+      },
+      {
+        "label": "Amino Acids",
+        "to": "/bcaa-eaa"
+      },
+      {
+        "label": "Fat Burners",
+        "to": "/fat-burner"
+      }
+    ],
+    "productIds": [
+      "creatine-monohydrate",
+      "pre-workout",
+      "bcaa",
+      "eaa",
+      "ignite-fat-burner"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About sports nutrition</h2><div><h3>What is sports nutrition?</h3><p>Sports nutrition covers the supplements that support training performance and recovery — creatine for strength and power, pre-workouts for energy and focus, amino acids for recovery and fat burners to support a calorie-controlled diet.</p></div><div><h3>Which supplement should I start with?</h3><p>After protein, creatine monohydrate is the most researched sports supplement in the world. Add a pre-workout if you train early or after work, and amino acids if you train fasted or for long sessions.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "tablets": {
+    "slug": "tablets",
+    "title": "Supplement Tablets Online: Vitamins, Herbals & More | RAG Strength & Nutrition",
+    "heading": "Tablets",
+    "intro": "Vitamins, minerals and nutraceuticals in easy, compact tablets. Shop RAG tablets online with delivery across India and worldwide.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Shop by format",
+        "to": "/shop"
+      },
+      {
+        "label": "Tablets"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Powders",
+        "to": "/powders"
+      },
+      {
+        "label": "Tablets",
+        "to": "/tablets"
+      },
+      {
+        "label": "Capsules & Softgels",
+        "to": "/capsules"
+      }
+    ],
+    "productIds": [
+      "apex-multivitamin",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "pcos-support",
+      "biotin",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc",
+      "joint-support",
+      "metabolic-support",
+      "glucose-support",
+      "iron-folic-acid"
+    ],
+    "seoHtml": ""
+  },
+  "vitamin-b": {
+    "slug": "vitamin-b",
+    "title": "Buy Vitamin B Online in India | RAG Strength & Nutrition",
+    "heading": "Vitamin B",
+    "intro": "Vitamin B12 for energy and nervous system health. Shop RAG vitamin b online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin B"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "vitamin-b12"
+    ],
+    "seoHtml": ""
+  },
+  "vitamin-c": {
+    "slug": "vitamin-c",
+    "title": "Buy Vitamin C & Immunity Online in India | RAG Strength & Nutrition",
+    "heading": "Vitamin C & Immunity",
+    "intro": "Vitamin C and zinc tablets for everyday immune support. Shop RAG vitamin c & immunity online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin C & Immunity"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "vitamin-c-zinc"
+    ],
+    "seoHtml": ""
+  },
+  "vitamin-d3": {
+    "slug": "vitamin-d3",
+    "title": "Buy Vitamin D Online in India | RAG Strength & Nutrition",
+    "heading": "Vitamin D",
+    "intro": "Vitamin D3 with K2 for bones and immunity. Shop RAG vitamin d online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals",
+        "to": "/vitamins-minerals"
+      },
+      {
+        "label": "Vitamin D"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "vitamin-d3-k2"
+    ],
+    "seoHtml": ""
+  },
+  "vitamin-e-supplements": {
+    "slug": "vitamin-e-supplements",
+    "title": "Buy Vitamin E Online in India | RAG Strength & Nutrition",
+    "heading": "Vitamin E",
+    "intro": "Vitamin E antioxidant support for skin. Shop RAG vitamin e online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health",
+        "to": "/womens-health"
+      },
+      {
+        "label": "Vitamin E"
+      }
+    ],
+    "pills": [
+      {
+        "label": "PCOS Support",
+        "to": "/pcos-supplement"
+      },
+      {
+        "label": "Hair, Skin & Nails",
+        "to": "/hair-skin-nails"
+      },
+      {
+        "label": "Vitamin E",
+        "to": "/vitamin-e-supplements"
+      }
+    ],
+    "productIds": [
+      "vitamin-e"
+    ],
+    "seoHtml": ""
+  },
+  "vitamins-minerals": {
+    "slug": "vitamins-minerals",
+    "title": "Vitamins Online: Multivitamin, Omega 3, D3, B12 | RAG Strength & Nutrition",
+    "heading": "Vitamins & Minerals",
+    "intro": "Daily tablets and capsules to fill the gaps in your diet — multivitamins, omega 3, vitamin D3 + K2, B12 and magnesium.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Vitamins & Minerals"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Multivitamins",
+        "to": "/multivitamin"
+      },
+      {
+        "label": "Vitamin C & Immunity",
+        "to": "/vitamin-c"
+      },
+      {
+        "label": "Vitamin D",
+        "to": "/vitamin-d3"
+      },
+      {
+        "label": "Vitamin B",
+        "to": "/vitamin-b"
+      },
+      {
+        "label": "Calcium & Magnesium",
+        "to": "/minerals"
+      }
+    ],
+    "productIds": [
+      "apex-multivitamin",
+      "vitamin-d3-k2",
+      "vitamin-b12",
+      "magnesium",
+      "calcium-magnesium-zinc-d3",
+      "vitamin-c-zinc",
+      "iron-folic-acid"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About vitamins &amp; minerals</h2><div><h3>Do I need a multivitamin?</h3><p>A balanced diet comes first. A daily multivitamin is a simple safety net if your diet is restricted, you train hard, or you are often busy and eat on the go.</p></div><div><h3>Vitamin D and B12 in India</h3><p>Many Indians, including those who live in sunny cities, have low vitamin D, and vegetarians are more likely to have low B12. A blood test with your doctor is the best way to know your levels.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  },
+  "weight-management": {
+    "slug": "weight-management",
+    "title": "Buy Weight Management Online in India | RAG Strength & Nutrition",
+    "heading": "Weight Management",
+    "intro": "Capsules to support a calorie-controlled diet and active lifestyle. Shop RAG weight management online with fast delivery across India.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Nutraceuticals",
+        "to": "/nutraceuticals"
+      },
+      {
+        "label": "Weight Management"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Weight Management",
+        "to": "/weight-management"
+      },
+      {
+        "label": "Metabolic Health",
+        "to": "/metabolic-health"
+      },
+      {
+        "label": "Blood Sugar Support",
+        "to": "/blood-sugar-support"
+      }
+    ],
+    "productIds": [
+      "garcinia-green-tea",
+      "l-carnitine-capsules"
+    ],
+    "seoHtml": ""
+  },
+  "whey-protein": {
+    "slug": "whey-protein",
+    "title": "Buy Whey Protein Online in India | RAG Strength & Nutrition",
+    "heading": "Whey Protein",
+    "intro": "Fast-digesting whey protein for muscle growth and recovery — blend, concentrate and isolate in Indian and classic flavours. Shop RAG whey protein online…",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Protein",
+        "to": "/protein"
+      },
+      {
+        "label": "Whey Protein"
+      }
+    ],
+    "pills": [
+      {
+        "label": "Whey Protein",
+        "to": "/whey-protein"
+      },
+      {
+        "label": "Plant Protein",
+        "to": "/plant-protein-powder"
+      },
+      {
+        "label": "Mass Gainers",
+        "to": "/mass-gainers"
+      },
+      {
+        "label": "Protein Drinks",
+        "to": "/protein-drinks"
+      }
+    ],
+    "productIds": [
+      "whey-protein-blend",
+      "whey-protein-concentrate",
+      "whey-isolate-refuel"
+    ],
+    "seoHtml": ""
+  },
+  "womens-health": {
+    "slug": "womens-health",
+    "title": "Women's Health Supplements: PCOS, Biotin, Vit E | RAG Strength & Nutrition",
+    "heading": "Women's Health",
+    "intro": "Targeted nutrition for women — formulas for hormonal balance, hair, skin and nails.",
+    "crumbs": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Women's Health"
+      }
+    ],
+    "pills": [
+      {
+        "label": "PCOS Support",
+        "to": "/pcos-supplement"
+      },
+      {
+        "label": "Hair, Skin & Nails",
+        "to": "/hair-skin-nails"
+      },
+      {
+        "label": "Vitamin E",
+        "to": "/vitamin-e-supplements"
+      }
+    ],
+    "productIds": [
+      "pcos-support",
+      "biotin",
+      "vitamin-e"
+    ],
+    "seoHtml": "<div class=\"seotext\"><h2>About women&#x27;s health</h2><div><h3>Supplements made for women</h3><p>Women&#x27;s nutritional needs change with training, cycle, pregnancy and age. RAG women&#x27;s health products are designed around the nutrients that matter most — always check with your doctor before starting a supplement if you are pregnant, breastfeeding or on medication.</p></div></div></section>\n<section class=\"sec wrap\" aria-label=\"Why RAG\"><div class=\"ucards\">\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>100% authentic</h3><p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p><a class=\"link\" href=\"/authenticity\">Check authenticity</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-truck\"/></svg></div><h3>India &amp; worldwide</h3><p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p><a class=\"link\" href=\"/delivery-information\">Delivery information</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-shield\"/></svg></div><h3>Registered &amp; compliant</h3><p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p><a class=\"link\" href=\"/our-quality\">Our quality</a></div>\n<div class=\"ucard\"><div class=\"ic\"><svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-chat\"/></svg></div><h3>Talk to an expert</h3><p>Not sure what to take? Message us and we will help you choose the right product.</p><a class=\"link\" href=\"https://wa.me/919875270200\" rel=\"noopener\">Chat on WhatsApp</a></div>\n</div><div class=\"certwrap\"><p class=\"eyebrow\" style=\"text-align:center;display:block\">Registered · Authentic · Trusted</p><div class=\"seals\"><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Fssai registered\"><defs><path id=\"sp0\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp0\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">FOOD SAFETY · INDIA · FOOD SAFETY · INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">FSSAI</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Gst registered\"><defs><path id=\"sp1\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp1\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">GOVERNMENT OF INDIA · GOVERNMENT OF INDIA · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">GST</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Msme registered\"><defs><path id=\"sp2\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp2\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">UDYAM REGISTERED · UDYAM REGISTERED · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">MSME</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">REGISTERED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"India made in\"><defs><path id=\"sp3\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp3\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">PROUDLY MADE IN INDIA · PROUDLY MADE IN INDIA · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">INDIA</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">MADE IN</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"100% genuine\"><defs><path id=\"sp4\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp4\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">AUTHENTIC PRODUCTS · AUTHENTIC PRODUCTS · </textPath></text><text x=\"100\" y=\"112\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">100%</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">GENUINE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Sealed batch coded\"><defs><path id=\"sp5\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp5\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">TAMPER-PROOF PACKS · TAMPER-PROOF PACKS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SEALED</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">BATCH CODED</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Secure checkout\"><defs><path id=\"sp6\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp6\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">RAZORPAY PAYMENTS · RAZORPAY PAYMENTS · </textPath></text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">SECURE</text><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">CHECKOUT</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg><svg class=\"seal\" viewBox=\"0 0 200 200\" role=\"img\" aria-label=\"Cod available\"><defs><path id=\"sp7\" d=\"M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0\"/></defs><circle cx=\"100\" cy=\"100\" r=\"97\" fill=\"#0E0E0E\"/><circle cx=\"100\" cy=\"100\" r=\"91\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"1.2\" stroke-dasharray=\"2 3\"/><text font-family=\"Outfit,Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#D4B97F\"><textPath href=\"#sp7\" startOffset=\"0\" textLength=\"448\" lengthAdjust=\"spacing\">CASH ON DELIVERY · CASH ON DELIVERY · </textPath></text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"30\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"1\">COD</text><text x=\"100\" y=\"131\" text-anchor=\"middle\" font-family=\"Outfit,Arial,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#D4B97F\" letter-spacing=\"2\">AVAILABLE</text><path d=\"M86 66 l14 -10 l14 10\" fill=\"none\" stroke=\"#B08D4C\" stroke-width=\"2\"/></svg></div></div></section>"
+  }
+}

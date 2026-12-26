@@ -1,0 +1,305 @@
+import React, { useMemo } from "react";
+import { Link } from "react-router-dom";
+import { useStore } from "../context/StoreContext";
+import { GOALS, FORMATS, HOME_POSTS, HOME_SEO } from "../data/siteData";
+import { Icon } from "../components/Icons";
+import { ProductRail } from "../components/ProductRail";
+import {
+  UspCards,
+  Newsletter,
+  SeoBlock,
+  StacksSection,
+  PostCard
+} from "../components/SharedSections";
+
+const CHIPS = [
+  ["Whey Protein", "/whey-protein"],
+  ["Creatine", "/creatine"],
+  ["Pre-Workout", "/pre-workout-supplements"],
+  ["Mass Gainer", "/mass-gainers"],
+  ["Multivitamin", "/multivitamin"],
+  ["Omega 3", "/omega-3"],
+  ["Joint Support", "/joint-health"],
+  ["Probiotics", "/digestive-health"],
+  ["Ashwagandha", "/herbal-supplements"],
+  ["Blood Sugar Support", "/blood-sugar-support"],
+  ["Tablets", "/tablets"],
+  ["Capsules", "/capsules"],
+  ["Peanut Butter", "/peanut-butter"]
+];
+
+const GOAL_IMG = {
+  muscle: "whey-protein-blend",
+  lean: "garcinia-green-tea",
+  mass: "mass-gainer",
+  energy: "pre-workout",
+  health: "apex-multivitamin",
+  women: "biotin"
+};
+
+const FORMAT_IMG = {
+  powders: "whey-protein-blend",
+  tablets: "apex-multivitamin",
+  capsules: "ashwagandha"
+};
+
+export function HomePage() {
+  const { products, productsById } = useStore();
+
+  const best = useMemo(() => products.filter((p) => p.tags.includes("best")), [products]);
+  const trend = useMemo(() => products.filter((p) => p.tags.includes("trend")), [products]);
+  const newest = useMemo(() => products.filter((p) => p.tags.includes("new")), [products]);
+  const caps = useMemo(
+    () => products.filter((p) => ["Tablets", "Capsules", "Softgels"].includes(p.form)),
+    [products]
+  );
+
+  return (
+    <>
+      <section className="wrap">
+        <div className="hero2">
+          <img
+            className="bg"
+            src="/assets/img/hero.webp"
+            alt="Athlete training with RAG Strength & Nutrition"
+            width="2000"
+            height="1125"
+            fetchPriority="high"
+          />
+          <div className="copy">
+            <span className="eyebrow">RAG Strength &amp; Nutrition</span>
+            <h1>
+              Built for strength. <em>Made for results.</em>
+            </h1>
+            <p>
+              Premium protein, sports nutrition, vitamins and nutraceuticals, made in India to
+              FSSAI standards and shipped worldwide.
+            </p>
+            <div className="ctas">
+              <Link className="btn gold" to="/shop">
+                Shop all products
+              </Link>
+              <Link className="btn outline-light" to="/protein">
+                Shop protein
+              </Link>
+            </div>
+            <div className="stats">
+              <div>
+                <b>{products.length}+</b>Products
+              </div>
+              <div>
+                <b>FSSAI</b>Registered
+              </div>
+              <div>
+                <b>India &amp; global</b>Shipping
+              </div>
+            </div>
+          </div>
+        </div>
+        <nav className="chips" aria-label="Popular categories">
+          {CHIPS.map(([label, to]) => (
+            <Link key={label} className="chip" to={to}>
+              {label}
+            </Link>
+          ))}
+        </nav>
+      </section>
+
+      <ProductRail
+        id="bestsellers"
+        title="Bestsellers"
+        linkLabel="Shop bestsellers"
+        linkTo="/shop#bestsellers"
+        products={best}
+      />
+
+      <section className="sec wrap">
+        <div className="pbanner pr">
+          <img
+            src="/assets/img/banner-whey.webp"
+            alt="RAG Whey Protein Blend tub with a scoop of chocolate protein powder"
+            width="2000"
+            height="870"
+            loading="lazy"
+          />
+          <div className="copy">
+            <span className="eyebrow">Bestseller</span>
+            <h2>The RAG whey range</h2>
+            <p>
+              Blend, concentrate or isolate. 22–27 g protein per scoop, 0 g added sugar, in Mawa
+              Kulfi, Mango, Chocolate and more.
+            </p>
+            <Link className="btn" to="/whey-protein">
+              Shop whey protein
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <ProductRail
+        id="trending"
+        title="Trending"
+        linkLabel="Shop trending"
+        linkTo="/shop#trending"
+        products={trend}
+      />
+
+      <section className="sec wrap">
+        <div className="sechead">
+          <div>
+            <h2>Shop by goal</h2>
+            <p>Tell us what you are working towards. We have the right stack.</p>
+          </div>
+        </div>
+        <div className="goals">
+          {["muscle", "lean", "mass", "energy", "health", "women"].map((k) => {
+            const g = GOALS[k];
+            const imgProd = productsById[GOAL_IMG[k]];
+            return (
+              <Link className="goal" key={k} to={`/goal-${g.slug}`}>
+                <div className="gi">
+                  {imgProd && (
+                    <img
+                      src={imgProd.img}
+                      alt={`RAG products to ${g.name.toLowerCase()}`}
+                      width="600"
+                      height="600"
+                      loading="lazy"
+                    />
+                  )}
+                </div>
+                <span>
+                  {g.name}
+                  <Icon name="right" />
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="sec wrap">
+        <div className="pbanner pl">
+          <img
+            src="/assets/img/banner-sport.webp"
+            alt="RAG ATP Creatine Monohydrate tub with a scoop"
+            width="2000"
+            height="870"
+            loading="lazy"
+          />
+          <div className="copy">
+            <span className="eyebrow">Sports nutrition</span>
+            <h2>Train harder. Recover faster.</h2>
+            <p>
+              Micronised creatine, clinically dosed pre-workout and essential amino acids for
+              serious sessions.
+            </p>
+            <Link className="btn" to="/sports-nutrition">
+              Shop sports nutrition
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec wrap">
+        <div className="pbanner pl ph">
+          <img
+            src="/assets/img/banner-health.webp"
+            alt="RAG Apex Multivitamin tablets on a kitchen counter"
+            width="2000"
+            height="1746"
+            loading="lazy"
+          />
+          <div className="copy">
+            <span className="eyebrow">Tablets &amp; capsules</span>
+            <h2>Daily health, made simple</h2>
+            <p>
+              Vitamins, minerals, wellness and nutraceutical formulas in easy tablets, vegetarian
+              capsules and softgels.
+            </p>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+              <Link className="btn" to="/tablets">
+                Shop tablets
+              </Link>
+              <Link className="btn ghost" to="/capsules">
+                Shop capsules
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <ProductRail
+        id="daily"
+        title="Tablets, capsules & softgels"
+        linkLabel="Shop all"
+        linkTo="/capsules"
+        products={caps}
+      />
+
+      <section className="sec wrap">
+        <div className="sechead">
+          <div>
+            <h2>Popular stacks</h2>
+            <p>Proven combinations, added to your basket in one tap.</p>
+          </div>
+        </div>
+        <StacksSection />
+      </section>
+
+      <section className="sec wrap">
+        <div className="sechead">
+          <h2>Shop by format</h2>
+        </div>
+        <div className="formats">
+          {Object.entries(FORMATS).map(([k, f]) => {
+            const fp = productsById[FORMAT_IMG[k]];
+            return (
+              <Link className="fmt" key={k} to={`/${k}`}>
+                {fp && <img src={fp.img} alt="" width="96" height="96" loading="lazy" />}
+                <div>
+                  <h3>{f.name}</h3>
+                  <p>{f.intro}</p>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      <ProductRail
+        id="new"
+        title="New in"
+        linkLabel="Shop new"
+        linkTo="/shop#new"
+        products={newest}
+      />
+
+      <UspCards />
+
+      <section className="sec wrap">
+        <div className="sechead">
+          <div>
+            <h2>Learn with RAG</h2>
+            <p>Simple, science-backed guides to training and nutrition.</p>
+          </div>
+          <Link className="link" to="/blog">
+            All articles
+          </Link>
+        </div>
+        <div className="posts">
+          {HOME_POSTS.map((post) => (
+            <PostCard key={post.slug} post={post} />
+          ))}
+        </div>
+      </section>
+
+      <SeoBlock
+        title="RAG: protein, vitamins and supplements online in India"
+        items={HOME_SEO}
+      />
+
+      <Newsletter />
+    </>
+  );
+}
