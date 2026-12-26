@@ -39,6 +39,7 @@ export function StoreProvider({ children }) {
   });
   const [coupon, setCouponState] = useState(() => readStorage('rag-coupon', null));
   const [lastOrder, setLastOrderState] = useState(() => readStorage('rag-last-order', null));
+  const [user, setUserState] = useState(() => readStorage('rag-user', null));
   const [activeDrawer, setActiveDrawer] = useState(null); // 'menu' | 'cart' | null
   const [toast, setToast] = useState(null);
   const toastTimer = useRef(null);
@@ -173,6 +174,62 @@ export function StoreProvider({ children }) {
     [clearCart]
   );
 
+  const registerUser = useCallback(
+    ({ name, phone, email, password }) => {
+      const normalizedEmail = String(email || '').trim().toLowerCase();
+      const users = readStorage('rag-users', []);
+      if (users.some((u) => u.email === normalizedEmail)) {
+        return { ok: false, error: 'An account with this email already exists. Please sign in.' };
+      }
+      const nextUser = {
+        name: String(name || '').trim(),
+        phone: String(phone || '').trim(),
+        email: normalizedEmail,
+        password: String(password || ''),
+        joinedAt: new Date().toISOString()
+      };
+      writeStorage('rag-users', [...users, nextUser]);
+      const session = { name: nextUser.name, phone: nextUser.phone, email: nextUser.email, joinedAt: nextUser.joinedAt };
+      setUserState(session);
+      writeStorage('rag-user', session);
+      showToast(`Welcome to RAG, ${session.name.split(' ')[0]}!`);
+      return { ok: true };
+    },
+    [showToast]
+  );
+
+  const loginUser = useCallback(
+    ({ identifier, password }) => {
+      const id = String(identifier || '').trim().toLowerCase();
+      const users = readStorage('rag-users', []);
+      const found = users.find(
+        (u) => u.email === id || u.phone.replace(/\D/g, '') === id.replace(/\D/g, '')
+      );
+      if (!found) {
+        return { ok: false, error: 'Account not found. Please create an account first.' };
+      }
+      if (found.password !== String(password || '')) {
+        return { ok: false, error: 'Incorrect password. Please try again.' };
+      }
+      const session = { name: found.name, phone: found.phone, email: found.email, joinedAt: found.joinedAt };
+      setUserState(session);
+      writeStorage('rag-user', session);
+      showToast(`Welcome back, ${session.name.split(' ')[0]}!`);
+      return { ok: true };
+    },
+    [showToast]
+  );
+
+  const logoutUser = useCallback(() => {
+    setUserState(null);
+    try {
+      localStorage.removeItem('rag-user');
+    } catch {
+      // ignore
+    }
+    showToast('Signed out successfully');
+  }, [showToast]);
+
   const value = {
     config: RAG_CONFIG,
     products,
@@ -186,6 +243,10 @@ export function StoreProvider({ children }) {
     setCoupon: setCouponState,
     lastOrder,
     placeLocalOrder,
+    user,
+    registerUser,
+    loginUser,
+    logoutUser,
     addToCart,
     addStack,
     setLineQty,

@@ -12,6 +12,7 @@ import { CheckoutPage } from './pages/CheckoutPage';
 import { OrderConfirmedPage } from './pages/OrderConfirmedPage';
 import { BlogIndexPage, BlogPostPage } from './pages/BlogPage';
 import { InfoPage } from './pages/InfoPage';
+import { LoginPage } from './pages/LoginPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import listingsData from './data/listings.json';
 import blogsData from './data/blogs.json';
@@ -122,6 +123,14 @@ export default function App() {
               }
             />
             <Route path="/blog.html" element={<Navigate to="/blog" replace />} />
+            <Route
+              path="/login"
+              element={
+                <Titled title="Login | RAG Nutrition">
+                  <LoginPage />
+                </Titled>
+              }
+            />
             <Route path="/:slug" element={<DynamicRoute />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

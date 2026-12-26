@@ -97,6 +97,7 @@ export function Layout({ children }) {
     cart,
     subtotal,
     itemCount,
+    user,
     fmt,
     activeDrawer,
     openDrawer,
@@ -266,6 +267,10 @@ export function Layout({ children }) {
               <Icon name="chat" />
               <span>Help</span>
             </Link>
+            <Link className="hicon help" to="/login">
+              <Icon name="user" />
+              <span>{user ? user.name.split(' ')[0] : 'Login'}</span>
+            </Link>
             <button
               className="hicon bagbtn"
               type="button"
@@ -374,6 +379,9 @@ export function Layout({ children }) {
               </Link>
             )
           )}
+          <Link to="/login" onClick={closeDrawer}>
+            {user ? `Account (${user.name.split(' ')[0]})` : 'Login / Sign up'}
+          </Link>
           <Link to="/about" onClick={closeDrawer}>
             About RAG
           </Link>

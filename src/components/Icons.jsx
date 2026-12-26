@@ -70,6 +70,20 @@ export function IconSprite() {
           <rect x="2" y="5" width="20" height="14" rx="4" />
           <path d="m10 9 5 3-5 3V9Z" />
         </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+        </symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24">
+          <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" />
+          <circle cx="12" cy="12" r="3" />
+        </symbol>
+        <symbol id="i-eye-off" viewBox="0 0 24 24">
+          <path d="M3 3l18 18" />
+          <path d="M10.6 10.6a2.5 2.5 0 0 0 3.3 3.3" />
+          <path d="M9.9 5.2A10.7 10.7 0 0 1 12 5c6.2 0 10 7 10 7a16.8 16.8 0 0 1-3.2 4" />
+          <path d="M6.4 6.5A17.2 17.2 0 0 0 2 12s3.8 7 10 7c1.6 0 3-.4 4.3-1" />
+        </symbol>
       </defs>
     </svg>
   );
