@@ -38,6 +38,45 @@ function TrustLogo({ type, alt }) {
   );
 }
 
+function UspIcon({ type }) {
+  switch (type) {
+    case "authentic":
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 2.5 14.7 4.6l3.4-.3 1.1 3.2 2.9 1.8-.9 3.3.9 3.3-2.9 1.8-1.1 3.2-3.4-.3L12 21.5l-2.7-2.1-3.4.3-1.1-3.2-2.9-1.8.9-3.3-.9-3.3 2.9-1.8 1.1-3.2 3.4.3L12 2.5Z" />
+          <path d="m8.8 12.2 2.2 2.2 4.4-4.5" />
+        </svg>
+      );
+    case "shipping":
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.2" />
+          <path d="M2.8 12h18.4" />
+          <path d="M12 2.8a14.5 14.5 0 0 1 0 18.4" />
+          <path d="M12 2.8a14.5 14.5 0 0 0 0 18.4" />
+        </svg>
+      );
+    case "compliant":
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="9" r="6" />
+          <path d="m9.5 9 1.8 1.8 3.4-3.5" />
+          <path d="M8.5 14.3 7.5 21l4.5-2.3L16.5 21l-1-6.7" />
+        </svg>
+      );
+    case "expert":
+    default:
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+          <rect x="3" y="13" width="4" height="6" rx="1.8" />
+          <rect x="17" y="13" width="4" height="6" rx="1.8" />
+          <path d="M19 19v.5a2.5 2.5 0 0 1-2.5 2.5H13" />
+        </svg>
+      );
+  }
+}
+
 export function UspCards() {
   const { config } = useStore();
   return (
@@ -45,42 +84,42 @@ export function UspCards() {
       <div className="ucards">
         <div className="ucard">
           <div className="ic">
-            <Icon name="shield" />
+            <UspIcon type="authentic" />
           </div>
           <h3>100% authentic</h3>
           <p>Sealed packs with batch numbers. Buy direct from RAG and verify any pack online.</p>
-          <Link className="link" to="/authenticity">
-            Check authenticity
+          <Link className="uc-link" to="/authenticity">
+            Check authenticity <Icon name="right" />
           </Link>
         </div>
         <div className="ucard">
           <div className="ic">
-            <Icon name="truck" />
+            <UspIcon type="shipping" />
           </div>
           <h3>India &amp; worldwide</h3>
           <p>Free delivery in India above ₹999. We also ship to selected countries worldwide.</p>
-          <Link className="link" to="/delivery-information">
-            Delivery information
+          <Link className="uc-link" to="/delivery-information">
+            Delivery information <Icon name="right" />
           </Link>
         </div>
         <div className="ucard">
           <div className="ic">
-            <Icon name="shield" />
+            <UspIcon type="compliant" />
           </div>
           <h3>Registered &amp; compliant</h3>
           <p>FSSAI, GST and MSME registered. Products sourced from FSSAI-licensed manufacturers.</p>
-          <Link className="link" to="/our-quality">
-            Our quality
+          <Link className="uc-link" to="/our-quality">
+            Our quality <Icon name="right" />
           </Link>
         </div>
         <div className="ucard">
           <div className="ic">
-            <Icon name="chat" />
+            <UspIcon type="expert" />
           </div>
           <h3>Talk to an expert</h3>
           <p>Not sure what to take? Message us and we will help you choose the right product.</p>
-          <a className="link" href={`https://wa.me/${config.whatsapp}`} rel="noopener noreferrer">
-            Chat on WhatsApp
+          <a className="uc-link" href={`https://wa.me/${config.whatsapp}`} rel="noopener noreferrer">
+            Chat on WhatsApp <Icon name="right" />
           </a>
         </div>
       </div>

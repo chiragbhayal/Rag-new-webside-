@@ -96,9 +96,9 @@ export function HomePage() {
             </div>
           </div>
         </div>
-        <nav className="chips" aria-label="Popular categories">
+        <nav className="hchips" aria-label="Popular categories">
           {CHIPS.map(([label, to]) => (
-            <Link key={label} className="chip" to={to}>
+            <Link key={label} className="hchip" to={to}>
               {label}
             </Link>
           ))}
@@ -192,13 +192,16 @@ export function HomePage() {
 
       <section className="sec wrap">
         <div className="pbanner pl">
-          <img
-            src="/assets/img/banner-sport-v2.jpg"
-            alt="Gomzi Supplement The Legacy of RAG ATP Creatine Monohydrate tub with scoop on pedestal"
-            width="1600"
-            height="695"
-            loading="lazy"
-          />
+          <picture>
+            <source media="(max-width: 760px)" srcSet="/assets/img/banner-sport-mobile.jpg" />
+            <img
+              src="/assets/img/banner-sport-v2.jpg"
+              alt="Gomzi Supplement The Legacy of RAG ATP Creatine Monohydrate tub with scoop on pedestal"
+              width="1600"
+              height="695"
+              loading="lazy"
+            />
+          </picture>
           <div className="copy">
             <span className="eyebrow">Sports nutrition</span>
             <h2>Train harder. Recover faster.</h2>
@@ -225,13 +228,16 @@ export function HomePage() {
 
       <section className="sec wrap">
         <div className="pbanner pl ph">
-          <img
-            src="/assets/img/banner-health-v2.jpg"
-            alt="Gomzi Multi+ daily multivitamin bottle with tablets on wooden pedestal"
-            width="1600"
-            height="723"
-            loading="lazy"
-          />
+          <picture>
+            <source media="(max-width: 760px)" srcSet="/assets/img/banner-health-mobile.jpg" />
+            <img
+              src="/assets/img/banner-health-v2.jpg"
+              alt="Gomzi Multi+ daily multivitamin bottle with tablets on wooden pedestal"
+              width="1600"
+              height="723"
+              loading="lazy"
+            />
+          </picture>
           <div className="copy">
             <span className="eyebrow">Tablets &amp; capsules</span>
             <h2>Daily health, made simple</h2>

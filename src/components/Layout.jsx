@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { NAV_ITEMS, FOOTER_COLUMNS } from '../data/navigation';
 import { Icon, IconSprite } from './Icons';
+import { CookieBanner } from './CookieBanner';
 import { filterAndSortProducts, minProductPrice } from '../utils/productSearch';
 
 export function CartLine({ line, index, editable = true, formatOverride = null }) {
@@ -519,6 +520,8 @@ export function Layout({ children }) {
           </div>
         </div>
       </footer>
+
+      <CookieBanner />
 
       <a
         className="wa"
