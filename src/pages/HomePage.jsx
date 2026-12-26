@@ -28,13 +28,13 @@ const CHIPS = [
   ["Peanut Butter", "/peanut-butter"]
 ];
 
-const GOAL_IMG = {
-  muscle: "whey-protein-blend",
-  lean: "garcinia-green-tea",
-  mass: "mass-gainer",
-  energy: "pre-workout",
-  health: "apex-multivitamin",
-  women: "biotin"
+const GOAL_META = {
+  muscle: { img: "whey-protein-blend", tag: "Strength", sub: "Protein, creatine & aminos" },
+  lean: { img: "garcinia-green-tea", tag: "Weight Loss", sub: "Lean protein & fat support" },
+  mass: { img: "mass-gainer", tag: "Bulking", sub: "Calorie-dense gainers & food" },
+  energy: { img: "pre-workout", tag: "Performance", sub: "Pre-workout, energy & focus" },
+  health: { img: "apex-multivitamin", tag: "Wellness", sub: "Vitamins, minerals & omega 3" },
+  women: { img: "biotin", tag: "For Her", sub: "PCOS, biotin, iron & skin" }
 };
 
 const FORMAT_IMG = {
@@ -111,6 +111,8 @@ export function HomePage() {
         linkLabel="Shop bestsellers"
         linkTo="/shop#bestsellers"
         products={best}
+        autoScroll
+        interval={2800}
       />
 
       <section className="sec wrap">
@@ -142,6 +144,8 @@ export function HomePage() {
         linkLabel="Shop trending"
         linkTo="/shop#trending"
         products={trend}
+        autoScroll
+        interval={3400}
       />
 
       <section className="sec wrap">
@@ -154,22 +158,27 @@ export function HomePage() {
         <div className="goals">
           {["muscle", "lean", "mass", "energy", "health", "women"].map((k) => {
             const g = GOALS[k];
-            const imgProd = productsById[GOAL_IMG[k]];
+            const meta = GOAL_META[k];
+            const imgProd = productsById[meta.img];
             return (
-              <Link className="goal" key={k} to={`/goal-${g.slug}`}>
-                <div className="gi">
+              <Link className="goalcard" key={k} to={`/goal-${g.slug}`}>
+                <div className="gthumb">
                   {imgProd && (
                     <img
                       src={imgProd.img}
                       alt={`RAG products to ${g.name.toLowerCase()}`}
-                      width="600"
-                      height="600"
+                      width="160"
+                      height="160"
                       loading="lazy"
                     />
                   )}
                 </div>
-                <span>
-                  {g.name}
+                <div className="gbody">
+                  <span className="gtag">{meta.tag}</span>
+                  <h3>{g.name}</h3>
+                  <p>{meta.sub}</p>
+                </div>
+                <span className="garrow" aria-hidden="true">
                   <Icon name="right" />
                 </span>
               </Link>
@@ -235,6 +244,8 @@ export function HomePage() {
         linkLabel="Shop all"
         linkTo="/capsules"
         products={caps}
+        autoScroll
+        interval={3100}
       />
 
       <section className="sec wrap">
@@ -273,6 +284,8 @@ export function HomePage() {
         linkLabel="Shop new"
         linkTo="/shop#new"
         products={newest}
+        autoScroll
+        interval={3700}
       />
 
       <UspCards />

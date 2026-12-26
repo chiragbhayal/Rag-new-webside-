@@ -214,7 +214,7 @@ export function CheckoutPage() {
         name: 'RAG',
         description: 'Order on ragnutrition.com',
         prefill: { name: form.name, email: form.email, contact: form.phone },
-        theme: { color: '#0A0A0A' },
+        theme: { color: '#682010' },
         handler: async (resp) => {
           const vr = await fetch(`${config.apiBase}/verify-payment`, {
             method: 'POST',

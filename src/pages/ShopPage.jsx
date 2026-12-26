@@ -3,32 +3,40 @@ import { Link, useLocation } from "react-router-dom";
 import { useStore } from "../context/StoreContext";
 import { ProductCard } from "../components/ProductCard";
 import { Breadcrumbs, UspCards } from "../components/SharedSections";
+import { filterAndSortProducts, getFacetOptions, PRICE_BANDS } from "../utils/productSearch";
 
 const FILTER_MAP = {
-  bestsellers: { tag: "best", label: "Bestsellers" },
-  trending: { tag: "trend", label: "Trending" },
-  new: { tag: "new", label: "New products" }
+  bestsellers: "best",
+  trending: "trend",
+  new: "new"
 };
 
 export function ShopPage() {
   const { products } = useStore();
   const location = useLocation();
   const [sortBy, setSortBy] = useState("featured");
+  const [cat, setCat] = useState("all");
+  const [form, setForm] = useState("all");
+  const [price, setPrice] = useState("all");
 
   const activeHash = location.hash.replace("#", "");
-  const activeFilter = FILTER_MAP[activeHash] || null;
+  const activeTag = FILTER_MAP[activeHash] || "all";
 
-  const visibleProducts = useMemo(() => {
-    const list = activeFilter
-      ? products.filter((p) => p.tags.includes(activeFilter.tag))
-      : products.slice();
+  const { categories, forms } = useMemo(() => getFacetOptions(products), [products]);
 
-    const minPrice = (p) => Math.min(...p.sizes.map((s) => s.price));
-    if (sortBy === "low") list.sort((a, b) => minPrice(a) - minPrice(b));
-    if (sortBy === "high") list.sort((a, b) => minPrice(b) - minPrice(a));
-    if (sortBy === "az") list.sort((a, b) => a.name.localeCompare(b.name));
-    return list;
-  }, [products, activeFilter, sortBy]);
+  const visibleProducts = useMemo(
+    () =>
+      filterAndSortProducts(products, {
+        cat,
+        form,
+        tag: activeTag,
+        price,
+        sort: sortBy
+      }),
+    [products, cat, form, activeTag, price, sortBy]
+  );
+
+  const hasFilter = cat !== "all" || form !== "all" || price !== "all" || sortBy !== "featured";
 
   return (
     <>
@@ -44,7 +52,7 @@ export function ShopPage() {
         </div>
 
         <nav className="chips" aria-label="Filter" style={{ paddingTop: 0, marginBottom: 12 }}>
-          <Link className={`chip${!activeFilter ? " on" : ""}`} to="/shop#all">
+          <Link className={`chip${activeTag === "all" ? " on" : ""}`} to="/shop#all">
             All
           </Link>
           <Link
@@ -61,11 +69,43 @@ export function ShopPage() {
           </Link>
         </nav>
 
-        <div className="toolbar">
-          <span className="count">
-            {visibleProducts.length} product{visibleProducts.length === 1 ? "" : "s"}
-          </span>
+        <div className="fbar" aria-label="Filter products">
           <label>
+            <span className="sr">Category</span>
+            <select value={cat} onChange={(e) => setCat(e.target.value)}>
+              <option value="all">All categories</option>
+              {categories.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label>
+            <span className="sr">Format</span>
+            <select value={form} onChange={(e) => setForm(e.target.value)}>
+              <option value="all">All formats</option>
+              {forms.map((f) => (
+                <option key={f} value={f}>
+                  {f}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label>
+            <span className="sr">Price range</span>
+            <select value={price} onChange={(e) => setPrice(e.target.value)}>
+              {PRICE_BANDS.map((b) => (
+                <option key={b.value} value={b.value}>
+                  {b.label}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="fsort">
             <span className="sr">Sort by</span>
             <select value={sortBy} onChange={(e) => setSortBy(e.target.value)}>
               <option value="featured">Sort: Featured</option>
@@ -74,13 +114,51 @@ export function ShopPage() {
               <option value="az">Name: A–Z</option>
             </select>
           </label>
+
+          {hasFilter && (
+            <button
+              type="button"
+              className="fclear"
+              onClick={() => {
+                setCat("all");
+                setForm("all");
+                setPrice("all");
+                setSortBy("featured");
+              }}
+            >
+              Clear filters
+            </button>
+          )}
         </div>
 
-        <div className="grid">
-          {visibleProducts.map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
+        <div className="toolbar" style={{ marginTop: 10 }}>
+          <span className="count">
+            {visibleProducts.length} product{visibleProducts.length === 1 ? "" : "s"}
+          </span>
         </div>
+
+        {visibleProducts.length > 0 ? (
+          <div className="grid">
+            {visibleProducts.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        ) : (
+          <div className="empty">
+            <p>No products match these filters.</p>
+            <button
+              type="button"
+              className="btn ghost"
+              onClick={() => {
+                setCat("all");
+                setForm("all");
+                setPrice("all");
+              }}
+            >
+              Reset filters
+            </button>
+          </div>
+        )}
       </section>
 
       <UspCards />

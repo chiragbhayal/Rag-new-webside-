@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { Icon } from "./Icons";
-import { SEALS, STACKS } from "../data/siteData";
+import { STACKS } from "../data/siteData";
 import { useStore } from "../context/StoreContext";
 
 export function Breadcrumbs({ items }) {
@@ -25,61 +25,16 @@ export function Breadcrumbs({ items }) {
   );
 }
 
-function SealBadge({ index, main, ring, sub }) {
-  const pid = `sp${index}`;
-  const fs = main.length <= 3 ? 30 : main.length <= 5 ? 25 : 21;
+function TrustLogo({ type, alt }) {
   return (
-    <svg
-      className="seal"
-      viewBox="0 0 200 200"
-      role="img"
-      aria-label={`${main} ${sub.toLowerCase()}`}
-    >
-      <defs>
-        <path id={pid} d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" />
-      </defs>
-      <circle cx="100" cy="100" r="97" fill="#0E0E0E" />
-      <circle cx="100" cy="100" r="91" fill="none" stroke="#B08D4C" strokeWidth="2" />
-      <circle
-        cx="100"
-        cy="100"
-        r="56"
-        fill="none"
-        stroke="#B08D4C"
-        strokeWidth="1.2"
-        strokeDasharray="2 3"
-      />
-      <text fontFamily="Outfit,Arial,sans-serif" fontSize="11.5" fontWeight="600" fill="#D4B97F">
-        <textPath href={`#${pid}`} startOffset="0" textLength="448" lengthAdjust="spacing">
-          {ring + ring}
-        </textPath>
-      </text>
-      <text
-        x="100"
-        y={Math.round(104 + fs * 0.32)}
-        textAnchor="middle"
-        fontFamily="Outfit,Arial,sans-serif"
-        fontSize={fs}
-        fontWeight="800"
-        fill="#FFFFFF"
-        letterSpacing="1"
-      >
-        {main}
-      </text>
-      <text
-        x="100"
-        y={Math.round(128 + fs * 0.1)}
-        textAnchor="middle"
-        fontFamily="Outfit,Arial,sans-serif"
-        fontSize="9.5"
-        fontWeight="600"
-        fill="#D4B97F"
-        letterSpacing="2"
-      >
-        {sub}
-      </text>
-      <path d="M86 66 l14 -10 l14 10" fill="none" stroke="#B08D4C" strokeWidth="2" />
-    </svg>
+    <img
+      src={`/assets/badges/${type}.png`}
+      alt={alt}
+      className="tlogo-img"
+      width="58"
+      height="58"
+      loading="lazy"
+    />
   );
 }
 
@@ -130,12 +85,27 @@ export function UspCards() {
         </div>
       </div>
       <div className="certwrap">
-        <p className="eyebrow" style={{ textAlign: "center", display: "block" }}>
-          Registered · Authentic · Trusted
-        </p>
-        <div className="seals">
-          {SEALS.map(([main, ring, sub], i) => (
-            <SealBadge key={main} index={i} main={main} ring={ring} sub={sub} />
+        <p className="eyebrow certhead">Registered · Authentic · Trusted</p>
+        <div className="pillwrap">
+          {[
+            { type: "fssai", title: "FSSAI", sub: `Reg. ${config.fssai}` },
+            { type: "gst", title: "GST", sub: "Verified Business" },
+            { type: "msme", title: "MSME / Udyam", sub: "Govt. Registered" },
+            { type: "india", title: "Made in India", sub: "Proudly Indian" },
+            { type: "genuine", title: "100% Authentic", sub: "Genuine Products" },
+            { type: "sealed", title: "Tamper-Proof", sub: "Sealed & Batch Coded" },
+            { type: "razorpay", title: "Razorpay", sub: "Secure Checkout" },
+            { type: "cod", title: "COD", sub: "Cash on Delivery" }
+          ].map((item) => (
+            <div className="certpill" key={item.type}>
+              <div className="cpicon">
+                <TrustLogo type={item.type} alt={item.title} />
+              </div>
+              <div className="cptext">
+                <b>{item.title}</b>
+                <span>{item.sub}</span>
+              </div>
+            </div>
           ))}
         </div>
       </div>

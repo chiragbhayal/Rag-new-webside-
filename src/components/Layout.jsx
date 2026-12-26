@@ -1,8 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { NAV_ITEMS, FOOTER_COLUMNS } from '../data/navigation';
 import { Icon, IconSprite } from './Icons';
+import { filterAndSortProducts, minProductPrice } from '../utils/productSearch';
 
 export function CartLine({ line, index, editable = true, formatOverride = null }) {
   const { productsById, priceOf, lineImg, fmt, setLineQty, closeDrawer } = useStore();
@@ -88,6 +89,7 @@ export function FreeShippingBar({ subtotal }) {
 export function Layout({ children }) {
   const {
     config,
+    products,
     productsById,
     region,
     setRegion,
@@ -101,19 +103,50 @@ export function Layout({ children }) {
     toast
   } = useStore();
   const [searchTerm, setSearchTerm] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const searchWrapRef = useRef(null);
   const navigate = useNavigate();
   const location = useLocation();
 
+  const liveMatches = useMemo(() => {
+    const q = searchTerm.trim();
+    if (!q) return [];
+    return filterAndSortProducts(products, { query: q });
+  }, [products, searchTerm]);
+
   useEffect(() => {
     closeDrawer();
+    setSearchOpen(false);
+    if (location.pathname === '/search') {
+      const qs = new URLSearchParams(location.search).get('q') || '';
+      setSearchTerm(qs);
+    }
     if (!location.hash) {
       window.scrollTo(0, 0);
     }
   }, [location.pathname, location.search]);
 
+  useEffect(() => {
+    const onDocClick = (e) => {
+      if (searchWrapRef.current && !searchWrapRef.current.contains(e.target)) {
+        setSearchOpen(false);
+      }
+    };
+    const onEsc = (e) => {
+      if (e.key === 'Escape') setSearchOpen(false);
+    };
+    document.addEventListener('mousedown', onDocClick);
+    document.addEventListener('keydown', onEsc);
+    return () => {
+      document.removeEventListener('mousedown', onDocClick);
+      document.removeEventListener('keydown', onEsc);
+    };
+  }, []);
+
   const onSearchSubmit = (e) => {
     e.preventDefault();
     const q = searchTerm.trim();
+    setSearchOpen(false);
     navigate(q ? `/search?q=${encodeURIComponent(q)}` : '/search');
   };
 
@@ -159,7 +192,7 @@ export function Layout({ children }) {
           <Link className="logo" to="/" aria-label="RAG home">
             <img src="/assets/rag-logo.png" alt="RAG Nutrition" width="150" height="54" />
           </Link>
-          <form className="search" role="search" onSubmit={onSearchSubmit}>
+          <form className="search" role="search" onSubmit={onSearchSubmit} ref={searchWrapRef}>
             <label className="sr" htmlFor="q">
               Search products
             </label>
@@ -170,11 +203,62 @@ export function Layout({ children }) {
               placeholder="Search for whey, creatine, omega 3…"
               autoComplete="off"
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onFocus={() => setSearchOpen(true)}
+              onChange={(e) => {
+                setSearchTerm(e.target.value);
+                setSearchOpen(true);
+              }}
             />
+            {searchTerm && (
+              <button
+                type="button"
+                className="sclear"
+                aria-label="Clear search"
+                onClick={() => {
+                  setSearchTerm('');
+                  setSearchOpen(false);
+                }}
+              >
+                ×
+              </button>
+            )}
             <button type="submit" aria-label="Search">
               <Icon name="search" />
             </button>
+            {searchOpen && searchTerm.trim() && (
+              <div className="sdrop" role="listbox" aria-label="Search suggestions">
+                {liveMatches.length > 0 ? (
+                  <>
+                    {liveMatches.slice(0, 6).map((p) => (
+                      <Link
+                        key={p.id}
+                        className="sitem"
+                        to={p.url}
+                        onClick={() => setSearchOpen(false)}
+                      >
+                        <img src={p.img} alt="" width="44" height="44" />
+                        <div>
+                          <b>{p.name}</b>
+                          <span>
+                            {p.cat} · {p.form}
+                          </span>
+                        </div>
+                        <small>{fmt(minProductPrice(p))}</small>
+                      </Link>
+                    ))}
+                    <Link
+                      className="sall"
+                      to={`/search?q=${encodeURIComponent(searchTerm.trim())}`}
+                      onClick={() => setSearchOpen(false)}
+                    >
+                      View all {liveMatches.length} result{liveMatches.length === 1 ? '' : 's'} →
+                    </Link>
+                  </>
+                ) : (
+                  <div className="sempty">No products match &quot;{searchTerm.trim()}&quot;</div>
+                )}
+              </div>
+            )}
           </form>
           <div className="hicons">
             <Link className="hicon help" to="/contact">
@@ -361,7 +445,7 @@ export function Layout({ children }) {
           <div className="fcols">
             <div className="fabout">
               <Link className="logo" to="/" aria-label="RAG Strength & Nutrition home">
-                <img src="/assets/rag-logo-light.png" alt="RAG Nutrition" width="176" height="63" />
+                <img src="/assets/rag-logo.png" alt="RAG Nutrition" width="176" height="63" />
               </Link>
               <span className="fname">{config.legal}</span>
               <p style={{ marginTop: 12 }}>
