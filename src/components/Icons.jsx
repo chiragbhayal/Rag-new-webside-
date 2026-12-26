@@ -9,11 +9,15 @@ export function IconSprite() {
           <path d="m20 20-3.5-3.5" />
         </symbol>
         <symbol id="i-bag" viewBox="0 0 24 24">
-          <path d="M6 8h12l-1 12H7L6 8Z" />
-          <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          <path d="M5.5 8.5h13l-1.1 10.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8L5.5 8.5Z" />
+          <path d="M8.5 8.5V7a3.5 3.5 0 0 1 7 0v1.5" />
+          <path d="M9.5 12v.01M14.5 12v.01" strokeWidth="2.2" />
         </symbol>
         <symbol id="i-chat" viewBox="0 0 24 24">
-          <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" />
+          <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+          <rect x="3" y="13" width="4" height="6" rx="1.8" />
+          <rect x="17" y="13" width="4" height="6" rx="1.8" />
+          <path d="M19 19v.5a2.5 2.5 0 0 1-2.5 2.5H13" />
         </symbol>
         <symbol id="i-menu" viewBox="0 0 24 24">
           <path d="M4 7h16M4 12h16M4 17h16" />

@@ -117,13 +117,16 @@ export function HomePage() {
 
       <section className="sec wrap">
         <div className="pbanner pr">
-          <img
-            src="/assets/img/banner-whey.webp"
-            alt="RAG Whey Protein Blend tub with a scoop of chocolate protein powder"
-            width="2000"
-            height="870"
-            loading="lazy"
-          />
+          <picture>
+            <source media="(max-width: 760px)" srcSet="/assets/img/banner-whey-mobile.jpg" />
+            <img
+              src="/assets/img/banner-whey-v2.jpg"
+              alt="Gomzi Supplements The Legacy of RAG Whey Protein Blend tub with chocolate cubes and scoop"
+              width="1600"
+              height="694"
+              loading="lazy"
+            />
+          </picture>
           <div className="copy">
             <span className="eyebrow">Bestseller</span>
             <h2>The RAG whey range</h2>
@@ -190,10 +193,10 @@ export function HomePage() {
       <section className="sec wrap">
         <div className="pbanner pl">
           <img
-            src="/assets/img/banner-sport.webp"
-            alt="RAG ATP Creatine Monohydrate tub with a scoop"
-            width="2000"
-            height="870"
+            src="/assets/img/banner-sport-v2.jpg"
+            alt="Gomzi Supplement The Legacy of RAG ATP Creatine Monohydrate tub with scoop on pedestal"
+            width="1600"
+            height="695"
             loading="lazy"
           />
           <div className="copy">
@@ -210,13 +213,23 @@ export function HomePage() {
         </div>
       </section>
 
+      <ProductRail
+        id="daily"
+        title="Tablets, capsules & softgels"
+        linkLabel="Shop all"
+        linkTo="/capsules"
+        products={caps}
+        autoScroll
+        interval={3100}
+      />
+
       <section className="sec wrap">
         <div className="pbanner pl ph">
           <img
-            src="/assets/img/banner-health.webp"
-            alt="RAG Apex Multivitamin tablets on a kitchen counter"
-            width="2000"
-            height="1746"
+            src="/assets/img/banner-health-v2.jpg"
+            alt="Gomzi Multi+ daily multivitamin bottle with tablets on wooden pedestal"
+            width="1600"
+            height="723"
             loading="lazy"
           />
           <div className="copy">
@@ -237,16 +250,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      <ProductRail
-        id="daily"
-        title="Tablets, capsules & softgels"
-        linkLabel="Shop all"
-        linkTo="/capsules"
-        products={caps}
-        autoScroll
-        interval={3100}
-      />
 
       <section className="sec wrap">
         <div className="sechead">
@@ -300,7 +303,7 @@ export function HomePage() {
             All articles
           </Link>
         </div>
-        <div className="posts">
+        <div className="bgrid">
           {HOME_POSTS.map((post) => (
             <PostCard key={post.slug} post={post} />
           ))}

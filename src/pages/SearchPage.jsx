@@ -3,6 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { useStore } from "../context/StoreContext";
 import { ProductCard } from "../components/ProductCard";
 import { Breadcrumbs, UspCards } from "../components/SharedSections";
+import { CustomSelect } from "../components/CustomSelect";
 import {
   filterAndSortProducts,
   getFacetOptions,
@@ -11,6 +12,12 @@ import {
 } from "../utils/productSearch";
 
 const QUICK_TERMS = ["Whey", "Creatine", "Multivitamin", "Omega 3", "Ashwagandha", "Peanut Butter"];
+const SORT_OPTIONS = [
+  { value: "featured", label: "Sort: Featured" },
+  { value: "low", label: "Price: low to high" },
+  { value: "high", label: "Price: high to low" },
+  { value: "az", label: "Name: A–Z" }
+];
 
 export function SearchPage() {
   const { products } = useStore();
@@ -91,61 +98,50 @@ export function SearchPage() {
         </div>
 
         <div className="fbar" aria-label="Filter results">
-          <label>
-            <span className="sr">Category</span>
-            <select value={cat} onChange={(e) => updateParam("cat", e.target.value)}>
-              <option value="all">All categories</option>
-              {categories.map((c) => (
-                <option key={c} value={c}>
-                  {c}
-                </option>
-              ))}
-            </select>
-          </label>
+          <CustomSelect
+            options={[{ value: "all", label: "All categories" }, ...categories.map((c) => ({ value: c, label: c }))]}
+            value={cat}
+            onChange={(v) => updateParam("cat", v)}
+            searchable
+            searchPlaceholder="Search category…"
+            compact
+          />
 
-          <label>
-            <span className="sr">Format</span>
-            <select value={form} onChange={(e) => updateParam("form", e.target.value)}>
-              <option value="all">All formats</option>
-              {forms.map((f) => (
-                <option key={f} value={f}>
-                  {f}
-                </option>
-              ))}
-            </select>
-          </label>
+          <CustomSelect
+            options={[{ value: "all", label: "All formats" }, ...forms.map((f) => ({ value: f, label: f }))]}
+            value={form}
+            onChange={(v) => updateParam("form", v)}
+            searchable
+            searchPlaceholder="Search format…"
+            compact
+          />
 
-          <label>
-            <span className="sr">Tag</span>
-            <select value={tag} onChange={(e) => updateParam("tag", e.target.value)}>
-              {TAG_OPTIONS.map((t) => (
-                <option key={t.value} value={t.value}>
-                  {t.label}
-                </option>
-              ))}
-            </select>
-          </label>
+          <CustomSelect
+            options={TAG_OPTIONS}
+            value={tag}
+            onChange={(v) => updateParam("tag", v)}
+            searchable={false}
+            compact
+          />
 
-          <label>
-            <span className="sr">Price range</span>
-            <select value={price} onChange={(e) => updateParam("price", e.target.value)}>
-              {PRICE_BANDS.map((b) => (
-                <option key={b.value} value={b.value}>
-                  {b.label}
-                </option>
-              ))}
-            </select>
-          </label>
+          <CustomSelect
+            options={PRICE_BANDS}
+            value={price}
+            onChange={(v) => updateParam("price", v)}
+            searchable={false}
+            compact
+          />
 
-          <label className="fsort">
-            <span className="sr">Sort by</span>
-            <select value={sort} onChange={(e) => updateParam("sort", e.target.value)}>
-              <option value="featured">Sort: Featured</option>
-              <option value="low">Price: low to high</option>
-              <option value="high">Price: high to low</option>
-              <option value="az">Name: A–Z</option>
-            </select>
-          </label>
+          <div className="fsort">
+            <CustomSelect
+              options={SORT_OPTIONS}
+              value={sort}
+              onChange={(v) => updateParam("sort", v)}
+              searchable={false}
+              compact
+              alignRight
+            />
+          </div>
 
           {hasActiveFilter && (
             <button type="button" className="fclear" onClick={clearAll}>

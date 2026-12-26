@@ -223,20 +223,24 @@ export function PostCard({ post }) {
   const { productsById } = useStore();
   const lead = productsById[post.leadId];
   return (
-    <article className="post">
-      <Link className="pi" to={`/${post.slug}`}>
-        {lead && <img src={lead.img} alt="" width="640" height="640" loading="lazy" />}
-      </Link>
-      <div className="b">
-        <span className="k">{post.kind}</span>
-        <h3>
-          <Link to={`/${post.slug}`}>{post.title}</Link>
-        </h3>
-        <p>{post.desc}</p>
-        <Link className="link" to={`/${post.slug}`} style={{ marginTop: "auto" }}>
-          Read article
-        </Link>
+    <Link className="bl-card" to={`/${post.slug}`}>
+      <div className="bl-thumb">
+        {lead && <img src={lead.img} alt={post.title} width="320" height="320" loading="lazy" />}
       </div>
-    </article>
+      <div className="bl-cbody">
+        <div className="bl-cmeta">
+          <span className="bl-tag">{post.kind}</span>
+          <span>RAG Guide</span>
+        </div>
+        <h3>{post.title}</h3>
+        <p>{post.desc}</p>
+        <div className="bl-foot">
+          <span>Read article</span>
+          <span className="bl-read">
+            Read <Icon name="right" />
+          </span>
+        </div>
+      </div>
+    </Link>
   );
 }

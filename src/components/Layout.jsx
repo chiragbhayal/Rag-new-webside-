@@ -266,7 +266,7 @@ export function Layout({ children }) {
               <span>Help</span>
             </Link>
             <button
-              className="hicon"
+              className="hicon bagbtn"
               type="button"
               onClick={() => openDrawer('cart')}
               aria-label="Open basket"

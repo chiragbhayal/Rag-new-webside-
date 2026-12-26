@@ -2,6 +2,17 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { CartLine } from '../components/Layout';
+import { CustomSelect } from '../components/CustomSelect';
+
+const COUNTRY_OPTIONS = [
+  { value: 'IN', label: 'India' },
+  { value: 'AE', label: 'United Arab Emirates' },
+  { value: 'US', label: 'United States' },
+  { value: 'GB', label: 'United Kingdom' },
+  { value: 'CA', label: 'Canada' },
+  { value: 'AU', label: 'Australia' },
+  { value: 'SG', label: 'Singapore' }
+];
 
 export function CheckoutPage() {
   const {
@@ -336,19 +347,15 @@ export function CheckoutPage() {
                 </div>
                 <div className="field">
                   <label htmlFor="f-country">Country *</label>
-                  <select
+                  <CustomSelect
                     id="f-country"
+                    name="country"
+                    options={COUNTRY_OPTIONS}
                     value={form.country}
-                    onChange={(e) => onField('country', e.target.value)}
-                  >
-                    <option value="IN">India</option>
-                    <option value="AE">United Arab Emirates</option>
-                    <option value="US">United States</option>
-                    <option value="GB">United Kingdom</option>
-                    <option value="CA">Canada</option>
-                    <option value="AU">Australia</option>
-                    <option value="SG">Singapore</option>
-                  </select>
+                    onChange={(v) => onField('country', v)}
+                    searchable
+                    searchPlaceholder="Search country…"
+                  />
                 </div>
               </div>
             </fieldset>

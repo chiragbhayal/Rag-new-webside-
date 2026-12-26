@@ -9,7 +9,9 @@ export function CustomSelect({
   onChange,
   placeholder = 'Select an option',
   searchable = true,
-  searchPlaceholder = 'Search…'
+  searchPlaceholder = 'Search…',
+  compact = false,
+  alignRight = false
 }) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
@@ -60,7 +62,12 @@ export function CustomSelect({
   };
 
   return (
-    <div className={`csel${open ? ' open' : ''}`} ref={wrapRef}>
+    <div
+      className={`csel${open ? ' open' : ''}${compact ? ' compact' : ''}${
+        alignRight ? ' align-right' : ''
+      }`}
+      ref={wrapRef}
+    >
       {name && <input type="hidden" name={name} value={value || ''} />}
       <button
         id={id}

@@ -3,6 +3,14 @@ import { Link } from "react-router-dom";
 import { useStore } from "../context/StoreContext";
 import { ProductCard } from "../components/ProductCard";
 import { Breadcrumbs, UspCards } from "../components/SharedSections";
+import { CustomSelect } from "../components/CustomSelect";
+
+const SORT_OPTIONS = [
+  { value: "featured", label: "Sort: Featured" },
+  { value: "low", label: "Price: low to high" },
+  { value: "high", label: "Price: high to low" },
+  { value: "az", label: "Name: A–Z" }
+];
 
 export function ListingPage({ listing }) {
   const { productsById } = useStore();
@@ -45,15 +53,16 @@ export function ListingPage({ listing }) {
           <span className="count">
             {items.length} product{items.length === 1 ? "" : "s"}
           </span>
-          <label>
-            <span className="sr">Sort by</span>
-            <select value={sortBy} onChange={(e) => setSortBy(e.target.value)}>
-              <option value="featured">Sort: Featured</option>
-              <option value="low">Price: low to high</option>
-              <option value="high">Price: high to low</option>
-              <option value="az">Name: A–Z</option>
-            </select>
-          </label>
+          <div>
+            <CustomSelect
+              options={SORT_OPTIONS}
+              value={sortBy}
+              onChange={setSortBy}
+              searchable={false}
+              compact
+              alignRight
+            />
+          </div>
         </div>
 
         <div className="grid">
