@@ -24,7 +24,9 @@ export function ProductCard({ product }) {
     <article className="card">
       <Link className="imgbox" to={product.url}>
         {tag && <span className={tag.cls}>{tag.label}</span>}
-        <img src={product.img} alt={`RAG ${product.name}`} width="400" height="400" loading="lazy" />
+        {product.img && (
+          <img src={product.img} alt={`RAG ${product.name}`} width="400" height="400" loading="lazy" />
+        )}
       </Link>
       <span className="form">{product.form}</span>
       <h3>

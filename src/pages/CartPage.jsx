@@ -4,7 +4,13 @@ import { useStore } from '../context/StoreContext';
 import { CartLine, FreeShippingBar } from '../components/Layout';
 
 export function CartPage() {
-  const { config, cart, subtotal, itemCount, fmt } = useStore();
+  const { config, cart, subtotal, itemCount, fmt, user } = useStore();
+  let hasSession = false;
+  try {
+    hasSession = Boolean(user && localStorage.getItem('rag-user-token'));
+  } catch {
+    hasSession = false;
+  }
 
   return (
     <>
@@ -68,8 +74,8 @@ export function CartPage() {
                     <span>{fmt(subtotal)}</span>
                   </div>
                 </div>
-                <Link className="btn block" to="/checkout" style={{ marginTop: 16 }}>
-                  Checkout securely
+                <Link className="btn block" to={hasSession ? '/checkout' : '/login?next=/checkout'} style={{ marginTop: 16 }}>
+                  {hasSession ? 'Checkout securely' : 'Sign in to checkout'}
                 </Link>
                 <p className="note" style={{ marginTop: 10 }}>
                   UPI · Cards · Net banking · Wallets · COD

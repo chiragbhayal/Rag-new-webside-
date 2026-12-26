@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { ProductRail } from '../components/ProductRail';
+import { ProductReviews } from '../components/ProductReviews';
 import { Icon } from '../components/Icons';
 import { TAG_LABELS } from '../data/siteData';
 
@@ -47,7 +48,13 @@ export function ProductPage({ product }) {
 
   const handleBuyNow = () => {
     addToCart(product.id, selectedSize, selectedFlavour, qty, true);
-    navigate('/checkout');
+    let hasToken = false;
+    try {
+      hasToken = Boolean(localStorage.getItem('rag-user-token'));
+    } catch {
+      hasToken = false;
+    }
+    navigate(hasToken ? '/checkout' : '/login?next=/checkout');
   };
 
   return (
@@ -74,13 +81,15 @@ export function ProductPage({ product }) {
         <div className="pdp">
           <div className="gallery">
             <div className="gmain">
-              <img
-                src={mainImg}
-                alt={`RAG ${product.name}`}
-                width="900"
-                height="900"
-                fetchPriority="high"
-              />
+              {mainImg && (
+                <img
+                  src={mainImg}
+                  alt={`RAG ${product.name}`}
+                  width="900"
+                  height="900"
+                  fetchPriority="high"
+                />
+              )}
             </div>
           </div>
 
@@ -220,17 +229,21 @@ export function ProductPage({ product }) {
 
             {product.accordions && product.accordions.length > 0 && (
               <div className="acc">
-                {product.accordions.map((acc) => (
-                  <details key={acc.title} open={acc.open}>
-                    <summary>{acc.title}</summary>
-                    <div className="in" dangerouslySetInnerHTML={{ __html: acc.html }} />
-                  </details>
-                ))}
+                {product.accordions
+                  .filter((acc) => String(acc.title || '').toLowerCase() !== 'reviews')
+                  .map((acc) => (
+                    <details key={acc.title} open={acc.open}>
+                      <summary>{acc.title}</summary>
+                      <div className="in" dangerouslySetInnerHTML={{ __html: acc.html }} />
+                    </details>
+                  ))}
               </div>
             )}
           </div>
         </div>
       </section>
+
+      <ProductReviews product={product} />
 
       {relatedProducts.length > 0 && (
         <ProductRail title="You may also like" products={relatedProducts} />

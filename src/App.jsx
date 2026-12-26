@@ -10,21 +10,52 @@ import { SearchPage } from './pages/SearchPage';
 import { CartPage } from './pages/CartPage';
 import { CheckoutPage } from './pages/CheckoutPage';
 import { OrderConfirmedPage } from './pages/OrderConfirmedPage';
+import { TrackOrderPage } from './pages/TrackOrderPage';
 import { BlogIndexPage, BlogPostPage } from './pages/BlogPage';
 import { InfoPage } from './pages/InfoPage';
 import { LoginPage } from './pages/LoginPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { MaintenanceModal } from './components/MaintenanceModal';
 import listingsData from './data/listings.json';
 import blogsData from './data/blogs.json';
 import infoPagesData from './data/infoPages.json';
 
 function DynamicRoute() {
   const { slug: rawSlug } = useParams();
-  const { productsById } = useStore();
+  const { products, productsById, categories, categoriesBySlug } = useStore();
   const slug = (rawSlug || '').replace(/\.html$/i, '');
+  const slugLower = slug.toLowerCase();
 
-  const product = productsById[slug];
-  const listing = listingsData[slug];
+  const product = productsById[slug] || productsById[slugLower];
+  const staticListing = listingsData[slug] || listingsData[slugLower];
+  const dynamicCat = categoriesBySlug[slugLower];
+  const listing = staticListing || (dynamicCat
+    ? {
+        slug: dynamicCat.slug,
+        title: dynamicCat.seoTitle || `${dynamicCat.name} | RAG Strength & Nutrition`,
+        heading: dynamicCat.name,
+        intro: dynamicCat.description || `Explore our ${dynamicCat.name} collection.`,
+        crumbs: [
+          { label: 'Home', to: '/' },
+          ...(dynamicCat.parentSlug && categoriesBySlug[dynamicCat.parentSlug]
+            ? [{ label: categoriesBySlug[dynamicCat.parentSlug].name, to: categoriesBySlug[dynamicCat.parentSlug].url || `/${dynamicCat.parentSlug}` }]
+            : []),
+          { label: dynamicCat.name },
+        ],
+        pills: categories
+          .filter((c) => dynamicCat.parentSlug ? c.parentSlug === dynamicCat.parentSlug : c.parentSlug === dynamicCat.slug)
+          .map((c) => ({ label: c.name, to: c.url || `/${c.slug}` })),
+        productIds: products
+          .filter((p) => {
+            const pCat = String(p.cat || '').toLowerCase();
+            const pSub = String(p.sub || '').toLowerCase();
+            const cName = String(dynamicCat.name || '').toLowerCase();
+            return pCat === cName || pCat === dynamicCat.slug || pSub === cName || pSub === dynamicCat.slug;
+          })
+          .map((p) => p.id),
+        seoHtml: '',
+      }
+    : null);
   const post = blogsData.posts[slug];
   const info = infoPagesData[slug];
 
@@ -115,6 +146,15 @@ export default function App() {
             />
             <Route path="/order-confirmed.html" element={<Navigate to="/order-confirmed" replace />} />
             <Route
+              path="/track-order"
+              element={
+                <Titled title="My Orders & Tracking | RAG Nutrition">
+                  <TrackOrderPage />
+                </Titled>
+              }
+            />
+            <Route path="/track-order.html" element={<Navigate to="/track-order" replace />} />
+            <Route
               path="/blog"
               element={
                 <Titled title="Blog & Guides | RAG Nutrition">
@@ -135,6 +175,7 @@ export default function App() {
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Layout>
+        <MaintenanceModal />
       </BrowserRouter>
     </StoreProvider>
   );

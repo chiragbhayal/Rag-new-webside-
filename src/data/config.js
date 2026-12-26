@@ -27,7 +27,6 @@ export const RAG_CONFIG = {
     RAG200: { type: "flat", value: 200, min: 2499, label: "₹200 off orders above ₹2,499" }
   },
 
-  /* Razorpay (NEVER put Key Secret here — keep secret only in server env) */
-  razorpayKeyId: "rzp_test_XXXXXXXXXXXXXX",
+  /* Razorpay Key ID is served dynamically from Rag-new-api (secret stays strictly server-side) */
   apiBase: "/api"
 };

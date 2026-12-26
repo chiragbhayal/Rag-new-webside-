@@ -223,16 +223,18 @@ export function StacksSection() {
         return (
           <article className="stack" key={stack.name}>
             <div className="simgs">
-              {ps.map((p) => (
-                <img
-                  key={p.id}
-                  src={p.img}
-                  alt={`RAG ${p.name}`}
-                  width="200"
-                  height="200"
-                  loading="lazy"
-                />
-              ))}
+              {ps.map((p) =>
+                p.img ? (
+                  <img
+                    key={p.id}
+                    src={p.img}
+                    alt={`RAG ${p.name}`}
+                    width="200"
+                    height="200"
+                    loading="lazy"
+                  />
+                ) : null
+              )}
             </div>
             <div className="sbody">
               <h3>{stack.name}</h3>
@@ -261,10 +263,21 @@ export function StacksSection() {
 export function PostCard({ post }) {
   const { productsById } = useStore();
   const lead = productsById[post.leadId];
+  const imgSrc = post.img || lead?.img || '';
+  const isBanner = Boolean(post.img) || imgSrc.includes('/img/blog/');
   return (
     <Link className="bl-card" to={`/${post.slug}`}>
       <div className="bl-thumb">
-        {lead && <img src={lead.img} alt={post.title} width="320" height="320" loading="lazy" />}
+        {imgSrc && (
+          <img
+            src={imgSrc}
+            alt={post.title}
+            width="2000"
+            height="1350"
+            className={isBanner ? 'is-banner' : undefined}
+            loading="lazy"
+          />
+        )}
       </div>
       <div className="bl-cbody">
         <div className="bl-cmeta">

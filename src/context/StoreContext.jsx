@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef } from 'react';
-import productsData from '../data/products.json';
 import { RAG_CONFIG } from '../data/config';
+import { ragPublicFetch } from '../lib/api';
 
 const StoreContext = createContext(null);
 
@@ -21,21 +21,115 @@ function writeStorage(key, value) {
   }
 }
 
+function normalizeProduct(p) {
+  if (!p) return null;
+  const slug = String(p.slug || p.id || '').trim().toLowerCase();
+  if (!slug) return null;
+  const sizes = Array.isArray(p.sizes) && p.sizes.length > 0
+    ? p.sizes.map((s) => ({
+        label: String(s.label || 'Standard').trim(),
+        price: Number(s.price) || 0,
+        mrp: Number(s.mrp) || 0,
+        stock: s.stock != null ? Number(s.stock) : 50,
+        sku: String(s.sku || '').trim(),
+      }))
+    : [{ label: 'Standard', price: 0, mrp: 0, stock: 0, sku: '' }];
+
+  return {
+    ...p,
+    id: slug,
+    slug,
+    url: p.url || `/${slug}`,
+    name: String(p.name || slug).trim(),
+    img: String(p.img || '').trim(),
+    gallery: Array.isArray(p.gallery) ? p.gallery : [],
+    sizes,
+    flavours: Array.isArray(p.flavours) ? p.flavours : [],
+    fimg: p.fimg && typeof p.fimg === 'object' ? p.fimg : {},
+    tags: Array.isArray(p.tags) ? p.tags : [],
+    cat: String(p.cat || 'Protein').trim(),
+    sub: String(p.sub || '').trim(),
+    form: String(p.form || 'Powder').trim(),
+    short: String(p.short || '').trim(),
+    facts: Array.isArray(p.facts) ? p.facts : [],
+    keywords: String(p.keywords || `${p.name || ''} ${p.cat || ''} ${p.sub || ''} ${p.short || ''}`).toLowerCase(),
+    accordions: Array.isArray(p.accordions) ? p.accordions : [],
+    related: Array.isArray(p.related) ? p.related : [],
+    crumbs: Array.isArray(p.crumbs) && p.crumbs.length > 0
+      ? p.crumbs
+      : [
+          { label: 'Home', to: '/' },
+          { label: p.cat || 'Shop', to: '/shop' },
+          { label: p.name || slug },
+        ],
+  };
+}
+
 export function StoreProvider({ children }) {
-  const products = productsData;
+  const [products, setProducts] = useState([]);
+  const [categories, setCategories] = useState([]);
+  const [catalogLoading, setCatalogLoading] = useState(true);
+  const [catalogSource, setCatalogSource] = useState('loading');
+
+  const loadCatalog = useCallback(async () => {
+    setCatalogLoading(true);
+    try {
+      const [prodRes, catRes] = await Promise.allSettled([
+        ragPublicFetch('/new-products', { timeoutMs: 8000 }),
+        ragPublicFetch('/new-categories', { timeoutMs: 8000 }),
+      ]);
+
+      if (prodRes.status === 'fulfilled' && Array.isArray(prodRes.value?.data)) {
+        const normalized = prodRes.value.data.map(normalizeProduct).filter(Boolean);
+        setProducts(normalized);
+        setCatalogSource('live');
+      } else {
+        setProducts([]);
+        setCatalogSource('error');
+      }
+      if (catRes.status === 'fulfilled' && Array.isArray(catRes.value?.data)) {
+        setCategories(catRes.value.data);
+      } else {
+        setCategories([]);
+      }
+    } catch {
+      setProducts([]);
+      setCategories([]);
+      setCatalogSource('error');
+    } finally {
+      setCatalogLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadCatalog();
+  }, [loadCatalog]);
+
   const productsById = useMemo(() => {
     const map = {};
     products.forEach((p) => {
       map[p.id] = p;
+      if (p.slug) map[p.slug] = p;
     });
     return map;
   }, [products]);
 
+  const categoriesBySlug = useMemo(() => {
+    const map = {};
+    categories.forEach((c) => {
+      if (c.slug) map[c.slug.toLowerCase()] = c;
+      if (c.url) {
+        const urlSlug = String(c.url).replace(/^\/+|\/+$/g, '').toLowerCase();
+        if (urlSlug) map[urlSlug] = c;
+      }
+    });
+    return map;
+  }, [categories]);
+
   const [region, setRegionState] = useState(() => readStorage('rag-region', 'in'));
   const [cart, setCart] = useState(() => {
     const saved = readStorage('rag-basket', []);
-    if (!Array.isArray(saved)) return [];
-    return saved.filter((l) => productsById[l.id]);
+    return Array.isArray(saved) ? saved : [];
   });
   const [coupon, setCouponState] = useState(() => readStorage('rag-coupon', null));
   const [lastOrder, setLastOrderState] = useState(() => readStorage('rag-last-order', null));
@@ -43,6 +137,15 @@ export function StoreProvider({ children }) {
   const [activeDrawer, setActiveDrawer] = useState(null); // 'menu' | 'cart' | null
   const [toast, setToast] = useState(null);
   const toastTimer = useRef(null);
+
+  // Drop cart lines whose products were removed/deactivated once live catalog finishes loading (never wipe cart during server outage)
+  useEffect(() => {
+    if (catalogLoading || catalogSource !== 'live') return;
+    setCart((prev) => {
+      const filtered = prev.filter((l) => productsById[l.id]);
+      return filtered.length === prev.length ? prev : filtered;
+    });
+  }, [catalogLoading, catalogSource, productsById]);
 
   useEffect(() => {
     writeStorage('rag-basket', cart);
@@ -175,47 +278,66 @@ export function StoreProvider({ children }) {
   );
 
   const registerUser = useCallback(
-    ({ name, phone, email, password }) => {
-      const normalizedEmail = String(email || '').trim().toLowerCase();
-      const users = readStorage('rag-users', []);
-      if (users.some((u) => u.email === normalizedEmail)) {
-        return { ok: false, error: 'An account with this email already exists. Please sign in.' };
+    async ({ name, phone, email, password }) => {
+      try {
+        const res = await ragPublicFetch('/customer-auth/register', {
+          method: 'POST',
+          body: JSON.stringify({ name, phone, email, password }),
+        });
+        const session = res?.data?.user;
+        const token = res?.data?.token;
+        if (!session) {
+          return { ok: false, error: 'Account created, but response was incomplete. Please sign in.' };
+        }
+        setUserState(session);
+        writeStorage('rag-user', session);
+        if (token) {
+          try {
+            localStorage.setItem('rag-user-token', token);
+            localStorage.removeItem('rag-users'); // drop legacy plaintext local demo cache
+          } catch {
+            // ignore storage errors
+          }
+        }
+        const firstName = String(session.name || 'Member').split(' ')[0];
+        showToast(`Welcome to RAG, ${firstName}!`);
+        return { ok: true, user: session };
+      } catch (err) {
+        return { ok: false, error: err?.message || 'Unable to create account right now. Please try again.' };
       }
-      const nextUser = {
-        name: String(name || '').trim(),
-        phone: String(phone || '').trim(),
-        email: normalizedEmail,
-        password: String(password || ''),
-        joinedAt: new Date().toISOString()
-      };
-      writeStorage('rag-users', [...users, nextUser]);
-      const session = { name: nextUser.name, phone: nextUser.phone, email: nextUser.email, joinedAt: nextUser.joinedAt };
-      setUserState(session);
-      writeStorage('rag-user', session);
-      showToast(`Welcome to RAG, ${session.name.split(' ')[0]}!`);
-      return { ok: true };
     },
     [showToast]
   );
 
   const loginUser = useCallback(
-    ({ identifier, password }) => {
-      const id = String(identifier || '').trim().toLowerCase();
-      const users = readStorage('rag-users', []);
-      const found = users.find(
-        (u) => u.email === id || u.phone.replace(/\D/g, '') === id.replace(/\D/g, '')
-      );
-      if (!found) {
-        return { ok: false, error: 'Account not found. Please create an account first.' };
+    async ({ identifier, email, password }) => {
+      try {
+        const normalizedEmail = String(email || identifier || '').trim().toLowerCase();
+        const res = await ragPublicFetch('/customer-auth/login', {
+          method: 'POST',
+          body: JSON.stringify({ email: normalizedEmail, password }),
+        });
+        const session = res?.data?.user;
+        const token = res?.data?.token;
+        if (!session) {
+          return { ok: false, error: 'Sign in failed. Please try again.' };
+        }
+        setUserState(session);
+        writeStorage('rag-user', session);
+        if (token) {
+          try {
+            localStorage.setItem('rag-user-token', token);
+            localStorage.removeItem('rag-users'); // drop legacy plaintext local demo cache
+          } catch {
+            // ignore storage errors
+          }
+        }
+        const firstName = String(session.name || 'Member').split(' ')[0];
+        showToast(`Welcome back, ${firstName}!`);
+        return { ok: true, user: session };
+      } catch (err) {
+        return { ok: false, error: err?.message || 'Incorrect email or password.' };
       }
-      if (found.password !== String(password || '')) {
-        return { ok: false, error: 'Incorrect password. Please try again.' };
-      }
-      const session = { name: found.name, phone: found.phone, email: found.email, joinedAt: found.joinedAt };
-      setUserState(session);
-      writeStorage('rag-user', session);
-      showToast(`Welcome back, ${session.name.split(' ')[0]}!`);
-      return { ok: true };
     },
     [showToast]
   );
@@ -224,16 +346,68 @@ export function StoreProvider({ children }) {
     setUserState(null);
     try {
       localStorage.removeItem('rag-user');
+      localStorage.removeItem('rag-user-token');
+      localStorage.removeItem('rag-users');
     } catch {
       // ignore
     }
     showToast('Signed out successfully');
   }, [showToast]);
 
+  const updateUserSession = useCallback((nextUser) => {
+    if (!nextUser) return;
+    setUserState((prev) => {
+      const merged = { ...(prev || {}), ...nextUser };
+      writeStorage('rag-user', merged);
+      return merged;
+    });
+  }, []);
+
+  const requestPasswordReset = useCallback(async (identifier) => {
+    try {
+      const normalizedEmail = String(identifier || '').trim().toLowerCase();
+      const res = await ragPublicFetch('/customer-auth/forgot-password', {
+        method: 'POST',
+        body: JSON.stringify({ email: normalizedEmail }),
+      });
+      return {
+        ok: true,
+        message: res?.message || 'If an account exists for that email address, a 6-digit reset code has been sent.',
+        data: res?.data || {},
+      };
+    } catch (err) {
+      return { ok: false, error: err?.message || 'Unable to send reset code right now. Please try again.' };
+    }
+  }, []);
+
+  const resetCustomerPassword = useCallback(async ({ challengeId, otp, newPassword }) => {
+    try {
+      const res = await ragPublicFetch('/customer-auth/reset-password', {
+        method: 'POST',
+        body: JSON.stringify({
+          challengeId,
+          otp: String(otp || '').trim(),
+          newPassword: String(newPassword || ''),
+        }),
+      });
+      return {
+        ok: true,
+        message: res?.message || 'Password updated successfully. Please sign in.',
+      };
+    } catch (err) {
+      return { ok: false, error: err?.message || 'Unable to reset password. Please check the code and try again.' };
+    }
+  }, []);
+
   const value = {
     config: RAG_CONFIG,
     products,
     productsById,
+    categories,
+    categoriesBySlug,
+    catalogLoading,
+    catalogSource,
+    reloadCatalog: loadCatalog,
     region,
     setRegion,
     cart,
@@ -247,6 +421,9 @@ export function StoreProvider({ children }) {
     registerUser,
     loginUser,
     logoutUser,
+    updateUserSession,
+    requestPasswordReset,
+    resetCustomerPassword,
     addToCart,
     addStack,
     setLineQty,

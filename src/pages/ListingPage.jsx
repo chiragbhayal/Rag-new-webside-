@@ -13,17 +13,40 @@ const SORT_OPTIONS = [
 ];
 
 export function ListingPage({ listing }) {
-  const { productsById } = useStore();
+  const { products, productsById } = useStore();
   const [sortBy, setSortBy] = useState("featured");
 
   const items = useMemo(() => {
-    const list = (listing.productIds || []).map((id) => productsById[id]).filter(Boolean);
-    const minPrice = (p) => Math.min(...p.sizes.map((s) => s.price));
+    const seen = new Set();
+    const list = [];
+    for (const id of listing.productIds || []) {
+      const p = productsById[id];
+      if (p && !seen.has(p.id)) {
+        seen.add(p.id);
+        list.push(p);
+      }
+    }
+    // Also include newly created live products whose cat/sub matches this listing heading or slug
+    const headingKey = String(listing.heading || "").trim().toLowerCase();
+    const slugKey = String(listing.slug || "").trim().toLowerCase();
+    for (const p of products) {
+      if (seen.has(p.id)) continue;
+      const pCat = String(p.cat || "").trim().toLowerCase();
+      const pSub = String(p.sub || "").trim().toLowerCase();
+      if (
+        (headingKey && (pCat === headingKey || pSub === headingKey)) ||
+        (slugKey && (pCat === slugKey || pSub === slugKey))
+      ) {
+        seen.add(p.id);
+        list.push(p);
+      }
+    }
+    const minPrice = (p) => Math.min(...(p.sizes || [{ price: 0 }]).map((s) => s.price));
     if (sortBy === "low") list.sort((a, b) => minPrice(a) - minPrice(b));
     if (sortBy === "high") list.sort((a, b) => minPrice(b) - minPrice(a));
     if (sortBy === "az") list.sort((a, b) => a.name.localeCompare(b.name));
     return list;
-  }, [listing, productsById, sortBy]);
+  }, [listing, products, productsById, sortBy]);
 
   return (
     <>

@@ -29,30 +29,44 @@ const CHIPS = [
 ];
 
 const GOAL_META = {
-  muscle: { img: "whey-protein-blend", tag: "Strength", sub: "Protein, creatine & aminos" },
-  lean: { img: "garcinia-green-tea", tag: "Weight Loss", sub: "Lean protein & fat support" },
-  mass: { img: "mass-gainer", tag: "Bulking", sub: "Calorie-dense gainers & food" },
-  energy: { img: "pre-workout", tag: "Performance", sub: "Pre-workout, energy & focus" },
-  health: { img: "apex-multivitamin", tag: "Wellness", sub: "Vitamins, minerals & omega 3" },
-  women: { img: "biotin", tag: "For Her", sub: "PCOS, biotin, iron & skin" }
+  muscle: { imgs: ["whey-protein-blend", "whey-protein-concentrate", "creatine-monohydrate"], tag: "Strength", sub: "Protein, creatine & aminos", match: (p) => p.cat === "Protein" },
+  lean: { imgs: ["garcinia-green-tea", "ignite-fat-burner", "whey-isolate-refuel", "glucose-support"], tag: "Weight Loss", sub: "Lean protein & fat support", match: (p) => /fat|burn|weight|isolate/i.test(`${p.name} ${p.sub}`) },
+  mass: { imgs: ["mass-gainer", "high-protein-peanut-butter"], tag: "Bulking", sub: "Calorie-dense gainers & food", match: (p) => /mass|gain/i.test(`${p.name} ${p.sub}`) },
+  energy: { imgs: ["pre-workout", "creatine-monohydrate", "eaa", "bcaa"], tag: "Performance", sub: "Pre-workout, energy & focus", match: (p) => p.cat === "Sports Nutrition" },
+  health: { imgs: ["apex-multivitamin", "omega-3-fish-oil", "vitamin-d3-k2"], tag: "Wellness", sub: "Vitamins, minerals & omega 3", match: (p) => p.cat === "Vitamins & Minerals" },
+  women: { imgs: ["biotin", "pcos-support", "iron-folic-acid"], tag: "For Her", sub: "PCOS, biotin, iron & skin", match: (p) => p.cat === "Women's Health" }
 };
 
 const FORMAT_IMG = {
-  powders: "whey-protein-blend",
-  tablets: "apex-multivitamin",
-  capsules: "ashwagandha"
+  powders: ["whey-protein-blend", "whey-protein-concentrate", "creatine-monohydrate"],
+  tablets: ["apex-multivitamin", "calcium-magnesium-zinc-d3", "vitamin-d3-k2"],
+  capsules: ["ashwagandha", "omega-3-fish-oil", "liver-support", "digestive-enzymes", "probiotic"]
 };
+
+function resolveLiveProduct(preferredSlugs, fallbackMatch, productsById, products) {
+  for (const slug of preferredSlugs || []) {
+    if (productsById[slug]?.img) return productsById[slug];
+  }
+  if (fallbackMatch) {
+    const found = products.find((p) => p?.img && fallbackMatch(p));
+    if (found) return found;
+  }
+  return products.find((p) => p?.img) || null;
+}
 
 export function HomePage() {
   const { products, productsById } = useStore();
 
-  const best = useMemo(() => products.filter((p) => p.tags.includes("best")), [products]);
-  const trend = useMemo(() => products.filter((p) => p.tags.includes("trend")), [products]);
-  const newest = useMemo(() => products.filter((p) => p.tags.includes("new")), [products]);
-  const caps = useMemo(
-    () => products.filter((p) => ["Tablets", "Capsules", "Softgels"].includes(p.form)),
-    [products]
-  );
+  const best = useMemo(() => products.filter((p) => (p.tags || []).includes("best")), [products]);
+  const trend = useMemo(() => products.filter((p) => (p.tags || []).includes("trend")), [products]);
+  const newest = useMemo(() => products.filter((p) => (p.tags || []).includes("new")), [products]);
+  const caps = useMemo(() => {
+    const hasExplicitCaps = products.some((p) => (p.tags || []).includes("caps"));
+    if (hasExplicitCaps) {
+      return products.filter((p) => (p.tags || []).includes("caps"));
+    }
+    return products.filter((p) => ["Tablets", "Capsules", "Softgels"].includes(p.form));
+  }, [products]);
 
   return (
     <>
@@ -162,7 +176,7 @@ export function HomePage() {
           {["muscle", "lean", "mass", "energy", "health", "women"].map((k) => {
             const g = GOALS[k];
             const meta = GOAL_META[k];
-            const imgProd = productsById[meta.img];
+            const imgProd = resolveLiveProduct(meta.imgs, meta.match, productsById, products);
             return (
               <Link className="goalcard" key={k} to={`/goal-${g.slug}`}>
                 <div className="gthumb">
@@ -273,7 +287,12 @@ export function HomePage() {
         </div>
         <div className="formats">
           {Object.entries(FORMATS).map(([k, f]) => {
-            const fp = productsById[FORMAT_IMG[k]];
+            const fp = resolveLiveProduct(
+              FORMAT_IMG[k],
+              (p) => (f.match || []).includes(p.form),
+              productsById,
+              products
+            );
             return (
               <Link className="fmt" key={k} to={`/${k}`}>
                 {fp && <img src={fp.img} alt="" width="96" height="96" loading="lazy" />}

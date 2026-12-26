@@ -4,7 +4,7 @@
     "name": "Whey Protein Blend",
     "slug": "whey-protein-blend",
     "url": "/whey-protein-blend",
-    "img": "/assets/img/p/whey-protein-blend.webp",
+    "img": "",
     "sizes": [
       {
         "label": "1 kg",
@@ -132,7 +132,7 @@
     "name": "Whey Protein Concentrate",
     "slug": "whey-protein-concentrate",
     "url": "/whey-protein-concentrate",
-    "img": "/assets/img/p/whey-protein-concentrate.webp",
+    "img": "",
     "sizes": [
       {
         "label": "1 kg",
@@ -258,7 +258,7 @@
     "name": "Whey Isolate Refuel 2.0",
     "slug": "whey-isolate-refuel",
     "url": "/whey-isolate-refuel",
-    "img": "/assets/img/p/whey-isolate-refuel.webp",
+    "img": "",
     "sizes": [
       {
         "label": "1 kg",
@@ -387,7 +387,7 @@
     "name": "Plant Protein",
     "slug": "plant-protein",
     "url": "/plant-protein",
-    "img": "/assets/img/p/plant-protein.webp",
+    "img": "",
     "sizes": [
       {
         "label": "1 kg",
@@ -496,7 +496,7 @@
     "name": "Mass Gainer",
     "slug": "mass-gainer",
     "url": "/mass-gainer",
-    "img": "/assets/img/p/mass-gainer.webp",
+    "img": "",
     "sizes": [
       {
         "label": "1 kg",
@@ -607,7 +607,7 @@
     "name": "Coffee Protein",
     "slug": "coffee-protein",
     "url": "/coffee-protein",
-    "img": "/assets/img/p/coffee-protein.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -706,7 +706,7 @@
     "name": "Tea Protein",
     "slug": "tea-protein",
     "url": "/tea-protein",
-    "img": "/assets/img/p/tea-protein.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -804,7 +804,7 @@
     "name": "ATP Creatine Monohydrate",
     "slug": "creatine-monohydrate",
     "url": "/creatine-monohydrate",
-    "img": "/assets/img/p/creatine-monohydrate.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -922,7 +922,7 @@
     "name": "Pre-Workout",
     "slug": "pre-workout",
     "url": "/pre-workout",
-    "img": "/assets/img/p/pre-workout.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -1038,7 +1038,7 @@
     "name": "BCAA 2:1:1",
     "slug": "bcaa",
     "url": "/bcaa",
-    "img": "/assets/img/p/bcaa.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -1142,7 +1142,7 @@
     "name": "EAA",
     "slug": "eaa",
     "url": "/eaa",
-    "img": "/assets/img/p/eaa.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -1250,7 +1250,7 @@
     "name": "Ignite Fat Burner",
     "slug": "ignite-fat-burner",
     "url": "/ignite-fat-burner",
-    "img": "/assets/img/p/ignite-fat-burner.webp",
+    "img": "",
     "sizes": [
       {
         "label": "250 g",
@@ -1351,7 +1351,7 @@
     "name": "Apex Multivitamin",
     "slug": "apex-multivitamin",
     "url": "/apex-multivitamin",
-    "img": "/assets/img/p/apex-multivitamin.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 tablets",
@@ -1447,7 +1447,7 @@
     "name": "Omega 3 Fish Oil",
     "slug": "omega-3-fish-oil",
     "url": "/omega-3-fish-oil",
-    "img": "/assets/img/p/omega-3-fish-oil.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 softgels",
@@ -1545,7 +1545,7 @@
     "name": "Vitamin D3 + K2",
     "slug": "vitamin-d3-k2",
     "url": "/vitamin-d3-k2",
-    "img": "/assets/img/p/vitamin-d3-k2.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 tablets",
@@ -1927,7 +1927,7 @@
     "name": "Biotin",
     "slug": "biotin",
     "url": "/biotin",
-    "img": "/assets/img/p/biotin.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 tablets",
@@ -2116,7 +2116,7 @@
     "name": "High Protein Peanut Butter",
     "slug": "high-protein-peanut-butter",
     "url": "/high-protein-peanut-butter",
-    "img": "/assets/img/p/high-protein-peanut-butter.webp",
+    "img": "",
     "sizes": [
       {
         "label": "500 g",
@@ -2226,7 +2226,7 @@
     "name": "Calcium Magnesium Zinc + D3",
     "slug": "calcium-magnesium-zinc-d3",
     "url": "/calcium-magnesium-zinc-d3",
-    "img": "/assets/img/p/calcium-magnesium-zinc-d3.webp",
+    "img": "",
     "sizes": [
       {
         "label": "90 tablets",
@@ -2323,7 +2323,7 @@
     "name": "Vitamin C + Zinc",
     "slug": "vitamin-c-zinc",
     "url": "/vitamin-c-zinc",
-    "img": "/assets/img/p/vitamin-c-zinc.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 tablets",
@@ -3191,7 +3191,7 @@
     "name": "Liver Support Milk Thistle",
     "slug": "liver-support",
     "url": "/liver-support",
-    "img": "/assets/img/p/liver-support.webp",
+    "img": "",
     "sizes": [
       {
         "label": "60 capsules",

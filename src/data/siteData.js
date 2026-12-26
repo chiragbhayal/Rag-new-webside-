@@ -90,21 +90,24 @@ export const HOME_POSTS = [
     title: "How Much Protein Do You Need Per Day? A Simple Guide for Indians",
     desc: "How much protein you need per day for muscle gain, fat loss and health — with easy Indian food examples and when a protein shake helps.",
     kind: "Nutrition",
-    leadId: "whey-protein-blend"
+    leadId: "whey-protein-blend",
+    img: "/assets/img/blog/how-much-protein-per-day.jpg"
   },
   {
     slug: "whey-concentrate-vs-isolate",
     title: "Whey Concentrate vs Whey Isolate: Which Is Right for You?",
     desc: "Whey concentrate vs whey isolate explained — protein content, lactose, price and which one to choose for muscle gain or fat loss.",
     kind: "Protein",
-    leadId: "whey-protein-concentrate"
+    leadId: "whey-protein-concentrate",
+    img: "/assets/img/blog/whey-concentrate-vs-isolate.jpg"
   },
   {
     slug: "creatine-guide",
     title: "Creatine Monohydrate: Benefits, Dosage and Myths",
     desc: "Everything you need to know about creatine monohydrate — what it does, how much to take, when to take it and common myths.",
     kind: "Performance",
-    leadId: "creatine-monohydrate"
+    leadId: "creatine-monohydrate",
+    img: "/assets/img/blog/creatine-guide.jpg"
   }
 ];
 

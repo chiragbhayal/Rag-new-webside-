@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { CartLine } from '../components/Layout';
 import { CustomSelect } from '../components/CustomSelect';
+import { ragPublicFetch } from '../lib/api';
 
 const COUNTRY_OPTIONS = [
   { value: 'IN', label: 'India' },
@@ -24,6 +25,8 @@ export function CheckoutPage() {
     setCoupon,
     region,
     setRegion,
+    user,
+    logoutUser,
     priceOf,
     toUSD,
     fmtINR,
@@ -33,9 +36,9 @@ export function CheckoutPage() {
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
-    name: '',
-    phone: '',
-    email: '',
+    name: user?.name || '',
+    phone: user?.phone || '',
+    email: user?.email || '',
     address1: '',
     address2: '',
     city: '',
@@ -49,8 +52,83 @@ export function CheckoutPage() {
   const [couponMsg, setCouponMsg] = useState(null);
   const [errors, setErrors] = useState({});
   const [coMsg, setCoMsg] = useState(null);
-  const [showModal, setShowModal] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [savedAddresses, setSavedAddresses] = useState([]);
+  const [selectedAddrId, setSelectedAddrId] = useState('');
+
+  const applySavedAddress = (addr) => {
+    if (!addr) return;
+    setSelectedAddrId(addr.id);
+    setForm((prev) => ({
+      ...prev,
+      name: addr.name || prev.name,
+      phone: addr.mobile || prev.phone,
+      address1: addr.address_line_1 || '',
+      address2: addr.address_line_2 || '',
+      city: addr.city || '',
+      state: addr.state || '',
+      pin: addr.pin_code || '',
+      country: addr.country || 'IN',
+    }));
+    if (addr.country && addr.country !== 'IN') {
+      setRegion('intl');
+      if (payMethod === 'cod') setPayMethod('online');
+    } else {
+      setRegion('in');
+    }
+    setErrors({});
+  };
+
+  // Prefill empty contact fields when signed-in user loads + load saved addresses
+  useEffect(() => {
+    if (!user) return;
+    setForm((prev) => ({
+      ...prev,
+      name: prev.name || user.name || '',
+      phone: prev.phone || user.phone || '',
+      email: prev.email || user.email || '',
+    }));
+
+    let active = true;
+    let tok = '';
+    try {
+      tok = localStorage.getItem('rag-user-token') || '';
+    } catch {
+      tok = '';
+    }
+    if (!tok) return undefined;
+
+    ragPublicFetch('/customer-auth/addresses', { headers: { Authorization: `Bearer ${tok}` } })
+      .then((res) => {
+        if (!active) return;
+        const rows = Array.isArray(res?.data) ? res.data : [];
+        setSavedAddresses(rows);
+        const def = rows.find((a) => a.is_default) || rows[0];
+        if (def) {
+          setSelectedAddrId(def.id);
+          setForm((prev) =>
+            prev.address1
+              ? prev
+              : {
+                  ...prev,
+                  name: def.name || prev.name,
+                  phone: def.mobile || prev.phone,
+                  address1: def.address_line_1 || '',
+                  address2: def.address_line_2 || '',
+                  city: def.city || '',
+                  state: def.state || '',
+                  pin: def.pin_code || '',
+                  country: def.country || 'IN',
+                }
+          );
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      active = false;
+    };
+  }, [user]);
 
   const curReg = form.country !== 'IN' ? 'intl' : 'in';
 
@@ -81,6 +159,17 @@ export function CheckoutPage() {
         : Math.round(toUSD(after) * 100) + (ship ? config.intl.shippingUSD * 100 : 0);
     return { reg: curReg, st, disc, ship, cod, total, currency, amount, pay: payMethod };
   };
+
+  let hasSession = false;
+  try {
+    hasSession = Boolean(user && localStorage.getItem('rag-user-token'));
+  } catch {
+    hasSession = false;
+  }
+
+  if (!hasSession) {
+    return <Navigate to="/login?next=/checkout" replace />;
+  }
 
   if (!cart.length) {
     return (
@@ -151,23 +240,26 @@ export function CheckoutPage() {
     return Object.keys(nextErr).length === 0;
   };
 
-  const finishOrder = (method, payment = null) => {
-    const id = 'RAG-' + Date.now().toString().slice(-7);
+  const finishOrder = (method, serverOrder, payment = null) => {
+    const id = serverOrder?.receipt_id || serverOrder?.id || 'RAG-' + Date.now().toString().slice(-7);
     const order = {
       id,
       date: new Date().toISOString(),
       method,
       payment,
       customer: { ...form },
-      items: cart.map((l) => ({
-        id: l.id,
-        name: productsById[l.id]?.name || l.id,
-        size: l.size,
-        flavour: l.flavour,
-        qty: l.qty,
-        price: priceOf(l)
-      })),
-      totals: {
+      items:
+        Array.isArray(serverOrder?.items) && serverOrder.items.length > 0
+          ? serverOrder.items
+          : cart.map((l) => ({
+              id: l.id,
+              name: productsById[l.id]?.name || l.id,
+              size: l.size,
+              flavour: l.flavour,
+              qty: l.qty,
+              price: priceOf(l)
+            })),
+      totals: serverOrder?.totals || {
         subtotal: t.st,
         discount: t.disc,
         shipping: t.ship,
@@ -182,71 +274,156 @@ export function CheckoutPage() {
     navigate('/order-confirmed');
   };
 
+  const getAuthHeaders = () => {
+    try {
+      const tok = localStorage.getItem('rag-user-token');
+      return tok ? { Authorization: `Bearer ${tok}` } : {};
+    } catch {
+      return {};
+    }
+  };
+
   const loadRazorpay = () =>
     new Promise((resolve, reject) => {
       if (window.Razorpay) return resolve();
       const s = document.createElement('script');
       s.src = 'https://checkout.razorpay.com/v1/checkout.js';
       s.onload = resolve;
-      s.onerror = reject;
+      s.onerror = () => reject(new Error('Could not load Razorpay Checkout. Check your internet connection.'));
       document.head.appendChild(s);
     });
 
+  // Load square RAG monogram as Base64 Data URI so it displays inside Razorpay's iframe on both localhost and production HTTPS
+  const getCheckoutLogo = async () => {
+    try {
+      const res = await fetch('/assets/apple-touch-icon.png');
+      if (!res.ok) throw new Error('logo fetch failed');
+      const blob = await res.blob();
+      return await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onloadend = () => resolve(String(reader.result || ''));
+        reader.onerror = reject;
+        reader.readAsDataURL(blob);
+      });
+    } catch {
+      return `${window.location.origin}/assets/apple-touch-icon.png`;
+    }
+  };
+
   const onSubmit = async (e) => {
     e.preventDefault();
+    if (submitting) return;
     setCoMsg(null);
     if (!validate()) {
       setCoMsg({ ok: false, text: 'Please check the highlighted fields.' });
       return;
     }
+
+    const payload = {
+      items: cart.map((l) => ({ id: l.id, slug: l.id, size: l.size, flavour: l.flavour, qty: l.qty })),
+      customer: { ...form },
+      coupon: coupon || undefined,
+    };
+
     if (payMethod === 'cod') {
-      finishOrder('cod');
+      try {
+        setSubmitting(true);
+        const res = await ragPublicFetch('/storefront-checkout/cod-order', {
+          method: 'POST',
+          headers: getAuthHeaders(),
+          body: JSON.stringify(payload),
+          timeoutMs: 15000,
+        });
+        if (!res?.data?.order) throw new Error(res?.message || 'Could not place COD order.');
+        finishOrder('cod', res.data.order);
+      } catch (err) {
+        if (err?.status === 401) {
+          logoutUser();
+          navigate('/login?next=/checkout', { replace: true });
+          return;
+        }
+        setCoMsg({ ok: false, text: err?.message || 'Could not place COD order. Please try again.' });
+        setSubmitting(false);
+      }
       return;
     }
-    if (!config.razorpayKeyId || /X{6}/.test(config.razorpayKeyId)) {
-      setShowModal(true);
-      return;
-    }
+
     try {
       setSubmitting(true);
-      const res = await fetch(`${config.apiBase}/create-order`, {
+      const res = await ragPublicFetch('/storefront-checkout/create-order', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ items: cart, country: form.country, coupon, pay: 'online' })
+        headers: getAuthHeaders(),
+        body: JSON.stringify(payload),
+        timeoutMs: 15000,
       });
-      if (!res.ok) throw new Error('order');
-      const o = await res.json();
-      await loadRazorpay();
+      const o = res?.data;
+      if (!o?.razorpay_order_id || !o?.key_id) {
+        throw new Error(res?.message || 'Could not initialize Razorpay order.');
+      }
+
+      const [, checkoutLogo] = await Promise.all([loadRazorpay(), getCheckoutLogo()]);
+      if (!window.Razorpay) {
+        throw new Error('Razorpay Checkout failed to initialize.');
+      }
+
       const rz = new window.Razorpay({
-        key: config.razorpayKeyId,
+        key: o.key_id,
         amount: o.amount,
         currency: o.currency,
-        order_id: o.id,
-        name: 'RAG',
-        description: 'Order on ragnutrition.com',
+        order_id: o.razorpay_order_id,
+        name: config.legal || 'RAG Strength & Nutrition',
+        description: `Order ${o.receipt_id}`,
+        image: checkoutLogo,
         prefill: { name: form.name, email: form.email, contact: form.phone },
         theme: { color: '#682010' },
         handler: async (resp) => {
-          const vr = await fetch(`${config.apiBase}/verify-payment`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ customer: form, items: cart, ...resp })
-          });
-          const v = await vr.json();
-          if (v.verified) finishOrder('razorpay', resp);
-          else {
+          try {
+            const vr = await ragPublicFetch('/storefront-checkout/verify-payment', {
+              method: 'POST',
+              body: JSON.stringify({
+                razorpay_order_id: resp.razorpay_order_id,
+                razorpay_payment_id: resp.razorpay_payment_id,
+                razorpay_signature: resp.razorpay_signature,
+              }),
+              timeoutMs: 15000,
+            });
+            if (vr?.data?.verified) {
+              finishOrder('razorpay', { ...o, ...(vr.data.order || {}) }, resp);
+            } else {
+              setCoMsg({
+                ok: false,
+                text: `We could not verify your payment. Please share Payment ID: ${resp.razorpay_payment_id} with support.`
+              });
+              setSubmitting(false);
+            }
+          } catch (verifyErr) {
             setCoMsg({
               ok: false,
-              text: `We could not verify your payment. Payment ID: ${resp.razorpay_payment_id}`
+              text: `${verifyErr?.message || 'Payment verification failed.'} Payment ID: ${resp.razorpay_payment_id}`
             });
+            setSubmitting(false);
           }
         },
-        modal: { ondismiss: () => setSubmitting(false) }
+        modal: {
+          ondismiss: () => setSubmitting(false),
+        },
       });
+
+      rz.on('payment.failed', (failResp) => {
+        const desc = failResp?.error?.description || 'Payment failed or was cancelled.';
+        setCoMsg({ ok: false, text: desc });
+        setSubmitting(false);
+      });
+
       rz.open();
-    } catch {
+    } catch (err) {
+      if (err?.status === 401) {
+        logoutUser();
+        navigate('/login?next=/checkout', { replace: true });
+        return;
+      }
+      setCoMsg({ ok: false, text: err?.message || 'Could not start online payment. Please try again or choose Cash on Delivery.' });
       setSubmitting(false);
-      setShowModal(true);
     }
   };
 
@@ -270,6 +447,23 @@ export function CheckoutPage() {
           <div>
             <fieldset className="fs">
               <legend>Delivery details</legend>
+              {savedAddresses.length > 0 && (
+                <div className="co-saved-addrs">
+                  <span className="co-saved-lbl">Saved addresses</span>
+                  <div className="co-saved-list">
+                    {savedAddresses.map((addr) => (
+                      <button
+                        key={addr.id}
+                        type="button"
+                        className={`chip${selectedAddrId === addr.id ? ' on' : ''}`}
+                        onClick={() => applySavedAddress(addr)}
+                      >
+                        {addr.label || 'Home'} · {addr.city}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
               <div className="fgrid">
                 <div className={`field${errors.name ? ' bad' : ''}`}>
                   <label htmlFor="f-name">Full name *</label>
@@ -477,33 +671,6 @@ export function CheckoutPage() {
           </aside>
         </form>
       </section>
-
-      {showModal && (
-        <div className="modal on" role="dialog" aria-modal="true" aria-label="Razorpay not connected">
-          <div className="box">
-            <h3>Razorpay keys not configured</h3>
-            <p>
-              Online payment requires your live or test Razorpay Key ID in{' '}
-              <code>src/data/config.js</code> and the deployed <code>/api</code> endpoints.
-            </p>
-            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 16 }}>
-              <button
-                type="button"
-                className="btn"
-                onClick={() => {
-                  setShowModal(false);
-                  finishOrder('cod-test');
-                }}
-              >
-                Place test COD order
-              </button>
-              <button type="button" className="btn ghost" onClick={() => setShowModal(false)}>
-                Close
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </>
   );
 }

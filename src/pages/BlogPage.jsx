@@ -18,7 +18,12 @@ function parseBlogHtml(rawHtml, productsById) {
   const author = metaParts[2] || 'RAG Nutrition Team';
 
   const imgMatch = inner.match(/<img[^>]+src="([^"]+)"[^>]*>/i);
-  const heroImg = imgMatch ? imgMatch[1] : '';
+  let heroImg = imgMatch ? imgMatch[1] : '';
+  const staticProdImgMatch = heroImg.match(/^\/assets\/img\/p\/([a-z0-9-]+)\.[a-z0-9]+$/i);
+  if (staticProdImgMatch) {
+    const liveProduct = productsById[staticProdImgMatch[1].toLowerCase()];
+    heroImg = liveProduct?.img || '';
+  }
 
   let body = inner
     .replace(/<span class="meta">[\s\S]*?<\/span>/i, '')
@@ -93,7 +98,13 @@ export function BlogIndexPage() {
           <Link className="bl-feat" to={`/${featured.slug}`}>
             <div className="bl-feat-media">
               {featured.heroImg && (
-                <img src={featured.heroImg} alt={featured.heading} width="420" height="420" />
+                <img
+                  src={featured.heroImg}
+                  alt={featured.heading}
+                  width="2000"
+                  height="1350"
+                  className={featured.heroImg.includes('/img/blog/') ? 'is-banner' : undefined}
+                />
               )}
             </div>
             <div className="bl-feat-copy">
@@ -134,8 +145,9 @@ export function BlogIndexPage() {
                   <img
                     src={post.heroImg}
                     alt={post.heading}
-                    width="320"
-                    height="320"
+                    width="2000"
+                    height="1350"
+                    className={post.heroImg.includes('/img/blog/') ? 'is-banner' : undefined}
                     loading="lazy"
                   />
                 )}
@@ -215,7 +227,13 @@ export function BlogPostPage({ post }) {
 
           {parsed.heroImg && (
             <div className="art-hero-media">
-              <img src={parsed.heroImg} alt={post.heading} width="520" height="520" />
+              <img
+                src={parsed.heroImg}
+                alt={post.heading}
+                width="2000"
+                height="1350"
+                className={parsed.heroImg.includes('/img/blog/') ? 'is-banner' : undefined}
+              />
             </div>
           )}
         </div>
@@ -292,7 +310,16 @@ export function BlogPostPage({ post }) {
             {moreGuides.map((g) => (
               <Link key={g.slug} className="bl-card" to={`/${g.slug}`}>
                 <div className="bl-thumb">
-                  {g.heroImg && <img src={g.heroImg} alt={g.heading} width="320" height="320" loading="lazy" />}
+                  {g.heroImg && (
+                    <img
+                      src={g.heroImg}
+                      alt={g.heading}
+                      width="2000"
+                      height="1350"
+                      className={g.heroImg.includes('/img/blog/') ? 'is-banner' : undefined}
+                      loading="lazy"
+                    />
+                  )}
                 </div>
                 <div className="bl-cbody">
                   <div className="bl-cmeta">

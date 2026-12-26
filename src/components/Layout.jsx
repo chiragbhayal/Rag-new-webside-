@@ -16,7 +16,7 @@ export function CartLine({ line, index, editable = true, formatOverride = null }
 
   return (
     <div className="citem">
-      <img src={lineImg(line)} alt={product.name} width="72" height="72" />
+      {lineImg(line) && <img src={lineImg(line)} alt={product.name} width="72" height="72" />}
       <div>
         <h4>
           <Link to={product.url} onClick={closeDrawer}>
@@ -238,7 +238,7 @@ export function Layout({ children }) {
                         to={p.url}
                         onClick={() => setSearchOpen(false)}
                       >
-                        <img src={p.img} alt="" width="44" height="44" />
+                        {p.img && <img src={p.img} alt="" width="44" height="44" />}
                         <div>
                           <b>{p.name}</b>
                           <span>
@@ -314,7 +314,7 @@ export function Layout({ children }) {
                               const mn = Math.min(...fp.sizes.map((s) => s.price));
                               return (
                                 <Link className="feat" key={fp.id} to={fp.url}>
-                                  <img src={fp.img} alt="" width="56" height="56" loading="lazy" />
+                                  {fp.img && <img src={fp.img} alt="" width="56" height="56" loading="lazy" />}
                                   <span>
                                     {fp.name}
                                     <br />
@@ -432,8 +432,12 @@ export function Layout({ children }) {
               </div>
             </div>
             <p className="note">Shipping and discounts calculated at checkout.</p>
-            <Link className="btn block" to="/checkout" onClick={closeDrawer}>
-              Checkout securely
+            <Link
+              className="btn block"
+              to={user ? '/checkout' : '/login?next=/checkout'}
+              onClick={closeDrawer}
+            >
+              {user ? 'Checkout securely' : 'Sign in to checkout'}
             </Link>
             <Link
               className="btn ghost block"
