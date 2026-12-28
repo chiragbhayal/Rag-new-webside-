@@ -263,11 +263,15 @@ export function Layout({ children }) {
             )}
           </form>
           <div className="hicons">
-            <Link className="hicon help" to="/contact">
+            <Link className="hicon help" to="/contact" aria-label="Help">
               <Icon name="chat" />
               <span>Help</span>
             </Link>
-            <Link className="hicon help" to="/login">
+            <Link
+              className="hicon help"
+              to="/login"
+              aria-label={user ? `Account (${user.name.split(' ')[0]})` : 'Login'}
+            >
               <Icon name="user" />
               <span>{user ? user.name.split(' ')[0] : 'Login'}</span>
             </Link>

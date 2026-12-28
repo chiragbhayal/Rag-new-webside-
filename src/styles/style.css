@@ -47,13 +47,17 @@ header.hd{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px sol
 .search input:focus{outline:none;border-color:var(--ink)}
 .search button{position:absolute;right:5px;top:5px;width:36px;height:36px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center}
 .search button svg{width:18px;height:18px}
-.hicons{display:flex;gap:10px;align-items:center}
-.hicon{display:inline-flex;flex-direction:row;align-items:center;gap:8px;height:44px;background:var(--soft);border:1px solid var(--line);padding:0 16px;font-size:13.5px;font-weight:600;color:var(--ink);position:relative;border-radius:999px;transition:background .15s,border-color .15s,transform .15s}
-.hicon svg{width:19px;height:19px}
-.hicon:hover{background:var(--tint);border-color:var(--brand);transform:translateY(-1px)}
-.hicon.bagbtn{background:var(--ink);border-color:var(--ink);color:#fff;padding:0 8px 0 16px}
-.hicon.bagbtn:hover{background:var(--brand);border-color:var(--brand)}
-.badge{position:static;background:#fff;color:var(--ink);font-size:12px;font-weight:700;min-width:26px;height:26px;border-radius:999px;display:inline-grid;place-items:center;padding:0 7px;line-height:1}
+.hicons{display:flex;gap:8px;align-items:center}
+.hicon{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:0;min-width:44px;height:44px;background:var(--soft);border:1px solid var(--line);padding:0 12px;font-size:13.5px;font-weight:600;color:var(--ink);position:relative;border-radius:999px;overflow:hidden;transition:background .35s ease,border-color .35s ease,transform .35s ease,padding .52s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.hicon svg{width:19px;height:19px;flex:none;transition:transform .35s ease}
+.hicon span{display:inline-block;max-width:0;opacity:0;margin-left:0;overflow:hidden;white-space:nowrap;transition:max-width .52s cubic-bezier(.22,1,.36,1),opacity .4s ease .06s,margin-left .52s cubic-bezier(.22,1,.36,1)}
+.hicon:hover,.hicon:focus-visible{background:var(--tint);border-color:var(--brand);padding:0 16px;transform:translateY(-1px);box-shadow:0 8px 18px -12px rgba(104,32,16,.32)}
+.hicon:hover span,.hicon:focus-visible span{max-width:110px;opacity:1;margin-left:8px}
+.hicon.bagbtn{background:var(--ink);border-color:var(--ink);color:#fff;padding:0 8px 0 12px}
+.hicon.bagbtn:hover,.hicon.bagbtn:focus-visible{background:var(--brand);border-color:var(--brand);padding:0 8px 0 16px}
+.hicon.bagbtn:hover span,.hicon.bagbtn:focus-visible span{margin-right:8px}
+.badge{position:static;background:#fff;color:var(--ink);font-size:11.5px;font-weight:700;min-width:24px;height:24px;border-radius:999px;display:inline-grid;place-items:center;padding:0 6px;margin-left:6px;line-height:1;flex:none;transition:margin-left .48s cubic-bezier(.22,1,.36,1)}
+.hicon.bagbtn:hover .badge,.hicon.bagbtn:focus-visible .badge{margin-left:0}
 .burger{display:none;background:none;border:0;padding:6px}
 nav.mainnav{border-top:1px solid var(--line)}
 .navlist{list-style:none;margin:0;padding:0;display:flex;justify-content:center;gap:4px}
