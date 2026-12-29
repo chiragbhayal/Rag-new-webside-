@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link, Navigate, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useStore } from '../context/StoreContext';
 import { CartLine } from '../components/Layout';
 import { CustomSelect } from '../components/CustomSelect';
@@ -47,9 +47,13 @@ export function CheckoutPage() {
     country: region === 'intl' ? 'AE' : 'IN',
     gstin: ''
   });
+  const appliedCode = typeof coupon === 'string' ? coupon : coupon?.code || '';
   const [payMethod, setPayMethod] = useState('online');
-  const [couponInput, setCouponInput] = useState(coupon || '');
+  const [couponInput, setCouponInput] = useState(appliedCode);
   const [couponMsg, setCouponMsg] = useState(null);
+  const [couponLoading, setCouponLoading] = useState(false);
+  const [verifiedDiscount, setVerifiedDiscount] = useState(0);
+  const [verifiedCouponCode, setVerifiedCouponCode] = useState('');
   const [errors, setErrors] = useState({});
   const [coMsg, setCoMsg] = useState(null);
   const [submitting, setSubmitting] = useState(false);
@@ -130,15 +134,46 @@ export function CheckoutPage() {
     };
   }, [user]);
 
+  // Server-authoritative coupon validation whenever applied coupon or basket changes
+  useEffect(() => {
+    if (!appliedCode || !cart.length) {
+      setVerifiedDiscount(0);
+      setVerifiedCouponCode('');
+      return undefined;
+    }
+    let active = true;
+    ragPublicFetch('/store-coupons/apply', {
+      method: 'POST',
+      body: JSON.stringify({
+        code: appliedCode,
+        items: cart.map((l) => ({ id: l.id, slug: l.id, size: l.size, qty: l.qty })),
+      }),
+    })
+      .then((res) => {
+        if (!active) return;
+        const data = res?.data;
+        setVerifiedDiscount(Number(data?.discount) || 0);
+        setVerifiedCouponCode(data?.code || appliedCode);
+        setCouponInput(data?.code || appliedCode);
+        setCouponMsg({ ok: true, text: res?.message || `Coupon ${data?.code || appliedCode} applied.` });
+      })
+      .catch((err) => {
+        if (!active) return;
+        setVerifiedDiscount(0);
+        setVerifiedCouponCode('');
+        setCouponMsg({ ok: false, text: err?.message || `Coupon ${appliedCode} cannot be applied.` });
+      });
+    return () => {
+      active = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [appliedCode, JSON.stringify(cart)]);
+
   const curReg = form.country !== 'IN' ? 'intl' : 'in';
 
   const calc = () => {
     const st = subtotal;
-    let disc = 0;
-    const cp = coupon && config.coupons[coupon];
-    if (cp && st >= cp.min) {
-      disc = cp.type === 'pct' ? Math.round((st * cp.value) / 100) : cp.value;
-    }
+    const disc = Math.max(0, Math.min(st, Number(verifiedDiscount) || 0));
     const after = st - disc;
     let ship = 0;
     let cod = 0;
@@ -165,10 +200,6 @@ export function CheckoutPage() {
     hasSession = Boolean(user && localStorage.getItem('rag-user-token'));
   } catch {
     hasSession = false;
-  }
-
-  if (!hasSession) {
-    return <Navigate to="/login?next=/checkout" replace />;
   }
 
   if (!cart.length) {
@@ -202,22 +233,43 @@ export function CheckoutPage() {
     setErrors((prev) => ({ ...prev, [k]: false }));
   };
 
-  const applyCoupon = () => {
+  const applyCoupon = async () => {
     const code = couponInput.trim().toUpperCase();
-    const cp = config.coupons[code];
-    if (!cp) {
-      setCouponMsg({ ok: false, text: 'That code is not valid.' });
+    if (!code) {
+      setCouponMsg({ ok: false, text: 'Enter a coupon code.' });
       return;
     }
-    if (subtotal < cp.min) {
-      setCouponMsg({
-        ok: false,
-        text: `This code needs a minimum order of ${fmtINR(cp.min)}.`
+    setCouponLoading(true);
+    setCouponMsg(null);
+    try {
+      const res = await ragPublicFetch('/store-coupons/apply', {
+        method: 'POST',
+        body: JSON.stringify({
+          code,
+          items: cart.map((l) => ({ id: l.id, slug: l.id, size: l.size, qty: l.qty })),
+        }),
       });
-      return;
+      const data = res?.data;
+      setCoupon({ ...data.coupon, code: data.code, discount: data.discount, eligibleSlugs: data.eligibleSlugs || [] });
+      setVerifiedDiscount(Number(data?.discount) || 0);
+      setVerifiedCouponCode(data?.code || code);
+      setCouponInput(data?.code || code);
+      setCouponMsg({ ok: true, text: res?.message || `Coupon ${data?.code || code} applied.` });
+    } catch (err) {
+      setVerifiedDiscount(0);
+      setVerifiedCouponCode('');
+      setCouponMsg({ ok: false, text: err?.message || 'That code is not valid for these products.' });
+    } finally {
+      setCouponLoading(false);
     }
-    setCoupon(code);
-    setCouponMsg({ ok: true, text: `${cp.label} applied.` });
+  };
+
+  const removeCoupon = () => {
+    setCoupon(null);
+    setCouponInput('');
+    setVerifiedDiscount(0);
+    setVerifiedCouponCode('');
+    setCouponMsg(null);
   };
 
   const validate = () => {
@@ -268,7 +320,7 @@ export function CheckoutPage() {
         currency: t.currency,
         amount: t.amount
       },
-      coupon
+      coupon: verifiedCouponCode || appliedCode || null
     };
     placeLocalOrder(order);
     navigate('/order-confirmed');
@@ -322,7 +374,7 @@ export function CheckoutPage() {
     const payload = {
       items: cart.map((l) => ({ id: l.id, slug: l.id, size: l.size, flavour: l.flavour, qty: l.qty })),
       customer: { ...form },
-      coupon: coupon || undefined,
+      coupon: verifiedCouponCode || appliedCode || undefined,
     };
 
     if (payMethod === 'cod') {
@@ -443,6 +495,15 @@ export function CheckoutPage() {
 
       <section className="wrap">
         <h1 style={{ marginBottom: 24 }}>Secure checkout</h1>
+        {!hasSession && (
+          <div className="alert info" style={{ marginBottom: 18 }}>
+            Checking out as a guest — no account required.{' '}
+            <Link className="link" to="/login?next=/checkout">
+              Sign in
+            </Link>{' '}
+            to use saved addresses and track orders in your account.
+          </div>
+        )}
         <form className="co" onSubmit={onSubmit} noValidate>
           <div>
             <fieldset className="fs">
@@ -617,14 +678,32 @@ export function CheckoutPage() {
             <div className="coupon" style={{ marginTop: 16 }}>
               <input
                 type="text"
-                placeholder="Coupon code (WELCOME10)"
+                placeholder="Enter coupon code"
                 value={couponInput}
-                onChange={(e) => setCouponInput(e.target.value)}
+                onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault();
+                    applyCoupon();
+                  }
+                }}
               />
-              <button className="btn ghost sm" type="button" onClick={applyCoupon}>
-                Apply
+              <button className="btn ghost sm" type="button" disabled={couponLoading} onClick={applyCoupon}>
+                {couponLoading ? '…' : 'Apply'}
               </button>
             </div>
+            {(verifiedCouponCode || appliedCode) && (
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 12.5, marginTop: 6 }}>
+                <span style={{ color: '#067647', fontWeight: 600 }}>Code: {verifiedCouponCode || appliedCode}</span>
+                <button
+                  type="button"
+                  onClick={removeCoupon}
+                  style={{ background: 'none', border: 'none', color: '#B42318', fontSize: 12, fontWeight: 600, cursor: 'pointer', padding: 0 }}
+                >
+                  Remove
+                </button>
+              </div>
+            )}
             {couponMsg && (
               <div className={`alert ${couponMsg.ok ? 'ok' : 'err'}`}>{couponMsg.text}</div>
             )}
@@ -635,8 +714,8 @@ export function CheckoutPage() {
                 <span>{fmtLocal(t.st)}</span>
               </div>
               {t.disc > 0 && (
-                <div>
-                  <span>Discount ({coupon})</span>
+                <div style={{ color: '#067647' }}>
+                  <span>Discount ({verifiedCouponCode || appliedCode})</span>
                   <span>−{fmtLocal(t.disc)}</span>
                 </div>
               )}

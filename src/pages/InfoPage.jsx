@@ -4,12 +4,15 @@ import { useStore } from '../context/StoreContext';
 import { Icon } from '../components/Icons';
 import { Breadcrumbs } from '../components/SharedSections';
 import { CustomSelect } from '../components/CustomSelect';
+import { ragPublicFetch } from '../lib/api';
 
 const CONTACT_TOPICS = ['Product advice', 'Order help', 'Bulk / gym order', 'Distribution'];
 
 export function InfoPage({ page }) {
   const { config } = useStore();
   const [statusMsg, setStatusMsg] = useState('');
+  const [verifyState, setVerifyState] = useState(null);
+  const [verifying, setVerifying] = useState(false);
   const [topic, setTopic] = useState(CONTACT_TOPICS[0]);
 
   if (page.slug === 'contact') {
@@ -189,36 +192,65 @@ export function InfoPage({ page }) {
             <h1>Check authenticity</h1>
             <p>Enter the batch number printed on your RAG pack to verify your product.</p>
             <form
-              onSubmit={(e) => {
+              onSubmit={async (e) => {
                 e.preventDefault();
-                const batch = new FormData(e.currentTarget).get('batch');
-                setStatusMsg(batch);
+                const rawCode = String(new FormData(e.currentTarget).get('batch') || '').trim();
+                if (!rawCode) return;
+                setStatusMsg(rawCode);
+                setVerifyState(null);
+                setVerifying(true);
+                try {
+                  const res = await ragPublicFetch('/product-verify', {
+                    method: 'POST',
+                    body: JSON.stringify({ code: rawCode, source: 'authenticity-page' }),
+                  });
+                  const st = res?.data?.status;
+                  if (st === 'genuine') {
+                    setVerifyState({ ok: true, tone: 'ok', text: `Genuine RAG product verified! Code ${rawCode.toUpperCase()} is authentic.` });
+                  } else if (st === 'repeat') {
+                    const when = res?.data?.first_verified_at ? new Date(res.data.first_verified_at).toLocaleDateString('en-IN') : 'earlier';
+                    setVerifyState({ ok: false, tone: 'info', text: `Code ${rawCode.toUpperCase()} is genuine, but it was already verified on ${when}. Contact us if you did not check it before.` });
+                  } else if (st === 'blocked') {
+                    setVerifyState({ ok: false, tone: 'err', text: `Code ${rawCode.toUpperCase()} has been withdrawn or blocked. Please contact support before using this pack.` });
+                  } else {
+                    setVerifyState({ ok: false, tone: 'info', text: `We could not find code "${rawCode}" in our sticker database.` });
+                  }
+                } catch (err) {
+                  setVerifyState({ ok: false, tone: 'err', text: err?.message || 'Unable to verify right now. Please try again or contact WhatsApp.' });
+                } finally {
+                  setVerifying(false);
+                }
               }}
               style={{ display: 'flex', gap: 10, maxWidth: 480, flexWrap: 'wrap', marginBottom: 16 }}
             >
               <input
                 name="batch"
                 required
-                placeholder="Enter batch number"
+                placeholder="Enter 6-character code or batch number"
                 style={{ flex: 1, height: 46, border: '1px solid var(--line)', borderRadius: 10, padding: '0 14px' }}
               />
-              <button className="btn" type="submit">
-                Verify
+              <button className="btn" type="submit" disabled={verifying}>
+                {verifying ? 'Checking…' : 'Verify'}
               </button>
             </form>
-            {statusMsg && (
-              <div className="alert info">
-                Batch lookup will go live soon. Meanwhile{' '}
-                <a
-                  className="link"
-                  href={`https://wa.me/${config.whatsapp}?text=${encodeURIComponent(
-                    `Please verify batch ${statusMsg}`
-                  )}`}
-                  rel="noopener noreferrer"
-                >
-                  send this batch number on WhatsApp
-                </a>{' '}
-                and we will confirm within minutes.
+            {verifyState && (
+              <div className={`alert ${verifyState.tone}`}>
+                {verifyState.text}{' '}
+                {!verifyState.ok && (
+                  <>
+                    Need manual confirmation?{' '}
+                    <a
+                      className="link"
+                      href={`https://wa.me/${config.whatsapp}?text=${encodeURIComponent(
+                        `Please verify batch/code ${statusMsg}`
+                      )}`}
+                      rel="noopener noreferrer"
+                    >
+                      Send it on WhatsApp
+                    </a>
+                    .
+                  </>
+                )}
               </div>
             )}
           </div>

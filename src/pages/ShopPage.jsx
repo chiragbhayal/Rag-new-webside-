@@ -20,7 +20,7 @@ const FILTER_MAP = {
 };
 
 export function ShopPage() {
-  const { products } = useStore();
+  const { products, catalogLoading } = useStore();
   const location = useLocation();
   const [sortBy, setSortBy] = useState("featured");
   const [cat, setCat] = useState("all");
@@ -133,11 +133,17 @@ export function ShopPage() {
 
         <div className="toolbar" style={{ marginTop: 10 }}>
           <span className="count">
-            {visibleProducts.length} product{visibleProducts.length === 1 ? "" : "s"}
+            {catalogLoading
+              ? "Loading products…"
+              : `${visibleProducts.length} product${visibleProducts.length === 1 ? "" : "s"}`}
           </span>
         </div>
 
-        {visibleProducts.length > 0 ? (
+        {catalogLoading ? (
+          <div className="empty">
+            <p>Loading products…</p>
+          </div>
+        ) : visibleProducts.length > 0 ? (
           <div className="grid">
             {visibleProducts.map((p) => (
               <ProductCard key={p.id} product={p} />

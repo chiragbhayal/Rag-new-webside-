@@ -211,7 +211,7 @@ export function SeoBlock({ title, items }) {
 }
 
 export function StacksSection() {
-  const { productsById, fmt, addStack } = useStore();
+  const { productsById, catalogLoading, fmt, addStack } = useStore();
   return (
     <div className="stacks">
       {STACKS.map((stack) => {
@@ -246,9 +246,9 @@ export function StacksSection() {
               </ul>
               <div className="sfoot">
                 <span className="price">
-                  <small>Together</small> {fmt(total)}
+                  <small>Together</small> {catalogLoading && total === 0 ? "…" : fmt(total)}
                 </span>
-                <button className="btn sm" type="button" onClick={() => addStack(stack.ids)}>
+                <button className="btn sm" type="button" disabled={catalogLoading || ps.length === 0} onClick={() => addStack(stack.ids)}>
                   Add stack
                 </button>
               </div>

@@ -471,15 +471,21 @@ export function Layout({ children }) {
                 <a href={`mailto:${config.email}`}>{config.email}</a>
               </p>
               <div className="social">
-                <a href={config.instagram} aria-label="RAG on Instagram" rel="noopener noreferrer">
-                  <Icon name="ig" />
-                </a>
-                <a href={config.facebook} aria-label="RAG on Facebook" rel="noopener noreferrer">
-                  <Icon name="fb" />
-                </a>
-                <a href={config.youtube} aria-label="RAG on YouTube" rel="noopener noreferrer">
-                  <Icon name="yt" />
-                </a>
+                {config.instagram && !/^https?:\/\/(www\.)?instagram\.com\/?$/i.test(config.instagram) && (
+                  <a href={config.instagram} aria-label="RAG on Instagram" rel="noopener noreferrer">
+                    <Icon name="ig" />
+                  </a>
+                )}
+                {config.facebook && !/^https?:\/\/(www\.)?facebook\.com\/?$/i.test(config.facebook) && (
+                  <a href={config.facebook} aria-label="RAG on Facebook" rel="noopener noreferrer">
+                    <Icon name="fb" />
+                  </a>
+                )}
+                {config.youtube && !/^https?:\/\/(www\.)?youtube\.com\/?$/i.test(config.youtube) && (
+                  <a href={config.youtube} aria-label="RAG on YouTube" rel="noopener noreferrer">
+                    <Icon name="yt" />
+                  </a>
+                )}
                 <a
                   href={`https://wa.me/${config.whatsapp}`}
                   aria-label="Chat with RAG on WhatsApp"

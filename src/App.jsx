@@ -22,7 +22,7 @@ import infoPagesData from './data/infoPages.json';
 
 function DynamicRoute() {
   const { slug: rawSlug } = useParams();
-  const { products, productsById, categories, categoriesBySlug } = useStore();
+  const { products, productsById, categories, categoriesBySlug, catalogLoading } = useStore();
   const slug = (rawSlug || '').replace(/\.html$/i, '');
   const slugLower = slug.toLowerCase();
 
@@ -64,8 +64,9 @@ function DynamicRoute() {
     else if (listing) document.title = listing.title;
     else if (post) document.title = post.title;
     else if (info) document.title = info.title;
+    else if (catalogLoading) document.title = 'Loading… | RAG Nutrition';
     else document.title = 'Page not found | RAG Nutrition';
-  }, [product, listing, post, info]);
+  }, [product, listing, post, info, catalogLoading]);
 
   if (rawSlug && /\.html$/i.test(rawSlug)) {
     return <Navigate to={slug === 'index' ? '/' : `/${slug}`} replace />;
@@ -75,6 +76,13 @@ function DynamicRoute() {
   if (listing) return <ListingPage listing={listing} />;
   if (post) return <BlogPostPage post={post} />;
   if (info) return <InfoPage page={info} />;
+  if (catalogLoading) {
+    return (
+      <section className="wrap" style={{ padding: '72px 20px', textAlign: 'center', color: 'var(--sub)' }}>
+        <p style={{ fontSize: 15 }}>Loading product details…</p>
+      </section>
+    );
+  }
   return <NotFoundPage />;
 }
 

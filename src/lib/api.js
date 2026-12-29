@@ -5,11 +5,11 @@ const DEFAULT_API =
 
 export const PUBLIC_API_BASE = (import.meta.env.VITE_PUBLIC_API_BASE || DEFAULT_API).replace(/\/$/, '');
 
-// Live Rag-new-api public base (products, categories, customer reviews)
+// Live Rag-api public base (products, categories, customer reviews)
 const DEFAULT_RAG_API =
   typeof window !== 'undefined' && ['localhost', '127.0.0.1'].includes(window.location.hostname)
     ? 'http://localhost:3005/public/v1'
-    : 'https://api.ragnutrition.in/public/v1';
+    : 'https://api.ragsupplements.in/public/v1';
 
 export const RAG_API_BASE = (import.meta.env.VITE_RAG_API_BASE || DEFAULT_RAG_API).replace(/\/$/, '');
 

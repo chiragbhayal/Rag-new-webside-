@@ -122,11 +122,11 @@ export const HOME_SEO = [
   ],
   [
     "Vitamin and mineral tablets",
-    "Fill the gaps with Apex Multivitamin, Vitamin D3 + K2, Vitamin B12, Vitamin C + Zinc, Calcium Magnesium Zinc + D3, Iron + Folic Acid and Magnesium tablets."
+    "Fill the gaps with Apex Multivitamin, Vitamin D3 + K2, Vitamin C + Zinc and Calcium Magnesium Zinc + D3 tablets."
   ],
   [
-    "Wellness capsules and nutraceuticals",
-    "Omega 3 softgels, joint support, digestive enzymes, probiotics and Ashwagandha KSM-66, plus nutraceuticals for weight management, metabolic health, liver support and healthy blood sugar levels."
+    "Wellness softgels and nutraceuticals",
+    "Support daily health with Omega 3 fish oil softgels, Biotin and Liver Support capsules."
   ],
   [
     "Delivered across India and worldwide",

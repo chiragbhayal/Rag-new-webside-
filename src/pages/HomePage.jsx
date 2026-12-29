@@ -4,6 +4,7 @@ import { useStore } from "../context/StoreContext";
 import { GOALS, FORMATS, HOME_POSTS, HOME_SEO } from "../data/siteData";
 import { Icon } from "../components/Icons";
 import { ProductRail } from "../components/ProductRail";
+import listingsData from "../data/listings.json";
 import {
   UspCards,
   Newsletter,
@@ -55,7 +56,24 @@ function resolveLiveProduct(preferredSlugs, fallbackMatch, productsById, product
 }
 
 export function HomePage() {
-  const { products, productsById } = useStore();
+  const { products, productsById, catalogLoading, catalogSource } = useStore();
+
+  const visibleChips = useMemo(() => {
+    if (catalogLoading || catalogSource !== "live") return CHIPS;
+    return CHIPS.filter(([, to]) => {
+      const slug = String(to || "").replace(/^\/+/, "").toLowerCase();
+      const l = listingsData[slug];
+      if (!l) return true;
+      const hasById = (l.productIds || []).some((id) => Boolean(productsById[id]));
+      if (hasById) return true;
+      const headingKey = String(l.heading || "").trim().toLowerCase();
+      return products.some((p) => {
+        const pCat = String(p.cat || "").trim().toLowerCase();
+        const pSub = String(p.sub || "").trim().toLowerCase();
+        return pCat === headingKey || pCat === slug || pSub === headingKey || pSub === slug;
+      });
+    });
+  }, [products, productsById, catalogLoading, catalogSource]);
 
   const best = useMemo(() => products.filter((p) => (p.tags || []).includes("best")), [products]);
   const trend = useMemo(() => products.filter((p) => (p.tags || []).includes("trend")), [products]);
@@ -99,7 +117,7 @@ export function HomePage() {
             </div>
             <div className="stats">
               <div>
-                <b>{products.length}+</b>Products
+                <b>{products.length > 0 ? `${products.length}+` : "—"}</b>Products
               </div>
               <div>
                 <b>FSSAI</b>Registered
@@ -111,7 +129,7 @@ export function HomePage() {
           </div>
         </div>
         <nav className="hchips" aria-label="Popular categories">
-          {CHIPS.map(([label, to]) => (
+          {visibleChips.map(([label, to]) => (
             <Link key={label} className="hchip" to={to}>
               {label}
             </Link>

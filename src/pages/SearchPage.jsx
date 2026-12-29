@@ -20,7 +20,7 @@ const SORT_OPTIONS = [
 ];
 
 export function SearchPage() {
-  const { products } = useStore();
+  const { products, catalogLoading } = useStore();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const query = searchParams.get("q") || "";
@@ -31,6 +31,15 @@ export function SearchPage() {
   const sort = searchParams.get("sort") || "featured";
 
   const { categories, forms } = useMemo(() => getFacetOptions(products), [products]);
+
+  const suggestedTerms = useMemo(() => {
+    const qNorm = query.trim().toLowerCase();
+    return QUICK_TERMS.filter((term) => {
+      if (term.toLowerCase() === qNorm) return false;
+      if (!products.length) return true;
+      return filterAndSortProducts(products, { query: term }).length > 0;
+    });
+  }, [products, query]);
 
   const updateParam = (key, value) => {
     const next = new URLSearchParams(searchParams);
@@ -152,13 +161,19 @@ export function SearchPage() {
 
         <div className="toolbar" style={{ marginTop: 10 }}>
           <span className="count">
-            {query.trim()
+            {catalogLoading
+              ? "Searching products…"
+              : query.trim()
               ? `${hits.length} result${hits.length === 1 ? "" : "s"} for "${query.trim()}"`
               : `${hits.length} product${hits.length === 1 ? "" : "s"}`}
           </span>
         </div>
 
-        {hits.length > 0 ? (
+        {catalogLoading ? (
+          <div className="empty">
+            <p>Loading products…</p>
+          </div>
+        ) : hits.length > 0 ? (
           <div className="grid">
             {hits.map((p) => (
               <ProductCard key={p.id} product={p} />
@@ -171,7 +186,7 @@ export function SearchPage() {
               for:
             </p>
             <div className="chips" style={{ justifyContent: "center", marginBottom: 16 }}>
-              {QUICK_TERMS.map((term) => (
+              {suggestedTerms.map((term) => (
                 <button
                   key={term}
                   type="button"
